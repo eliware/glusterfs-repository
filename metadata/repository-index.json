@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-25T14:19:15Z",
+  "generated": "2026-12-01T15:58:33Z",
   "directories": {
     "/": {
       "path": "/",
@@ -44,7 +44,7 @@
           "name": "metadata",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-25T14:19:04.691Z",
+          "modified": "2026-12-01T15:58:22.866Z",
           "href": "/metadata/"
         },
         {
@@ -13045,7 +13045,7 @@
           "name": "previews",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-25T14:13:19.749Z",
+          "modified": "2026-12-01T15:58:22.691Z",
           "href": "/el10/x86_64/previews/"
         },
         {
@@ -14754,9 +14754,16 @@
           "size": null,
           "modified": "2026-11-25T14:13:19.828Z",
           "href": "/el10/x86_64/previews/epel10-rolling-2026.11.25-40a6cd3b988e/"
+        },
+        {
+          "name": "epel10-rolling-2026.12.01-40a6cd3b988e",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:58:22.694Z",
+          "href": "/el10/x86_64/previews/epel10-rolling-2026.12.01-40a6cd3b988e/"
         }
       ],
-      "total": 14
+      "total": 15
     },
     "/el10/x86_64/previews/epel10-rolling-2026.08.18-ae1d69672fe0/": {
       "path": "/el10/x86_64/previews/epel10-rolling-2026.08.18-ae1d69672fe0/",
@@ -34140,6 +34147,232 @@
       ],
       "total": 5
     },
+    "/el10/x86_64/previews/epel10-rolling-2026.12.01-40a6cd3b988e/": {
+      "path": "/el10/x86_64/previews/epel10-rolling-2026.12.01-40a6cd3b988e/",
+      "entries": [
+        {
+          "name": "metadata.json",
+          "type": "file",
+          "size": 6084,
+          "modified": "2026-12-01T15:58:22.696Z",
+          "href": "/el10/x86_64/previews/epel10-rolling-2026.12.01-40a6cd3b988e/metadata.json",
+          "sha256": "528a10c78997c196b8414d2c126822a92a247fa8dc0eec3e417e044face2e29e"
+        }
+      ],
+      "total": 1,
+      "metadata": {
+        "channel": "preview",
+        "distribution": "centos-stream",
+        "version": "2026.12.01-40a6cd3b988e",
+        "built": "2026-12-01T15:58:22.631Z",
+        "candidate": "epel10-rolling-2026.12.01-40a6cd3b988e",
+        "source": {
+          "ref": "devel",
+          "commit": "40a6cd3b988eac276d5fbb1bcc2f00eb800a6c73"
+        },
+        "validation": {
+          "run_id": "20261125140014402-2da5c01f",
+          "generated": "2026-12-01T15:55:46Z",
+          "package_format": "rpm",
+          "repository_integrity": {
+            "status": "not-tested",
+            "detail": "verified by the conductor after publication"
+          },
+          "provenance_verification": {
+            "status": "not-tested",
+            "detail": "generated and verified by the conductor after publication"
+          },
+          "checks": {
+            "install": {
+              "status": "passed"
+            },
+            "service_start": {
+              "status": "passed"
+            },
+            "volume_create_mount": {
+              "status": "passed"
+            },
+            "file_lifecycle": {
+              "status": "passed"
+            },
+            "volume_unmount_delete": {
+              "status": "passed"
+            },
+            "service_shutdown": {
+              "status": "passed"
+            }
+          },
+          "distributions": [
+            {
+              "id": "centos-stream-10",
+              "label": "CentOS Stream 10",
+              "image": "quay.io/centos/centos:stream10",
+              "package_core": {
+                "status": "passed"
+              },
+              "selinux": {
+                "status": "passed",
+                "detail": "module loaded; mode Disabled"
+              }
+            },
+            {
+              "id": "rocky-10",
+              "label": "Rocky Linux 10",
+              "image": "rockylinux/rockylinux:10",
+              "package_core": {
+                "status": "passed"
+              },
+              "selinux": {
+                "status": "passed",
+                "detail": "module loaded; mode Disabled"
+              }
+            },
+            {
+              "id": "almalinux-10",
+              "label": "AlmaLinux 10",
+              "image": "almalinux:10",
+              "package_core": {
+                "status": "passed"
+              },
+              "selinux": {
+                "status": "passed",
+                "detail": "module loaded; mode Disabled"
+              }
+            },
+            {
+              "id": "oracle-linux-10",
+              "label": "Oracle Linux 10",
+              "image": "oraclelinux:10",
+              "package_core": {
+                "status": "passed"
+              },
+              "selinux": {
+                "status": "passed",
+                "detail": "module loaded; mode Disabled"
+              }
+            }
+          ],
+          "metadata_version": "0.1.0",
+          "smoke_stages": {
+            "smoke1": {
+              "status": "passed"
+            },
+            "smoke2": {
+              "status": "passed",
+              "targets": [
+                "centos-stream-10",
+                "rocky-10",
+                "almalinux-10",
+                "oracle-linux-10"
+              ]
+            }
+          }
+        },
+        "container_validation": {
+          "run_id": "20261201155539085-a2670286",
+          "generated": "2026-12-01T15:58:15Z",
+          "repository_integrity": {
+            "status": "passed",
+            "detail": "published package metadata and image inputs verified"
+          },
+          "provenance_verification": {
+            "status": "passed",
+            "detail": "provenance generated, signed, and independently verified"
+          },
+          "checks": {
+            "install": {
+              "status": "passed"
+            },
+            "cli_available": {
+              "status": "passed"
+            },
+            "volume_create_mount": {
+              "status": "passed"
+            },
+            "file_lifecycle": {
+              "status": "passed"
+            },
+            "volume_unmount_delete": {
+              "status": "passed"
+            },
+            "service_shutdown": {
+              "status": "passed"
+            },
+            "image_labels": {
+              "status": "passed"
+            }
+          },
+          "distributions": [
+            {
+              "id": "centos-stream-10",
+              "label": "CentOS Stream 10",
+              "container_core": {
+                "status": "passed",
+                "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
+              },
+              "repository_integrity": {
+                "status": "passed",
+                "detail": "published package metadata and image inputs verified"
+              },
+              "provenance_verification": {
+                "status": "passed",
+                "detail": "provenance generated, signed, and independently verified"
+              }
+            }
+          ],
+          "metadata_version": "0.1.0",
+          "image_labels": {
+            "status": "passed",
+            "fields": [
+              "org.opencontainers.image.version",
+              "org.opencontainers.image.revision",
+              "org.eliware.gluster.base-image.digest",
+              "org.eliware.gluster.base-image.reference",
+              "org.eliware.gluster.source-ref",
+              "org.eliware.gluster.source-commit",
+              "org.eliware.gluster.distribution",
+              "org.eliware.gluster.package-candidate",
+              "org.eliware.gluster.package-provenance",
+              "org.eliware.gluster.rpm-repository",
+              "org.eliware.gluster.rpm-metadata-sha256"
+            ]
+          }
+        },
+        "repository_integrity": {
+          "status": "not-tested",
+          "detail": "verified by the conductor after publication"
+        },
+        "provenance_verification": {
+          "status": "not-tested",
+          "detail": "generated and verified by the conductor after publication"
+        },
+        "provenance": {
+          "url": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/provenance.json"
+        },
+        "rpm_repo": "/el10/x86_64/previews/epel10-rolling-2026.12.01-40a6cd3b988e/",
+        "image": {
+          "repository": "ghcr.io/eliware/centos10-gluster",
+          "distribution": "centos-stream",
+          "package_candidate": "epel10-rolling-2026.12.01-40a6cd3b988e",
+          "base_image": "quay.io/centos/centos:stream10",
+          "exact_tag": "2026.12.01-40a6cd3b988e",
+          "reference": "ghcr.io/eliware/centos10-gluster:2026.12.01-40a6cd3b988e",
+          "digest": "sha256:1451c3ab6cbacfa40781add5b9113bfb17a5dcd99db27a12976f72e1fde55198",
+          "aliases": [],
+          "base": {
+            "digest": "sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
+            "short": "abf577fc"
+          },
+          "provenance": {
+            "url": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/provenance.json"
+          },
+          "package_provenance": {
+            "url": "https://glusterfs.eliware.org/el10/x86_64/previews/epel10-rolling-2026.11.25-40a6cd3b988e/provenance.json"
+          }
+        },
+        "metadata_version": "0.1.0"
+      }
+    },
     "/el10/x86_64/stable/": {
       "path": "/el10/x86_64/stable/",
       "entries": [
@@ -35764,7 +35997,7 @@
           "name": "runs",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-25T14:02:22.217Z",
+          "modified": "2026-12-01T15:57:02.815Z",
           "href": "/metadata/runs/"
         },
         {
@@ -35778,50 +36011,50 @@
         {
           "name": "catalog.json",
           "type": "file",
-          "size": 862232,
-          "modified": "2026-11-25T14:19:04.676Z",
+          "size": 876790,
+          "modified": "2026-12-01T15:58:22.849Z",
           "href": "/metadata/catalog.json",
-          "sha256": "61faf6cc978eab797026dc8b975a5b0800be4d19e921e246973a839fa44157d7"
+          "sha256": "01a31fa858b8f110261b5850c0745c38ef687a3944590f55a35839261d8acbdf"
         },
         {
           "name": "conductor-state.json",
           "type": "file",
-          "size": 4618875,
-          "modified": "2026-11-25T14:18:44.939Z",
+          "size": 4820683,
+          "modified": "2026-12-01T15:57:16.313Z",
           "href": "/metadata/conductor-state.json",
-          "sha256": "2d0a91f3031ca05bd1477805bea79eba98f4e742a5f33cd18352c1a730f8ad23"
+          "sha256": "2d707e0893012735c33ce50d1d8077e21dc2106e3948fb0895eac77ffd0672aa"
         },
         {
           "name": "latest-release-card.png",
           "type": "file",
-          "size": 311602,
-          "modified": "2026-11-24T15:01:16.862Z",
+          "size": 313226,
+          "modified": "2026-12-01T15:54:48.184Z",
           "href": "/metadata/latest-release-card.png",
-          "sha256": "449cbb2695171cb33570923a98c4156374a63a957d3ac0f32a39300df230f863"
+          "sha256": "6d9afdf11ce01951954ba543fc5c4fd2e5a95ed6ea3e428f4d9a6bf9c964d40f"
         },
         {
           "name": "latest-release-report.json",
           "type": "file",
           "size": 258,
-          "modified": "2026-11-24T15:01:16.869Z",
+          "modified": "2026-12-01T15:54:48.198Z",
           "href": "/metadata/latest-release-report.json",
-          "sha256": "68582da7fcc1fa8708823953efb268e460e437d31c778d1b52f2ab402c0b1f24"
+          "sha256": "39eece8e98683338ade201834eec1242248c363f07bd3e6c8343ca2027ac7a7a"
         },
         {
           "name": "packages.json",
           "type": "file",
           "size": 130479,
-          "modified": "2026-11-25T14:19:04.660Z",
+          "modified": "2026-12-01T15:58:22.803Z",
           "href": "/metadata/packages.json",
-          "sha256": "7f8875bc7275b185ff2e81ad78785139f35f80645bcc4abf28a7e614d4cf115b"
+          "sha256": "1f49ecab17c338cc0c6f54c7fa50f2f8c16fc57d28ce4fc1b052bfa2e1b33b5b"
         },
         {
           "name": "stable.json",
           "type": "file",
           "size": 5902,
-          "modified": "2026-11-25T14:02:22.661Z",
+          "modified": "2026-12-01T15:57:03.282Z",
           "href": "/metadata/stable.json",
-          "sha256": "8647aae642b2c9d68369f134383e0ef270208a2ba4b0cd24a806aea21476b7e8"
+          "sha256": "5f643a26ea894f3df25eee99182b06f2b4f06fdcfcb495563cb74ffce92477bc"
         }
       ],
       "total": 9
@@ -35860,7 +36093,7 @@
           "name": "centos-stream",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-25T14:17:15.509Z",
+          "modified": "2026-12-01T15:58:22.684Z",
           "href": "/metadata/records/preview/centos-stream/"
         },
         {
@@ -36166,9 +36399,17 @@
           "modified": "2026-11-25T14:13:19.823Z",
           "href": "/metadata/records/preview/centos-stream/epel10-rolling-2026.11.25-40a6cd3b988e-package.json",
           "sha256": "fe9cbe479aa7feaa4eb4571bc770785cdc582952ec5e8ea51dae5063c0c9d950"
+        },
+        {
+          "name": "epel10-rolling-2026.12.01-40a6cd3b988e-image.json",
+          "type": "file",
+          "size": 6084,
+          "modified": "2026-12-01T15:58:22.685Z",
+          "href": "/metadata/records/preview/centos-stream/epel10-rolling-2026.12.01-40a6cd3b988e-image.json",
+          "sha256": "528a10c78997c196b8414d2c126822a92a247fa8dc0eec3e417e044face2e29e"
         }
       ],
-      "total": 22
+      "total": 23
     },
     "/metadata/records/preview/debian/": {
       "path": "/metadata/records/preview/debian/",
@@ -36760,7 +37001,7 @@
           "name": "centos-stream",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-04T19:16:15.661Z",
+          "modified": "2026-12-01T15:54:48.215Z",
           "href": "/metadata/records/stable/centos-stream/"
         },
         {
@@ -36815,9 +37056,9 @@
           "name": "epel10-stable-11.2-image.json",
           "type": "file",
           "size": 5902,
-          "modified": "2026-11-25T14:02:22.653Z",
+          "modified": "2026-12-01T15:57:03.272Z",
           "href": "/metadata/records/stable/centos-stream/epel10-stable-11.2-image.json",
-          "sha256": "8647aae642b2c9d68369f134383e0ef270208a2ba4b0cd24a806aea21476b7e8"
+          "sha256": "5f643a26ea894f3df25eee99182b06f2b4f06fdcfcb495563cb74ffce92477bc"
         },
         {
           "name": "epel10-stable-11.2-package.json",
@@ -37035,11 +37276,32 @@
           "name": "20261125140014402-2da5c01f",
           "type": "directory",
           "size": null,
-          "modified": "2026-11-25T14:19:04.197Z",
+          "modified": "2026-11-25T14:19:18.789Z",
           "href": "/metadata/runs/20261125140014402-2da5c01f/"
+        },
+        {
+          "name": "20261201140017434-652c92d6",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T14:03:00.517Z",
+          "href": "/metadata/runs/20261201140017434-652c92d6/"
+        },
+        {
+          "name": "20261201154434964-1c16a802",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:47:22.398Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/"
+        },
+        {
+          "name": "20261201155539085-a2670286",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:58:22.328Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/"
         }
       ],
-      "total": 19
+      "total": 22
     },
     "/metadata/runs/20261102234907061-b471536f/": {
       "path": "/metadata/runs/20261102234907061-b471536f/",
@@ -53285,9 +53547,33 @@
           "size": null,
           "modified": "2026-11-25T14:08:44.534Z",
           "href": "/metadata/runs/20261125140014402-2da5c01f/ubuntu-rolling/"
+        },
+        {
+          "name": "release-card.html",
+          "type": "file",
+          "size": 6491,
+          "modified": "2026-11-25T14:19:17.693Z",
+          "href": "/metadata/runs/20261125140014402-2da5c01f/release-card.html",
+          "sha256": "b06eb799a3a0dc1f62ecb31475ecccc4ea25c216688c9044f4a500d4ad7f2a6b"
+        },
+        {
+          "name": "release-card.png",
+          "type": "file",
+          "size": 313226,
+          "modified": "2026-11-25T14:19:18.721Z",
+          "href": "/metadata/runs/20261125140014402-2da5c01f/release-card.png",
+          "sha256": "6d9afdf11ce01951954ba543fc5c4fd2e5a95ed6ea3e428f4d9a6bf9c964d40f"
+        },
+        {
+          "name": "release-report.json",
+          "type": "file",
+          "size": 11359,
+          "modified": "2026-11-25T14:19:18.790Z",
+          "href": "/metadata/runs/20261125140014402-2da5c01f/release-report.json",
+          "sha256": "2b895ff1041172068393f64b42e2cd1696bdef87d282164a4d282e6e943637ee"
         }
       ],
-      "total": 4
+      "total": 7
     },
     "/metadata/runs/20261125140014402-2da5c01f/debian-rolling/": {
       "path": "/metadata/runs/20261125140014402-2da5c01f/debian-rolling/",
@@ -54567,6 +54853,957 @@
             "org.eliware.gluster.package-candidate",
             "org.eliware.gluster.package-provenance",
             "org.eliware.gluster.deb-repository"
+          ]
+        }
+      }
+    },
+    "/metadata/runs/20261201140017434-652c92d6/": {
+      "path": "/metadata/runs/20261201140017434-652c92d6/",
+      "entries": [],
+      "total": 0
+    },
+    "/metadata/runs/20261201154434964-1c16a802/": {
+      "path": "/metadata/runs/20261201154434964-1c16a802/",
+      "entries": [
+        {
+          "name": "epel10-rolling",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:47:19.088Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/"
+        },
+        {
+          "name": "epel10-stable",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:45:58.805Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/"
+        },
+        {
+          "name": "release-card.html",
+          "type": "file",
+          "size": 6486,
+          "modified": "2026-12-01T15:47:21.420Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/release-card.html",
+          "sha256": "250888bca44c2429a428d6c94bd739739826ae0ae09a0dcbbaeb2d971d79d7eb"
+        },
+        {
+          "name": "release-card.png",
+          "type": "file",
+          "size": 312220,
+          "modified": "2026-12-01T15:47:22.325Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/release-card.png",
+          "sha256": "26763fe1c4830e8dae4dd62eec7255bdf54c1931c1f0bc7df1e15295bddacb06"
+        },
+        {
+          "name": "release-report.json",
+          "type": "file",
+          "size": 14005,
+          "modified": "2026-12-01T15:47:22.400Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/release-report.json",
+          "sha256": "2ed443472117fb50da3efcd3fe6cab763cf181f03b35bab4f017fa514ee16a32"
+        }
+      ],
+      "total": 5
+    },
+    "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/": {
+      "path": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/",
+      "entries": [
+        {
+          "name": "centos-stream",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:47:19.496Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/"
+        }
+      ],
+      "total": 1
+    },
+    "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/": {
+      "path": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/",
+      "entries": [
+        {
+          "name": "assets",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:47:19.195Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/assets/"
+        },
+        {
+          "name": "failure",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:47:19.569Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/failure/"
+        },
+        {
+          "name": "checksums.sha256",
+          "type": "file",
+          "size": 196,
+          "modified": "2026-12-01T15:47:19.222Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/checksums.sha256",
+          "sha256": "6a83fee137992da5f818089083fb315caea847448aceb668adfc5f547ff2b5fb"
+        },
+        {
+          "name": "provenance.json",
+          "type": "file",
+          "size": 1977,
+          "modified": "2026-12-01T15:47:19.227Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/provenance.json",
+          "sha256": "fc2d124eb2998865a85b6d820efad235855119413d74e98aa8003cf3a7317b3f"
+        },
+        {
+          "name": "provenance.json.asc",
+          "type": "file",
+          "size": 228,
+          "modified": "2026-12-01T15:47:19.325Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/provenance.json.asc",
+          "sha256": "468e43a94a949af70cfd60843f4a828d35533962dec21beaff488f267febecc3"
+        }
+      ],
+      "total": 5,
+      "provenance": {
+        "schema": 1,
+        "generated": "2026-12-01T15:47:19Z",
+        "record": {
+          "kind": "image",
+          "run_id": "20261201154434964-1c16a802",
+          "lane": "epel10-rolling",
+          "channel": "preview",
+          "version": "2026.12.01-40a6cd3b988e",
+          "distribution": "centos-stream",
+          "image": "ghcr.io/eliware/centos10-gluster:2026.12.01-40a6cd3b988e",
+          "digest": "sha256:1ee6ad97d47037e78dbe3cfa737514ba80da350162038918984721d8bcd4e62c",
+          "package_provenance": "https://glusterfs.eliware.org/el10/x86_64/previews/epel10-rolling-2026.11.25-40a6cd3b988e/provenance.json",
+          "package_repository": "https://glusterfs.eliware.org/el10/x86_64/previews/epel10-rolling-2026.11.25-40a6cd3b988e/",
+          "package_metadata_sha256": "fd1d26963ecb0814bb96a3b606eba5f365269ffb817f23951fa5101f78fb4e46",
+          "source": {
+            "ref": "devel",
+            "commit": "40a6cd3b988eac276d5fbb1bcc2f00eb800a6c73"
+          },
+          "packaging_commit": "2450c0012ad1e58a49d5e71f302f39a48dc3b5e7",
+          "base_image": "quay.io/centos/centos:stream10",
+          "base_image_digest": "sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
+          "workflow": null,
+          "workflow_run_id": "20261201154434964-1c16a802",
+          "build_log": "/mnt/pvc/gluster-build-workspaces/conductor/20261201154434964-1c16a802/epel10-rolling/logs/image-centos-stream.log",
+          "workflow_url": "https://github.com/eliware/glusterfs-packaging/actions/runs/20261201154434964-1c16a802"
+        },
+        "files": [
+          {
+            "label": "container-validation",
+            "path": "assets/container-validation.json",
+            "sha256": "f8e2c4d2ffb41bc59ca7b4bdca22c5e1cd1c92d1eb94a8c5b019ac41f4b6814d",
+            "size": 1899
+          },
+          {
+            "label": "image-build-log",
+            "path": "assets/image-centos-stream.log",
+            "sha256": "c9021b6070eb0d356888febd6125a519379a1c5a70a3677bad5d7a903b634481",
+            "size": 51132
+          }
+        ],
+        "checksums_sha256": "6a83fee137992da5f818089083fb315caea847448aceb668adfc5f547ff2b5fb",
+        "metadata_version": "0.1.0"
+      }
+    },
+    "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/assets/": {
+      "path": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/assets/",
+      "entries": [
+        {
+          "name": "container-validation.json",
+          "type": "file",
+          "size": 1899,
+          "modified": "2026-12-01T15:47:19.174Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/assets/container-validation.json",
+          "sha256": "f8e2c4d2ffb41bc59ca7b4bdca22c5e1cd1c92d1eb94a8c5b019ac41f4b6814d"
+        },
+        {
+          "name": "image-centos-stream.log",
+          "type": "file",
+          "size": 51132,
+          "modified": "2026-12-01T15:47:19.204Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/assets/image-centos-stream.log",
+          "sha256": "c9021b6070eb0d356888febd6125a519379a1c5a70a3677bad5d7a903b634481"
+        }
+      ],
+      "total": 2,
+      "container-validation": {
+        "run_id": "20261201154434964-1c16a802",
+        "generated": "2026-12-01T15:47:11Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "label": "CentOS Stream 10",
+            "container_core": {
+              "status": "passed",
+              "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.rpm-repository",
+            "org.eliware.gluster.rpm-metadata-sha256"
+          ]
+        }
+      }
+    },
+    "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/failure/": {
+      "path": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/failure/",
+      "entries": [
+        {
+          "name": "checksums.sha256",
+          "type": "file",
+          "size": 1,
+          "modified": "2026-12-01T15:47:19.553Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/failure/checksums.sha256",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "name": "failure-record.json",
+          "type": "file",
+          "size": 1706,
+          "modified": "2026-12-01T15:47:19.505Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/failure/failure-record.json",
+          "sha256": "bd50a391ef50e70b97f066b45c9e11e9a7a7c22bd658698ff28dd6f0ce220470"
+        },
+        {
+          "name": "provenance.json",
+          "type": "file",
+          "size": 1944,
+          "modified": "2026-12-01T15:47:19.558Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/failure/provenance.json",
+          "sha256": "834afce75b4e9dd16227ef866ac748febb1876b9fc338f0bc29721b1b62df5ad"
+        },
+        {
+          "name": "provenance.json.asc",
+          "type": "file",
+          "size": 228,
+          "modified": "2026-12-01T15:47:19.649Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/failure/provenance.json.asc",
+          "sha256": "3c8cdb52b20a51f5eca0aaaf4d70b57001554f493eb70ede8a7a487465ec8b75"
+        }
+      ],
+      "total": 4,
+      "provenance": {
+        "schema": 1,
+        "generated": "2026-12-01T15:47:19Z",
+        "record": {
+          "kind": "image-failure",
+          "status": "failed",
+          "run_id": "20261201154434964-1c16a802",
+          "lane": "epel10-rolling",
+          "distribution": "centos-stream",
+          "source": {
+            "ref": "devel",
+            "commit": "40a6cd3b988eac276d5fbb1bcc2f00eb800a6c73"
+          },
+          "package_candidate": "epel10-rolling-2026.11.25-40a6cd3b988e",
+          "base_image": null,
+          "base_image_digest": null,
+          "error": "node /var/eliware/glusterfs-packaging/bin/write-catalog.mjs --output /mnt/pvc/gluster-repository-http/metadata/catalog.json.20261201154434964-1c16a802-epel10-rolling-centos-stream.next --publish-root /mnt/pvc/gluster-repository-http --channel preview --version 2026.12.01-40a6cd3b988e --built 2026-12-01T15:47:19.413Z --image ghcr.io/eliware/centos10-gluster:2026.12.01-40a6cd3b988e --digest sha256:1ee6ad97d47037e78dbe3cfa737514ba80da350162038918984721d8bcd4e62c --candidate epel10-rolling-2026.12.01-40a6cd3b988e --package-candidate epel10-rolling-2026.12.01-40a6cd3b988e --generation 20261125T141333039Z-215135-de8565bc --source-ref devel --source-commit 40a6cd3b988eac276d5fbb1bcc2f00eb800a6c73 --validation-file /tmp/gluster-validation-89c4ov/validation.json --container-validation-file /tmp/gluster-container-validation-gowp5m/container-validation.json --distribution centos-stream --provenance /metadata/runs/20261201154434964-1c16a802/epel10-rolling/centos-stream/provenance.json --package-provenance https://glusterfs.eliware.org/el10/x86_64/previews/epel10-rolling-2026.11.25-40a6cd3b988e/provenance.json --base-image-digest sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33 --base-image quay.io/centos/centos:stream10 exited with 1",
+          "failed_at": "2026-12-01T15:47:19.495Z",
+          "log": null
+        },
+        "files": [],
+        "checksums_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "metadata_version": "0.1.0"
+      }
+    },
+    "/metadata/runs/20261201154434964-1c16a802/epel10-stable/": {
+      "path": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/",
+      "entries": [
+        {
+          "name": "centos-stream",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:45:59.290Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/"
+        }
+      ],
+      "total": 1
+    },
+    "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/": {
+      "path": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/",
+      "entries": [
+        {
+          "name": "assets",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:45:58.896Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/assets/"
+        },
+        {
+          "name": "failure",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:45:59.388Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/failure/"
+        },
+        {
+          "name": "checksums.sha256",
+          "type": "file",
+          "size": 196,
+          "modified": "2026-12-01T15:45:58.935Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/checksums.sha256",
+          "sha256": "f0af1212ff50efda467728b59d4116663a55234072b15ef4d6c5deaa30319c19"
+        },
+        {
+          "name": "provenance.json",
+          "type": "file",
+          "size": 1854,
+          "modified": "2026-12-01T15:45:58.942Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/provenance.json",
+          "sha256": "427feeecb9eeda08d11b2ac7f9c738035bf6587c1a772d52c9c1d69fe142b531"
+        },
+        {
+          "name": "provenance.json.asc",
+          "type": "file",
+          "size": 228,
+          "modified": "2026-12-01T15:45:59.058Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/provenance.json.asc",
+          "sha256": "d2498a57acc4f6278a9764d85c5bc2409f763c3d730549c8d1be3dd5f2a6277c"
+        }
+      ],
+      "total": 5,
+      "provenance": {
+        "schema": 1,
+        "generated": "2026-12-01T15:45:58Z",
+        "record": {
+          "kind": "image",
+          "run_id": "20261201154434964-1c16a802",
+          "lane": "epel10-stable",
+          "channel": "stable",
+          "version": "11.2",
+          "distribution": "centos-stream",
+          "image": "ghcr.io/eliware/centos10-gluster:11.2",
+          "digest": "sha256:35cf4b972d165d1fef54d904a52a030d80997d662248c8e1fdd4637cf7c15650",
+          "package_provenance": "https://glusterfs.eliware.org/el10/x86_64/stable/provenance.json",
+          "package_repository": "https://glusterfs.eliware.org/el10/x86_64/stable/",
+          "package_metadata_sha256": "001e6475818c779587723f1dca5c5019eea728b8d431b11185991c533222832e",
+          "source": {
+            "ref": "v11.2",
+            "commit": "15d3c0f8435814fdb7242a8a82fa5db140013d0a"
+          },
+          "packaging_commit": "2450c0012ad1e58a49d5e71f302f39a48dc3b5e7",
+          "base_image": "quay.io/centos/centos:stream10",
+          "base_image_digest": "sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
+          "workflow": null,
+          "workflow_run_id": "20261201154434964-1c16a802",
+          "build_log": "/mnt/pvc/gluster-build-workspaces/conductor/20261201154434964-1c16a802/epel10-stable/logs/image-centos-stream.log",
+          "workflow_url": "https://github.com/eliware/glusterfs-packaging/actions/runs/20261201154434964-1c16a802"
+        },
+        "files": [
+          {
+            "label": "container-validation",
+            "path": "assets/container-validation.json",
+            "sha256": "a535b3d56d28c9c6985821a5f3cc0011bedc2832bc28ff99784846ec4822cb75",
+            "size": 1899
+          },
+          {
+            "label": "image-build-log",
+            "path": "assets/image-centos-stream.log",
+            "sha256": "a81bbc304a5099d315d6db44737fe89714c2ade04cd000469635e8dc04dd8efe",
+            "size": 51356
+          }
+        ],
+        "checksums_sha256": "f0af1212ff50efda467728b59d4116663a55234072b15ef4d6c5deaa30319c19",
+        "metadata_version": "0.1.0"
+      }
+    },
+    "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/assets/": {
+      "path": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/assets/",
+      "entries": [
+        {
+          "name": "container-validation.json",
+          "type": "file",
+          "size": 1899,
+          "modified": "2026-12-01T15:45:58.885Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/assets/container-validation.json",
+          "sha256": "a535b3d56d28c9c6985821a5f3cc0011bedc2832bc28ff99784846ec4822cb75"
+        },
+        {
+          "name": "image-centos-stream.log",
+          "type": "file",
+          "size": 51356,
+          "modified": "2026-12-01T15:45:58.910Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/assets/image-centos-stream.log",
+          "sha256": "a81bbc304a5099d315d6db44737fe89714c2ade04cd000469635e8dc04dd8efe"
+        }
+      ],
+      "total": 2,
+      "container-validation": {
+        "run_id": "20261201154434964-1c16a802",
+        "generated": "2026-12-01T15:45:51Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "label": "CentOS Stream 10",
+            "container_core": {
+              "status": "passed",
+              "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.rpm-repository",
+            "org.eliware.gluster.rpm-metadata-sha256"
+          ]
+        }
+      }
+    },
+    "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/failure/": {
+      "path": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/failure/",
+      "entries": [
+        {
+          "name": "checksums.sha256",
+          "type": "file",
+          "size": 1,
+          "modified": "2026-12-01T15:45:59.370Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/failure/checksums.sha256",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "name": "failure-record.json",
+          "type": "file",
+          "size": 1563,
+          "modified": "2026-12-01T15:45:59.305Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/failure/failure-record.json",
+          "sha256": "6062f42208b32bafa668eb3fe5e02240636972706551ac9e9a9e019e02257287"
+        },
+        {
+          "name": "provenance.json",
+          "type": "file",
+          "size": 1801,
+          "modified": "2026-12-01T15:45:59.376Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/failure/provenance.json",
+          "sha256": "06083c4255d0741495d5d320c7667f2b185fc094d455daafe987c00c25b69a73"
+        },
+        {
+          "name": "provenance.json.asc",
+          "type": "file",
+          "size": 228,
+          "modified": "2026-12-01T15:45:59.470Z",
+          "href": "/metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/failure/provenance.json.asc",
+          "sha256": "a423b0c8e4580e9f1887fd84af3f784a1dc8f722efbbe8d0922405dbb2f9fa9b"
+        }
+      ],
+      "total": 4,
+      "provenance": {
+        "schema": 1,
+        "generated": "2026-12-01T15:45:59Z",
+        "record": {
+          "kind": "image-failure",
+          "status": "failed",
+          "run_id": "20261201154434964-1c16a802",
+          "lane": "epel10-stable",
+          "distribution": "centos-stream",
+          "source": {
+            "ref": "v11.2",
+            "commit": "15d3c0f8435814fdb7242a8a82fa5db140013d0a"
+          },
+          "package_candidate": "epel10-stable-11.2",
+          "base_image": null,
+          "base_image_digest": null,
+          "error": "node /var/eliware/glusterfs-packaging/bin/write-catalog.mjs --output /mnt/pvc/gluster-repository-http/metadata/catalog.json.20261201154434964-1c16a802-epel10-stable-centos-stream.next --publish-root /mnt/pvc/gluster-repository-http --channel stable --version 11.2 --built 2026-12-01T15:45:59.183Z --image ghcr.io/eliware/centos10-gluster:11.2 --digest sha256:35cf4b972d165d1fef54d904a52a030d80997d662248c8e1fdd4637cf7c15650 --candidate epel10-stable-11.2 --package-candidate epel10-stable-11.2 --generation 20261125T141333039Z-215135-de8565bc --source-ref v11.2 --source-commit 15d3c0f8435814fdb7242a8a82fa5db140013d0a --validation-file /tmp/gluster-validation-airE0b/validation.json --container-validation-file /tmp/gluster-container-validation-sNahWL/container-validation.json --distribution centos-stream --provenance /metadata/runs/20261201154434964-1c16a802/epel10-stable/centos-stream/provenance.json --package-provenance https://glusterfs.eliware.org/el10/x86_64/stable/provenance.json --base-image-digest sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33 --base-image quay.io/centos/centos:stream10 exited with 1",
+          "failed_at": "2026-12-01T15:45:59.288Z",
+          "log": null
+        },
+        "files": [],
+        "checksums_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "metadata_version": "0.1.0"
+      }
+    },
+    "/metadata/runs/20261201155539085-a2670286/": {
+      "path": "/metadata/runs/20261201155539085-a2670286/",
+      "entries": [
+        {
+          "name": "epel10-rolling",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:58:22.330Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/"
+        },
+        {
+          "name": "epel10-stable",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:57:02.823Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-stable/"
+        }
+      ],
+      "total": 2
+    },
+    "/metadata/runs/20261201155539085-a2670286/epel10-rolling/": {
+      "path": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/",
+      "entries": [
+        {
+          "name": "centos-stream",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:58:22.628Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/"
+        }
+      ],
+      "total": 1
+    },
+    "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/": {
+      "path": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/",
+      "entries": [
+        {
+          "name": "assets",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:58:22.416Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/assets/"
+        },
+        {
+          "name": "checksums.sha256",
+          "type": "file",
+          "size": 196,
+          "modified": "2026-12-01T15:58:22.445Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/checksums.sha256",
+          "sha256": "7c0214f93ab49d7c5369ae6d9ce964a1c41a6796994bb66e8fd62af2f9a929cd"
+        },
+        {
+          "name": "provenance.json",
+          "type": "file",
+          "size": 1977,
+          "modified": "2026-12-01T15:58:22.451Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/provenance.json",
+          "sha256": "7c219eeb1b17bba5829960c5589822da1cd2043a2afed3f2a43b812208d65428"
+        },
+        {
+          "name": "provenance.json.asc",
+          "type": "file",
+          "size": 228,
+          "modified": "2026-12-01T15:58:22.540Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/provenance.json.asc",
+          "sha256": "dbdb79cc5a6b265c8a0e6dee794b52641d575759fd26814522dcfb1ca216dfde"
+        }
+      ],
+      "total": 4,
+      "provenance": {
+        "schema": 1,
+        "generated": "2026-12-01T15:58:22Z",
+        "record": {
+          "kind": "image",
+          "run_id": "20261201155539085-a2670286",
+          "lane": "epel10-rolling",
+          "channel": "preview",
+          "version": "2026.12.01-40a6cd3b988e",
+          "distribution": "centos-stream",
+          "image": "ghcr.io/eliware/centos10-gluster:2026.12.01-40a6cd3b988e",
+          "digest": "sha256:1451c3ab6cbacfa40781add5b9113bfb17a5dcd99db27a12976f72e1fde55198",
+          "package_provenance": "https://glusterfs.eliware.org/el10/x86_64/previews/epel10-rolling-2026.11.25-40a6cd3b988e/provenance.json",
+          "package_repository": "https://glusterfs.eliware.org/el10/x86_64/previews/epel10-rolling-2026.11.25-40a6cd3b988e/",
+          "package_metadata_sha256": "fd1d26963ecb0814bb96a3b606eba5f365269ffb817f23951fa5101f78fb4e46",
+          "source": {
+            "ref": "devel",
+            "commit": "40a6cd3b988eac276d5fbb1bcc2f00eb800a6c73"
+          },
+          "packaging_commit": "b2787ca3b30ea0c28bc123b2fd9a6f1b99857a73",
+          "base_image": "quay.io/centos/centos:stream10",
+          "base_image_digest": "sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
+          "workflow": null,
+          "workflow_run_id": "20261201155539085-a2670286",
+          "build_log": "/mnt/pvc/gluster-build-workspaces/conductor/20261201155539085-a2670286/epel10-rolling/logs/image-centos-stream.log",
+          "workflow_url": "https://github.com/eliware/glusterfs-packaging/actions/runs/20261201155539085-a2670286"
+        },
+        "files": [
+          {
+            "label": "container-validation",
+            "path": "assets/container-validation.json",
+            "sha256": "bd285dc426eb991220d3be68c7dd7c451787d8fb8b6272ef9f95bbf681999498",
+            "size": 1899
+          },
+          {
+            "label": "image-build-log",
+            "path": "assets/image-centos-stream.log",
+            "sha256": "c34f66faba55014e0881df5781ccbb5cbde9871b2d914c6c929e3dc70ef78b7a",
+            "size": 51132
+          }
+        ],
+        "checksums_sha256": "7c0214f93ab49d7c5369ae6d9ce964a1c41a6796994bb66e8fd62af2f9a929cd",
+        "metadata_version": "0.1.0"
+      }
+    },
+    "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/assets/": {
+      "path": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/assets/",
+      "entries": [
+        {
+          "name": "container-validation.json",
+          "type": "file",
+          "size": 1899,
+          "modified": "2026-12-01T15:58:22.407Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/assets/container-validation.json",
+          "sha256": "bd285dc426eb991220d3be68c7dd7c451787d8fb8b6272ef9f95bbf681999498"
+        },
+        {
+          "name": "image-centos-stream.log",
+          "type": "file",
+          "size": 51132,
+          "modified": "2026-12-01T15:58:22.427Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-rolling/centos-stream/assets/image-centos-stream.log",
+          "sha256": "c34f66faba55014e0881df5781ccbb5cbde9871b2d914c6c929e3dc70ef78b7a"
+        }
+      ],
+      "total": 2,
+      "container-validation": {
+        "run_id": "20261201155539085-a2670286",
+        "generated": "2026-12-01T15:58:15Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "label": "CentOS Stream 10",
+            "container_core": {
+              "status": "passed",
+              "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.rpm-repository",
+            "org.eliware.gluster.rpm-metadata-sha256"
+          ]
+        }
+      }
+    },
+    "/metadata/runs/20261201155539085-a2670286/epel10-stable/": {
+      "path": "/metadata/runs/20261201155539085-a2670286/epel10-stable/",
+      "entries": [
+        {
+          "name": "centos-stream",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:57:03.166Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/"
+        }
+      ],
+      "total": 1
+    },
+    "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/": {
+      "path": "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/",
+      "entries": [
+        {
+          "name": "assets",
+          "type": "directory",
+          "size": null,
+          "modified": "2026-12-01T15:57:02.920Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/assets/"
+        },
+        {
+          "name": "checksums.sha256",
+          "type": "file",
+          "size": 196,
+          "modified": "2026-12-01T15:57:02.947Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/checksums.sha256",
+          "sha256": "786611255e77101595c49f32f4e4393a57ac983a7a0baf1f02a4fb5f328e4574"
+        },
+        {
+          "name": "provenance.json",
+          "type": "file",
+          "size": 1854,
+          "modified": "2026-12-01T15:57:02.953Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/provenance.json",
+          "sha256": "898c41ca1e1618468e0d05cdbb9c99f29657e9507883f7964e9aca69f104a741"
+        },
+        {
+          "name": "provenance.json.asc",
+          "type": "file",
+          "size": 228,
+          "modified": "2026-12-01T15:57:03.057Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/provenance.json.asc",
+          "sha256": "71ea5b7d78124a61d33afd30bcfd37f323f62ac2d402fff39f37acce7458db78"
+        }
+      ],
+      "total": 4,
+      "provenance": {
+        "schema": 1,
+        "generated": "2026-12-01T15:57:02Z",
+        "record": {
+          "kind": "image",
+          "run_id": "20261201155539085-a2670286",
+          "lane": "epel10-stable",
+          "channel": "stable",
+          "version": "11.2",
+          "distribution": "centos-stream",
+          "image": "ghcr.io/eliware/centos10-gluster:11.2",
+          "digest": "sha256:1906df7194612d89723e67008d529ee1b34a88f6cf0308c99fb8ff212f43f5e5",
+          "package_provenance": "https://glusterfs.eliware.org/el10/x86_64/stable/provenance.json",
+          "package_repository": "https://glusterfs.eliware.org/el10/x86_64/stable/",
+          "package_metadata_sha256": "001e6475818c779587723f1dca5c5019eea728b8d431b11185991c533222832e",
+          "source": {
+            "ref": "v11.2",
+            "commit": "15d3c0f8435814fdb7242a8a82fa5db140013d0a"
+          },
+          "packaging_commit": "b2787ca3b30ea0c28bc123b2fd9a6f1b99857a73",
+          "base_image": "quay.io/centos/centos:stream10",
+          "base_image_digest": "sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
+          "workflow": null,
+          "workflow_run_id": "20261201155539085-a2670286",
+          "build_log": "/mnt/pvc/gluster-build-workspaces/conductor/20261201155539085-a2670286/epel10-stable/logs/image-centos-stream.log",
+          "workflow_url": "https://github.com/eliware/glusterfs-packaging/actions/runs/20261201155539085-a2670286"
+        },
+        "files": [
+          {
+            "label": "container-validation",
+            "path": "assets/container-validation.json",
+            "sha256": "d4a465ea8509cc8dbe3aa01b9dcd22fd508cc5964cfc11f7cac8dd28e20a9eb9",
+            "size": 1899
+          },
+          {
+            "label": "image-build-log",
+            "path": "assets/image-centos-stream.log",
+            "sha256": "535672957fcc1260cbafa17995e66ae6df8e898d80a1492aff0b81ab0ae7a0f3",
+            "size": 51452
+          }
+        ],
+        "checksums_sha256": "786611255e77101595c49f32f4e4393a57ac983a7a0baf1f02a4fb5f328e4574",
+        "metadata_version": "0.1.0"
+      }
+    },
+    "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/assets/": {
+      "path": "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/assets/",
+      "entries": [
+        {
+          "name": "container-validation.json",
+          "type": "file",
+          "size": 1899,
+          "modified": "2026-12-01T15:57:02.905Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/assets/container-validation.json",
+          "sha256": "d4a465ea8509cc8dbe3aa01b9dcd22fd508cc5964cfc11f7cac8dd28e20a9eb9"
+        },
+        {
+          "name": "image-centos-stream.log",
+          "type": "file",
+          "size": 51452,
+          "modified": "2026-12-01T15:57:02.930Z",
+          "href": "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/assets/image-centos-stream.log",
+          "sha256": "535672957fcc1260cbafa17995e66ae6df8e898d80a1492aff0b81ab0ae7a0f3"
+        }
+      ],
+      "total": 2,
+      "container-validation": {
+        "run_id": "20261201155539085-a2670286",
+        "generated": "2026-12-01T15:56:54Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "label": "CentOS Stream 10",
+            "container_core": {
+              "status": "passed",
+              "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.rpm-repository",
+            "org.eliware.gluster.rpm-metadata-sha256"
           ]
         }
       }
