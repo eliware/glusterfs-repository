@@ -1,16 +1,16 @@
 {
   "channel": "stable",
-  "distribution": "centos-stream",
+  "distribution": "ubuntu",
   "version": "11.2",
-  "built": "2026-12-01T15:57:03.169Z",
-  "candidate": "epel10-stable-11.2",
+  "built": "2026-12-02T14:01:05.801Z",
+  "candidate": "ubuntu-stable-11.2",
   "source": {
     "ref": "v11.2",
     "commit": "15d3c0f8435814fdb7242a8a82fa5db140013d0a"
   },
   "validation": {
     "metadata_version": "0.1.0",
-    "generated": "2026-12-01T15:58:34.962Z",
+    "generated": "2026-12-02T14:01:59.606Z",
     "package_format": "multi-platform",
     "repository_integrity": {
       "status": "passed",
@@ -138,8 +138,8 @@
     ]
   },
   "container_validation": {
-    "run_id": "20261201155539085-a2670286",
-    "generated": "2026-12-01T15:56:54Z",
+    "run_id": "20261202140014412-7e463a81",
+    "generated": "2026-12-02T14:00:53Z",
     "repository_integrity": {
       "status": "passed",
       "detail": "published package metadata and image inputs verified"
@@ -173,11 +173,11 @@
     },
     "distributions": [
       {
-        "id": "centos-stream-10",
-        "label": "CentOS Stream 10",
+        "id": "ubuntu-noble",
+        "label": "Ubuntu 24.04 (noble)",
         "container_core": {
           "status": "passed",
-          "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
+          "detail": "volume start: smoke: success; volume stop: smoke: success; volume delete: smoke: success"
         },
         "repository_integrity": {
           "status": "passed",
@@ -202,8 +202,7 @@
         "org.eliware.gluster.distribution",
         "org.eliware.gluster.package-candidate",
         "org.eliware.gluster.package-provenance",
-        "org.eliware.gluster.rpm-repository",
-        "org.eliware.gluster.rpm-metadata-sha256"
+        "org.eliware.gluster.deb-repository"
       ]
     }
   },
@@ -216,27 +215,29 @@
     "detail": "stable RPM and DEB provenance validations reconciled"
   },
   "provenance": {
-    "url": "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/provenance.json"
+    "url": "/metadata/runs/20261202140014412-7e463a81/ubuntu-stable/ubuntu/provenance.json"
   },
-  "rpm_repo": "/el10/x86_64/stable/",
+  "deb_repos": {
+    "ubuntu": "/ubuntu/noble/amd64/stable/"
+  },
   "image": {
-    "repository": "ghcr.io/eliware/centos10-gluster",
-    "distribution": "centos-stream",
-    "package_candidate": "epel10-stable-11.2",
-    "base_image": "quay.io/centos/centos:stream10",
+    "repository": "ghcr.io/eliware/ubuntu24-gluster",
+    "distribution": "ubuntu",
+    "package_candidate": "ubuntu-stable-11.2",
+    "base_image": "ubuntu:24.04",
     "exact_tag": "11.2",
-    "reference": "ghcr.io/eliware/centos10-gluster:11.2",
-    "digest": "sha256:1906df7194612d89723e67008d529ee1b34a88f6cf0308c99fb8ff212f43f5e5",
+    "reference": "ghcr.io/eliware/ubuntu24-gluster:11.2",
+    "digest": "sha256:26db7bb2137933e09a4be109a463829ebfb17bd152ad89b4702565430b4c378e",
     "aliases": [],
     "base": {
-      "digest": "sha256:abf577fce5826c48210096f341287db694188426dcc0f8b68a02d0d96b936d33",
-      "short": "abf577fc"
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+      "short": "261d8cb4"
     },
     "provenance": {
-      "url": "/metadata/runs/20261201155539085-a2670286/epel10-stable/centos-stream/provenance.json"
+      "url": "/metadata/runs/20261202140014412-7e463a81/ubuntu-stable/ubuntu/provenance.json"
     },
     "package_provenance": {
-      "url": "https://glusterfs.eliware.org/el10/x86_64/stable/provenance.json"
+      "url": "https://glusterfs.eliware.org/ubuntu/noble/amd64/stable/provenance.json"
     }
   },
   "metadata_version": "0.1.0"
