@@ -1,0 +1,664 @@
+{
+  "schema": 1,
+  "generated": "2026-12-03T18:20:53Z",
+  "record": {
+    "kind": "package",
+    "run_id": "20261203180935850-5077b8ca",
+    "lane": "epel10-rolling",
+    "channel": "preview",
+    "version": "2026.12.03-12a9fe66612c",
+    "package_version": "2026.12.03-0.git12a9fe66612c",
+    "candidate": "/mnt/pvc/gluster-build-workspaces/conductor/20261203180935850-5077b8ca/epel10-rolling",
+    "candidate_id": "epel10-rolling-2026.12.03-12a9fe66612c",
+    "repository": "/el10/x86_64/previews/epel10-rolling-2026.12.03-12a9fe66612c/",
+    "provenance": "/el10/x86_64/previews/epel10-rolling-2026.12.03-12a9fe66612c/provenance.json",
+    "source": {
+      "ref": "devel",
+      "commit": "12a9fe66612c9a0dec9ee6838921d95fe769afae"
+    },
+    "packaging_commit": "885c2a18a5ad0e08e4a38601a36f6611769315b0",
+    "workflow": "rpm-package-build.yml",
+    "workflow_run_id": 47170617193,
+    "workflow_url": "https://github.com/eliware/glusterfs-packaging/actions/runs/47170617193",
+    "validation": {
+      "run_id": "20261203180935850-5077b8ca",
+      "generated": "2026-12-03T18:20:44Z",
+      "package_format": "rpm",
+      "repository_integrity": {
+        "status": "passed",
+        "detail": "candidate package metadata, checksums, and signatures verified"
+      },
+      "provenance_verification": {
+        "status": "passed",
+        "detail": "provenance generated, signed, and independently verified"
+      },
+      "checks": {
+        "install": {
+          "status": "passed"
+        },
+        "service_start": {
+          "status": "passed"
+        },
+        "volume_create_mount": {
+          "status": "passed"
+        },
+        "file_lifecycle": {
+          "status": "passed"
+        },
+        "volume_unmount_delete": {
+          "status": "passed"
+        },
+        "service_shutdown": {
+          "status": "passed"
+        }
+      },
+      "distributions": [
+        {
+          "id": "centos-stream-10",
+          "label": "CentOS Stream 10",
+          "image": "quay.io/centos/centos:stream10",
+          "package_core": {
+            "status": "passed"
+          },
+          "selinux": {
+            "status": "passed",
+            "detail": "module loaded; mode Disabled"
+          },
+          "repository_integrity": {
+            "status": "passed",
+            "detail": "candidate package metadata, checksums, and signatures verified"
+          },
+          "provenance_verification": {
+            "status": "passed",
+            "detail": "provenance generated, signed, and independently verified"
+          }
+        },
+        {
+          "id": "rocky-10",
+          "label": "Rocky Linux 10",
+          "image": "rockylinux/rockylinux:10",
+          "package_core": {
+            "status": "passed"
+          },
+          "selinux": {
+            "status": "passed",
+            "detail": "module loaded; mode Disabled"
+          },
+          "repository_integrity": {
+            "status": "passed",
+            "detail": "candidate package metadata, checksums, and signatures verified"
+          },
+          "provenance_verification": {
+            "status": "passed",
+            "detail": "provenance generated, signed, and independently verified"
+          }
+        },
+        {
+          "id": "almalinux-10",
+          "label": "AlmaLinux 10",
+          "image": "almalinux:10",
+          "package_core": {
+            "status": "passed"
+          },
+          "selinux": {
+            "status": "passed",
+            "detail": "module loaded; mode Disabled"
+          },
+          "repository_integrity": {
+            "status": "passed",
+            "detail": "candidate package metadata, checksums, and signatures verified"
+          },
+          "provenance_verification": {
+            "status": "passed",
+            "detail": "provenance generated, signed, and independently verified"
+          }
+        },
+        {
+          "id": "oracle-linux-10",
+          "label": "Oracle Linux 10",
+          "image": "oraclelinux:10",
+          "package_core": {
+            "status": "passed"
+          },
+          "selinux": {
+            "status": "passed",
+            "detail": "module loaded; mode Disabled"
+          },
+          "repository_integrity": {
+            "status": "passed",
+            "detail": "candidate package metadata, checksums, and signatures verified"
+          },
+          "provenance_verification": {
+            "status": "passed",
+            "detail": "provenance generated, signed, and independently verified"
+          }
+        }
+      ],
+      "metadata_version": "0.1.0",
+      "smoke_stages": {
+        "smoke1": {
+          "status": "passed"
+        },
+        "smoke2": {
+          "status": "passed",
+          "targets": [
+            "centos-stream-10",
+            "rocky-10",
+            "almalinux-10",
+            "oracle-linux-10"
+          ]
+        }
+      }
+    },
+    "smoke2": [
+      {
+        "target_os": "centos-stream-10",
+        "validation": {
+          "run_id": "20261203180935850-5077b8ca",
+          "generated": "2026-12-03T18:18:06Z",
+          "required_baseline": "centos-stream-10",
+          "checks": {
+            "install": {
+              "status": "passed"
+            },
+            "service_start": {
+              "status": "passed"
+            },
+            "volume_create_mount": {
+              "status": "passed"
+            },
+            "file_lifecycle": {
+              "status": "passed"
+            },
+            "volume_unmount_delete": {
+              "status": "passed"
+            },
+            "service_shutdown": {
+              "status": "passed"
+            }
+          },
+          "distributions": [
+            {
+              "id": "centos-stream-10",
+              "label": "CentOS Stream 10",
+              "image": "quay.io/centos/centos:stream10",
+              "package_core": {
+                "status": "passed"
+              },
+              "selinux": {
+                "status": "passed",
+                "detail": "module loaded; mode Disabled"
+              }
+            }
+          ],
+          "metadata_version": "0.1.0"
+        },
+        "workflow": "local-docker",
+        "run_id": "20261203180935850-5077b8ca"
+      },
+      {
+        "target_os": "rocky-10",
+        "validation": {
+          "run_id": "20261203180935850-5077b8ca",
+          "generated": "2026-12-03T18:19:50Z",
+          "required_baseline": "centos-stream-10",
+          "checks": {
+            "install": {
+              "status": "passed"
+            },
+            "service_start": {
+              "status": "passed"
+            },
+            "volume_create_mount": {
+              "status": "passed"
+            },
+            "file_lifecycle": {
+              "status": "passed"
+            },
+            "volume_unmount_delete": {
+              "status": "passed"
+            },
+            "service_shutdown": {
+              "status": "passed"
+            }
+          },
+          "distributions": [
+            {
+              "id": "rocky-10",
+              "label": "Rocky Linux 10",
+              "image": "rockylinux/rockylinux:10",
+              "package_core": {
+                "status": "passed"
+              },
+              "selinux": {
+                "status": "passed",
+                "detail": "module loaded; mode Disabled"
+              }
+            }
+          ],
+          "metadata_version": "0.1.0"
+        },
+        "workflow": "local-docker",
+        "run_id": "20261203180935850-5077b8ca"
+      },
+      {
+        "target_os": "almalinux-10",
+        "validation": {
+          "run_id": "20261203180935850-5077b8ca",
+          "generated": "2026-12-03T18:18:57Z",
+          "required_baseline": "centos-stream-10",
+          "checks": {
+            "install": {
+              "status": "passed"
+            },
+            "service_start": {
+              "status": "passed"
+            },
+            "volume_create_mount": {
+              "status": "passed"
+            },
+            "file_lifecycle": {
+              "status": "passed"
+            },
+            "volume_unmount_delete": {
+              "status": "passed"
+            },
+            "service_shutdown": {
+              "status": "passed"
+            }
+          },
+          "distributions": [
+            {
+              "id": "almalinux-10",
+              "label": "AlmaLinux 10",
+              "image": "almalinux:10",
+              "package_core": {
+                "status": "passed"
+              },
+              "selinux": {
+                "status": "passed",
+                "detail": "module loaded; mode Disabled"
+              }
+            }
+          ],
+          "metadata_version": "0.1.0"
+        },
+        "workflow": "local-docker",
+        "run_id": "20261203180935850-5077b8ca"
+      },
+      {
+        "target_os": "oracle-linux-10",
+        "validation": {
+          "run_id": "20261203180935850-5077b8ca",
+          "generated": "2026-12-03T18:20:44Z",
+          "required_baseline": "centos-stream-10",
+          "checks": {
+            "install": {
+              "status": "passed"
+            },
+            "service_start": {
+              "status": "passed"
+            },
+            "volume_create_mount": {
+              "status": "passed"
+            },
+            "file_lifecycle": {
+              "status": "passed"
+            },
+            "volume_unmount_delete": {
+              "status": "passed"
+            },
+            "service_shutdown": {
+              "status": "passed"
+            }
+          },
+          "distributions": [
+            {
+              "id": "oracle-linux-10",
+              "label": "Oracle Linux 10",
+              "image": "oraclelinux:10",
+              "package_core": {
+                "status": "passed"
+              },
+              "selinux": {
+                "status": "passed",
+                "detail": "module loaded; mode Disabled"
+              }
+            }
+          ],
+          "metadata_version": "0.1.0"
+        },
+        "workflow": "local-docker",
+        "run_id": "20261203180935850-5077b8ca"
+      }
+    ]
+  },
+  "files": [
+    {
+      "label": "build-log",
+      "path": "assets/47170617193-1-epel10-rolling-2026.12.03-12a9fe66612c.log",
+      "sha256": "e4300caae9905f58df8ad1e0a77ebbbeab08915cda08f78e609cb9c39f767df0",
+      "size": 1117345
+    },
+    {
+      "label": "package-smoke-2",
+      "path": "assets/smoke-2.json",
+      "sha256": "8afa18a79356c53a47fef90e2d521f0ae89c03df2c10d8b705961e858c512adf",
+      "size": 4458
+    },
+    {
+      "label": "package-validation",
+      "path": "assets/validation.json",
+      "sha256": "5146ece31a17465720b0499e29c51816eac689f6ab55e38e3d24a6e22f551dbc",
+      "size": 3358
+    },
+    {
+      "label": "glusterfs-2026.12.03-0.0.git12a9fe66612c.el10.src.rpm",
+      "path": "glusterfs-2026.12.03-0.0.git12a9fe66612c.el10.src.rpm",
+      "sha256": "65a6759b86950adb70b285de5020564ef068e220966a40596c22db8b10c8b724",
+      "size": 5388030
+    },
+    {
+      "label": "glusterfs-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "9f0c6c5c8e9852b433a8781da333cd340dce1c6ce5c7f49b22f9e43257614906",
+      "size": 607526
+    },
+    {
+      "label": "glusterfs-cli-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-cli-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "5a931e389f235ae8659c8c3a844f479b89fc73d73d641be0c295453dc2e34ba8",
+      "size": 189161
+    },
+    {
+      "label": "glusterfs-cli-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-cli-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "c9729caf56d14145bbba32fb0f449e13a29e42a929d93fb0c259fd953af2188b",
+      "size": 429866
+    },
+    {
+      "label": "glusterfs-client-xlators-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-client-xlators-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "d94378e0d20d0423e32cd734f2459c63683b16a4458adadf97b1382a4edd5f19",
+      "size": 803437
+    },
+    {
+      "label": "glusterfs-client-xlators-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-client-xlators-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "629439cb5e26cd232795fe26dc25aff5137487134335db4c38bc24faef7648f2",
+      "size": 2814038
+    },
+    {
+      "label": "glusterfs-cloudsync-plugins-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-cloudsync-plugins-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "e9ce3dfd93a06b37bba9667d3b900c8ba33d9843a52a6e43eb4df5fdf07e1dc6",
+      "size": 25271
+    },
+    {
+      "label": "glusterfs-cloudsync-plugins-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-cloudsync-plugins-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "cdfa91d36dc8487c2086ff234c6fc15824f3b9a25dab426c93bfd74ccf255be1",
+      "size": 93481
+    },
+    {
+      "label": "glusterfs-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "690df3c15ee54fb194aefd91c89dcbc15f505f3bed8e31edb0baf88e18af6f4b",
+      "size": 2067570
+    },
+    {
+      "label": "glusterfs-debugsource-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-debugsource-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "48b1e97647d67663dded42351bd530a6b792ed1f674725005381e9901fb29555",
+      "size": 26664
+    },
+    {
+      "label": "glusterfs-events-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-events-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "4686e33e34e39249dea18a492902d799fed4bfd7e62a22e9499f03abb0c2a6ac",
+      "size": 38763
+    },
+    {
+      "label": "glusterfs-extra-xlators-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-extra-xlators-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "cbd2c616b95466d2be84ce6923991010ec797b5df85daf99257024b67595f5fc",
+      "size": 36241
+    },
+    {
+      "label": "glusterfs-extra-xlators-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-extra-xlators-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "06f62f0033108e4282c1b7bc50860c96ba0a732f69d366560f16de09705213e8",
+      "size": 106314
+    },
+    {
+      "label": "glusterfs-fuse-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-fuse-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "95ed6e7b736c51cf59dd434d546e860c6ce87908d5e7258dd329dc4f789f8933",
+      "size": 140865
+    },
+    {
+      "label": "glusterfs-fuse-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-fuse-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "cc06a683a617a0060aa6f9a158951579e563749e50b326bbd0827bd964dff837",
+      "size": 340846
+    },
+    {
+      "label": "glusterfs-ganesha-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-ganesha-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "daca7f93e14b42a4059aca0bcf355085a6269128da5ada3f0fe7f9faad357818",
+      "size": 28033
+    },
+    {
+      "label": "glusterfs-geo-replication-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-geo-replication-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "49ae158edfa130858d2bc6c736c7828ebc72a80a9310d98a9bcba1828fe7de38",
+      "size": 227000
+    },
+    {
+      "label": "glusterfs-geo-replication-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-geo-replication-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "527e8e3f0eb50ec126261d2f4d11042bc4f621e4d891d3cbe81bc51705280577",
+      "size": 55074
+    },
+    {
+      "label": "glusterfs-gnfs-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-gnfs-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "7eec5efa1f649b6e00b3f501e6b0a38afbeeb886259b6aaa644695fba642285c",
+      "size": 148078
+    },
+    {
+      "label": "glusterfs-gnfs-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-gnfs-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "ba3e36a4bbb14aaa2c665a5e40a6ae5931abff8ebe4599118c67ff10261d3747",
+      "size": 477016
+    },
+    {
+      "label": "glusterfs-regression-tests-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-regression-tests-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "fd2241cc2c4a6bf62a1630cf0462c8d0e3868273b68c9be660c131d2b144ba49",
+      "size": 489464
+    },
+    {
+      "label": "glusterfs-resource-agents-2026.12.03-0.0.git12a9fe66612c.el10.noarch.rpm",
+      "path": "glusterfs-resource-agents-2026.12.03-0.0.git12a9fe66612c.el10.noarch.rpm",
+      "sha256": "013afabb2097cb9855fc8500c255eb30c5ffa07ca1fb5e42a9e6ed9e429c1682",
+      "size": 11199
+    },
+    {
+      "label": "glusterfs-selinux-2.0.1-1.el10.noarch.rpm",
+      "path": "glusterfs-selinux-2.0.1-1.el10.noarch.rpm",
+      "sha256": "fbd5f504d921cd7acb6fe71b4a1358b64a699ce6fe9c452c5ebb5f0e9122f904",
+      "size": 25978
+    },
+    {
+      "label": "glusterfs-selinux-2.0.1-1.el10.src.rpm",
+      "path": "glusterfs-selinux-2.0.1-1.el10.src.rpm",
+      "sha256": "83152767d47f86651ff825b376fbd32389c9049eb25c327d4344845c3c759257",
+      "size": 17155
+    },
+    {
+      "label": "glusterfs-server-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-server-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "b2dfb1e491f006a648ca8961be9a285ded32e3515c67f99d2ab0dfa45d6add98",
+      "size": 1305065
+    },
+    {
+      "label": "glusterfs-server-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-server-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "8832335d465ea629da1317d847b57fb6ccbd1ad0d37eabc3cd56cfd7a4fcacc0",
+      "size": 3512270
+    },
+    {
+      "label": "glusterfs-thin-arbiter-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-thin-arbiter-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "c6452b5d99363b40f1518d1de5ee399037564952503dc10fb1d8cedc5ff2938a",
+      "size": 21485
+    },
+    {
+      "label": "glusterfs-thin-arbiter-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "glusterfs-thin-arbiter-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "2ee80487ab44d8854fd268379d768d7b4d539849f6dfb1c6fda4270280efa7e6",
+      "size": 50990
+    },
+    {
+      "label": "libgfapi-devel-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfapi-devel-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "09cabd451806520a7d7fd5ba5e27454d1183c0498cd71b7a6f9c2d8f25aefe43",
+      "size": 23541
+    },
+    {
+      "label": "libgfapi0-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfapi0-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "1ef827103f95ccc886c02e50a61d81dc3f9d7930f560348134e73fa7a60789fc",
+      "size": 97664
+    },
+    {
+      "label": "libgfapi0-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfapi0-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "de732288249f0f14f02bc5eb068ff975e8afe8a3daa55bc1da8e49065d946185",
+      "size": 275931
+    },
+    {
+      "label": "libgfchangelog-devel-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfchangelog-devel-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "5ebb35a4e5d2d883c2ce2702fd14214007feb5bbea22ffc1fd407c3e7d8c3821",
+      "size": 10043
+    },
+    {
+      "label": "libgfchangelog0-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfchangelog0-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "42906f00a9da3fa3f7dab0af8a95a4de79985d96c074ca0773434642371da998",
+      "size": 35131
+    },
+    {
+      "label": "libgfchangelog0-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfchangelog0-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "0580afb730b611a15b69e4b5e1f0faa29083d01d9a57b94186bfdeb409c8050e",
+      "size": 102743
+    },
+    {
+      "label": "libgfrpc-devel-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfrpc-devel-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "f91755a7c9b8ebd5cae37e59ddeddd75a95c80a68d91540960d303f72f3d669d",
+      "size": 46320
+    },
+    {
+      "label": "libgfrpc0-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfrpc0-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "cfb0ef13796a9fe1751fe06611da3347c9328a5bede5ca6a24f1a7422c3ec622",
+      "size": 54376
+    },
+    {
+      "label": "libgfrpc0-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfrpc0-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "be81dbd2ed37ff495d4efcb96516eac6d7f0197cf8e987f3b5c5bcc8ffc45b7e",
+      "size": 159854
+    },
+    {
+      "label": "libgfxdr-devel-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfxdr-devel-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "47f2a0302408a477470ac62b8b3a33edbda28ba276dd14c07321f94450d40437",
+      "size": 8177
+    },
+    {
+      "label": "libgfxdr0-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfxdr0-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "26a8104a7f8f06c8f790880b78c7d5089a861678688e7960604dcadfa7f84fb6",
+      "size": 31512
+    },
+    {
+      "label": "libgfxdr0-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libgfxdr0-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "0dadc5b8bfc1e978a145eebcd0937ee8cf0ad9e4f852cfa44129a2090058d3ae",
+      "size": 110842
+    },
+    {
+      "label": "libglusterfs-devel-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libglusterfs-devel-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "28e8e6a9b2ccc3c58f59d4d8751b406959f85f2ce8cb21008794d4964ec836c9",
+      "size": 117429
+    },
+    {
+      "label": "libglusterfs0-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libglusterfs0-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "d6432ea4ec5b3fc8198a9949bc3c78a5a43b4dd2b7e6329b73d979f239db4a2f",
+      "size": 297073
+    },
+    {
+      "label": "libglusterfs0-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "libglusterfs0-debuginfo-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "10b5e9e8e89c983f856a6b360cdeb2b029258dbb8469e2b70a9788292f3b5839",
+      "size": 913557
+    },
+    {
+      "label": "python3-gluster-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "path": "python3-gluster-2026.12.03-0.0.git12a9fe66612c.el10.x86_64.rpm",
+      "sha256": "329403e711d2b4fbdee958e40210b0c930dd4f205d39b43bde97061c58c48ff5",
+      "size": 17669
+    },
+    {
+      "label": "repodata/10eed0f847e8668a3eba121c4be3501580c517580027b7fc571bb32b39231f98-filelists.xml.zst",
+      "path": "repodata/10eed0f847e8668a3eba121c4be3501580c517580027b7fc571bb32b39231f98-filelists.xml.zst",
+      "sha256": "10eed0f847e8668a3eba121c4be3501580c517580027b7fc571bb32b39231f98",
+      "size": 18984
+    },
+    {
+      "label": "repodata/af07314bc5e706edbdb48cc1a20d8338518e8c3d5e6c7202c4cd768afbba1494-other.xml.zst",
+      "path": "repodata/af07314bc5e706edbdb48cc1a20d8338518e8c3d5e6c7202c4cd768afbba1494-other.xml.zst",
+      "sha256": "af07314bc5e706edbdb48cc1a20d8338518e8c3d5e6c7202c4cd768afbba1494",
+      "size": 2858
+    },
+    {
+      "label": "repodata/b47e6ad692ab60e5d2b4881cbbf21ee45352ad7b5c04cd231fda880920e37958-primary.xml.zst",
+      "path": "repodata/b47e6ad692ab60e5d2b4881cbbf21ee45352ad7b5c04cd231fda880920e37958-primary.xml.zst",
+      "sha256": "b47e6ad692ab60e5d2b4881cbbf21ee45352ad7b5c04cd231fda880920e37958",
+      "size": 10251
+    },
+    {
+      "label": "repodata/repomd.xml",
+      "path": "repodata/repomd.xml",
+      "sha256": "df7c46859c15e07b35d9b6a00046e4ca7e26cd351f611390b689e9697d2f93e4",
+      "size": 1561
+    },
+    {
+      "label": "repodata/repomd.xml.asc",
+      "path": "repodata/repomd.xml.asc",
+      "sha256": "d1db6a851fb27a824adb6964aa2a68ef250099697251bb54e73ec8fc3ced5bf4",
+      "size": 228
+    },
+    {
+      "label": "SHA256SUMS",
+      "path": "SHA256SUMS",
+      "sha256": "ae02bb06cae73cabe0816d3c02ee39cd6c0f0583d0bac525ebd059b0dfe08e61",
+      "size": 5841
+    },
+    {
+      "label": "SHA256SUMS.asc",
+      "path": "SHA256SUMS.asc",
+      "sha256": "d1b8fa5cc60a5e775c368eabf9004e0402ce7e2769f886febf52f73324643e00",
+      "size": 228
+    }
+  ],
+  "checksums_sha256": "b6e2ca5ff1307010b000f73bab99d1a7adfa91d2bdba7fd45a064c37f3013a18",
+  "metadata_version": "0.1.0"
+}

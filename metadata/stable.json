@@ -1,16 +1,16 @@
 {
   "channel": "stable",
-  "distribution": "ubuntu",
+  "distribution": "oracle",
   "version": "11.2",
-  "built": "2026-12-02T14:01:05.801Z",
-  "candidate": "ubuntu-stable-11.2",
+  "built": "2026-12-03T18:10:20.728Z",
+  "candidate": "epel10-stable-11.2",
   "source": {
     "ref": "v11.2",
     "commit": "15d3c0f8435814fdb7242a8a82fa5db140013d0a"
   },
   "validation": {
     "metadata_version": "0.1.0",
-    "generated": "2026-12-02T14:01:59.606Z",
+    "generated": "2026-12-03T18:27:49.058Z",
     "package_format": "multi-platform",
     "repository_integrity": {
       "status": "passed",
@@ -138,8 +138,8 @@
     ]
   },
   "container_validation": {
-    "run_id": "20261202140014412-7e463a81",
-    "generated": "2026-12-02T14:00:53Z",
+    "run_id": "20261203180935850-5077b8ca",
+    "generated": "2026-12-03T18:10:03Z",
     "repository_integrity": {
       "status": "passed",
       "detail": "published package metadata and image inputs verified"
@@ -173,11 +173,11 @@
     },
     "distributions": [
       {
-        "id": "ubuntu-noble",
-        "label": "Ubuntu 24.04 (noble)",
+        "id": "oracle-linux-10",
+        "label": "Oracle Linux 10",
         "container_core": {
           "status": "passed",
-          "detail": "volume start: smoke: success; volume stop: smoke: success; volume delete: smoke: success"
+          "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
         },
         "repository_integrity": {
           "status": "passed",
@@ -202,7 +202,8 @@
         "org.eliware.gluster.distribution",
         "org.eliware.gluster.package-candidate",
         "org.eliware.gluster.package-provenance",
-        "org.eliware.gluster.deb-repository"
+        "org.eliware.gluster.rpm-repository",
+        "org.eliware.gluster.rpm-metadata-sha256"
       ]
     }
   },
@@ -215,29 +216,27 @@
     "detail": "stable RPM and DEB provenance validations reconciled"
   },
   "provenance": {
-    "url": "/metadata/runs/20261202140014412-7e463a81/ubuntu-stable/ubuntu/provenance.json"
+    "url": "/metadata/runs/20261203180935850-5077b8ca/epel10-stable/oracle/provenance.json"
   },
-  "deb_repos": {
-    "ubuntu": "/ubuntu/noble/amd64/stable/"
-  },
+  "rpm_repo": "/el10/x86_64/stable/",
   "image": {
-    "repository": "ghcr.io/eliware/ubuntu24-gluster",
-    "distribution": "ubuntu",
-    "package_candidate": "ubuntu-stable-11.2",
-    "base_image": "ubuntu:24.04",
+    "repository": "ghcr.io/eliware/oracle10-gluster",
+    "distribution": "oracle",
+    "package_candidate": "epel10-stable-11.2",
+    "base_image": "oraclelinux:10",
     "exact_tag": "11.2",
-    "reference": "ghcr.io/eliware/ubuntu24-gluster:11.2",
-    "digest": "sha256:26db7bb2137933e09a4be109a463829ebfb17bd152ad89b4702565430b4c378e",
+    "reference": "ghcr.io/eliware/oracle10-gluster:11.2",
+    "digest": "sha256:dced8c1ecde00522ec2e03705902c4524803390acd52e636c144a7c22096f58f",
     "aliases": [],
     "base": {
-      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
-      "short": "261d8cb4"
+      "digest": "sha256:f09fc6095d4c8ac0b68a68c4a45bb31b0a25a79a7b7081c78a6ba5c7bfb78f9d",
+      "short": "f09fc609"
     },
     "provenance": {
-      "url": "/metadata/runs/20261202140014412-7e463a81/ubuntu-stable/ubuntu/provenance.json"
+      "url": "/metadata/runs/20261203180935850-5077b8ca/epel10-stable/oracle/provenance.json"
     },
     "package_provenance": {
-      "url": "https://glusterfs.eliware.org/ubuntu/noble/amd64/stable/provenance.json"
+      "url": "https://glusterfs.eliware.org/el10/x86_64/stable/provenance.json"
     }
   },
   "metadata_version": "0.1.0"

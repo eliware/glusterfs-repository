@@ -1,0 +1,258 @@
+{
+  "schema": 1,
+  "generated": "2026-12-03T18:21:12Z",
+  "record": {
+    "kind": "package",
+    "run_id": "20261203180935850-5077b8ca",
+    "lane": "ubuntu-rolling",
+    "channel": "preview",
+    "version": "2026.12.03-12a9fe66612c",
+    "package_version": "2026.12.03~rolling.g12a9fe66612c-1",
+    "candidate": "/mnt/pvc/gluster-build-workspaces/conductor/20261203180935850-5077b8ca/ubuntu-rolling",
+    "candidate_id": "ubuntu-rolling-2026.12.03-12a9fe66612c",
+    "repository": "/ubuntu/noble/amd64/previews/ubuntu-rolling-2026.12.03-12a9fe66612c/",
+    "provenance": "/ubuntu/noble/amd64/previews/ubuntu-rolling-2026.12.03-12a9fe66612c/provenance.json",
+    "source": {
+      "ref": "devel",
+      "commit": "12a9fe66612c9a0dec9ee6838921d95fe769afae"
+    },
+    "packaging_commit": "885c2a18a5ad0e08e4a38601a36f6611769315b0",
+    "workflow": "deb-package-build.yml",
+    "workflow_run_id": 47170617229,
+    "workflow_url": "https://github.com/eliware/glusterfs-packaging/actions/runs/47170617229",
+    "validation": {
+      "run_id": "20261203180935850-5077b8ca",
+      "generated": "2026-12-03T18:21:10Z",
+      "package_format": "deb",
+      "repository_integrity": {
+        "status": "passed",
+        "detail": "candidate package metadata, checksums, and signatures verified"
+      },
+      "provenance_verification": {
+        "status": "passed",
+        "detail": "provenance generated, signed, and independently verified"
+      },
+      "checks": {
+        "install": {
+          "status": "passed"
+        },
+        "service_start": {
+          "status": "passed"
+        },
+        "volume_create_mount": {
+          "status": "passed"
+        },
+        "file_lifecycle": {
+          "status": "passed"
+        },
+        "volume_unmount_delete": {
+          "status": "passed"
+        },
+        "service_shutdown": {
+          "status": "passed"
+        }
+      },
+      "distributions": [
+        {
+          "id": "ubuntu-noble",
+          "label": "Ubuntu 24.04 (noble)",
+          "image": "ubuntu:24.04",
+          "package_format": "deb",
+          "package_core": {
+            "status": "passed"
+          },
+          "repository_integrity": {
+            "status": "passed",
+            "detail": "candidate package metadata, checksums, and signatures verified"
+          },
+          "provenance_verification": {
+            "status": "passed",
+            "detail": "provenance generated, signed, and independently verified"
+          }
+        }
+      ],
+      "metadata_version": "0.1.0",
+      "smoke_stages": {
+        "smoke1": {
+          "status": "passed"
+        },
+        "smoke2": {
+          "status": "passed",
+          "targets": [
+            "ubuntu-noble"
+          ]
+        }
+      }
+    },
+    "smoke2": [
+      {
+        "target_os": "ubuntu-noble",
+        "validation": {
+          "run_id": "20261203180935850-5077b8ca",
+          "generated": "2026-12-03T18:21:10.047Z",
+          "package_format": "deb",
+          "repository_integrity": {
+            "status": "not-tested",
+            "detail": "verified by the conductor after publication"
+          },
+          "provenance_verification": {
+            "status": "not-tested",
+            "detail": "generated and verified by the conductor after publication"
+          },
+          "checks": {
+            "install": {
+              "status": "passed"
+            },
+            "service_start": {
+              "status": "passed"
+            },
+            "volume_create_mount": {
+              "status": "passed"
+            },
+            "file_lifecycle": {
+              "status": "passed"
+            },
+            "volume_unmount_delete": {
+              "status": "passed"
+            },
+            "service_shutdown": {
+              "status": "passed"
+            }
+          },
+          "distributions": [
+            {
+              "id": "ubuntu-noble",
+              "label": "Ubuntu 24.04 (noble)",
+              "image": "ubuntu:24.04",
+              "package_format": "deb",
+              "package_core": {
+                "status": "passed"
+              }
+            }
+          ],
+          "metadata_version": "0.1.0"
+        },
+        "workflow": "local-docker",
+        "run_id": "20261203180935850-5077b8ca"
+      }
+    ]
+  },
+  "files": [
+    {
+      "label": "build-log",
+      "path": "assets/47170617229-1-ubuntu-rolling-2026.12.03-12a9fe66612c.log",
+      "sha256": "8397ac459e60cfb1f015153853d4e9d09c37067935ac5807fb6a218f463c3b8f",
+      "size": 1774430
+    },
+    {
+      "label": "package-smoke-2",
+      "path": "assets/smoke-2.json",
+      "sha256": "6958d2b469fea170c8bdafd06aafdeae93360a427c35c69bdf0434c487a85a87",
+      "size": 1306
+    },
+    {
+      "label": "package-validation",
+      "path": "assets/validation.json",
+      "sha256": "ad36dcb69c57881d8bee2e16b2d49094ebbe63df8d42a0027018e70e3c94c634",
+      "size": 1469
+    },
+    {
+      "label": "dists/stable/InRelease",
+      "path": "dists/stable/InRelease",
+      "sha256": "20e2c130f90ae2e8d1b51f68f29c5ef57d9a9a9975e9b43907376bd32420227d",
+      "size": 1782
+    },
+    {
+      "label": "dists/stable/main/binary-amd64/Packages",
+      "path": "dists/stable/main/binary-amd64/Packages",
+      "sha256": "bb36c2ef5cf14324376197d1a4605ce1b0ef7966d6a101d101d67eeccdc28980",
+      "size": 13353
+    },
+    {
+      "label": "dists/stable/main/binary-amd64/Packages.gz",
+      "path": "dists/stable/main/binary-amd64/Packages.gz",
+      "sha256": "0bfc5a1b6d1daf94536400649aa9f4173c283e2c44b61b53c1e782d3ee097564",
+      "size": 2434
+    },
+    {
+      "label": "dists/stable/main/binary-amd64/Packages.xz",
+      "path": "dists/stable/main/binary-amd64/Packages.xz",
+      "sha256": "89f4ad429e10404fc06eaa559ea4e2371200502f53481bd35932a40f29044698",
+      "size": 2356
+    },
+    {
+      "label": "dists/stable/Release",
+      "path": "dists/stable/Release",
+      "sha256": "ffbe90f773889e93b68b7e9b070dcf99ea9417efb0f45051777484c8caba3cfd",
+      "size": 1505
+    },
+    {
+      "label": "dists/stable/Release.gpg",
+      "path": "dists/stable/Release.gpg",
+      "sha256": "865edb97145204bef8664e474ba9cc1c1dd1f3c5d2e2d2d2ff4e4bba021e220a",
+      "size": 228
+    },
+    {
+      "label": "pool/main/g/glusterfs/glusterfs-cli_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/glusterfs-cli_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "sha256": "32c0f3b95ec729fc51f6261c54c61c0b784e03849944d19eb6b57f6fe5885225",
+      "size": 179340
+    },
+    {
+      "label": "pool/main/g/glusterfs/glusterfs-client_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/glusterfs-client_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "sha256": "9ecf861ba51b71d3b8dfcf0417655fac952f2e8c6cdd349a9fdf1f046adb77d9",
+      "size": 30532
+    },
+    {
+      "label": "pool/main/g/glusterfs/glusterfs-common_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/glusterfs-common_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "sha256": "6ef39b42c05127a2a5a433c9ffd9b3d0d74270264136f74cb5671557d23308e4",
+      "size": 2556212
+    },
+    {
+      "label": "pool/main/g/glusterfs/glusterfs-server_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/glusterfs-server_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "sha256": "255701b36c8b3b575cb28f6e11c07474f243512786850dfdc57f267f114cc108",
+      "size": 26898
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfapi0_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfapi0_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "sha256": "811c5aa4565c557a433a7a4f7317d5b524738c5330b89a2e132846582e9fc3db",
+      "size": 83708
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfchangelog0_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfchangelog0_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "sha256": "f5ca9db6fa40af8587237acf8c487a594a0d7f39d511f96d239ca622405cd11d",
+      "size": 29722
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfrpc0_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfrpc0_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "sha256": "8da1a29734a92c546b865f7250a24466cc8560760b8cb05b9578f81e99e67116",
+      "size": 44828
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfxdr0_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfxdr0_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "sha256": "3e4b9adc9383d3675083c81d132dcd1afa2481b04d232e92d2865af31718e87b",
+      "size": 20196
+    },
+    {
+      "label": "pool/main/g/glusterfs/libglusterfs-dev_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libglusterfs-dev_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "sha256": "29e5a50e783907e667c5e29eb5819ddf5638849e2de2417b795f6eb9406aa16f",
+      "size": 147196
+    },
+    {
+      "label": "pool/main/g/glusterfs/libglusterfs0_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libglusterfs0_2026.12.03~rolling.g12a9fe66612c-1_amd64.deb",
+      "sha256": "e0f00aef01489a3d325714d0ec35e0e48d53ab88375717e65e67f8d00dd403c5",
+      "size": 268838
+    }
+  ],
+  "checksums_sha256": "a6346f8eddce812df969c446753d45d30fbbbde1db9b4379bb770e7011d6b761",
+  "metadata_version": "0.1.0"
+}

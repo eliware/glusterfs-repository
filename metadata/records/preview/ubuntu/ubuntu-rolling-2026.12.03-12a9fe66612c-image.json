@@ -1,0 +1,179 @@
+{
+  "channel": "preview",
+  "distribution": "ubuntu",
+  "version": "2026.12.03-12a9fe66612c",
+  "built": "2026-12-03T18:26:57.100Z",
+  "candidate": "ubuntu-rolling-2026.12.03-12a9fe66612c",
+  "source": {
+    "ref": "devel",
+    "commit": "12a9fe66612c9a0dec9ee6838921d95fe769afae"
+  },
+  "validation": {
+    "run_id": "20261203180935850-5077b8ca",
+    "generated": "2026-12-03T18:21:10Z",
+    "package_format": "deb",
+    "repository_integrity": {
+      "status": "passed",
+      "detail": "candidate package metadata, checksums, and signatures verified"
+    },
+    "provenance_verification": {
+      "status": "passed",
+      "detail": "provenance generated, signed, and independently verified"
+    },
+    "checks": {
+      "install": {
+        "status": "passed"
+      },
+      "service_start": {
+        "status": "passed"
+      },
+      "volume_create_mount": {
+        "status": "passed"
+      },
+      "file_lifecycle": {
+        "status": "passed"
+      },
+      "volume_unmount_delete": {
+        "status": "passed"
+      },
+      "service_shutdown": {
+        "status": "passed"
+      }
+    },
+    "distributions": [
+      {
+        "id": "ubuntu-noble",
+        "label": "Ubuntu 24.04 (noble)",
+        "image": "ubuntu:24.04",
+        "package_format": "deb",
+        "package_core": {
+          "status": "passed"
+        },
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "candidate package metadata, checksums, and signatures verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        }
+      }
+    ],
+    "metadata_version": "0.1.0",
+    "smoke_stages": {
+      "smoke1": {
+        "status": "passed"
+      },
+      "smoke2": {
+        "status": "passed",
+        "targets": [
+          "ubuntu-noble"
+        ]
+      }
+    }
+  },
+  "container_validation": {
+    "run_id": "20261203180935850-5077b8ca",
+    "generated": "2026-12-03T18:26:51Z",
+    "repository_integrity": {
+      "status": "passed",
+      "detail": "published package metadata and image inputs verified"
+    },
+    "provenance_verification": {
+      "status": "passed",
+      "detail": "provenance generated, signed, and independently verified"
+    },
+    "checks": {
+      "install": {
+        "status": "passed"
+      },
+      "cli_available": {
+        "status": "passed"
+      },
+      "volume_create_mount": {
+        "status": "passed"
+      },
+      "file_lifecycle": {
+        "status": "passed"
+      },
+      "volume_unmount_delete": {
+        "status": "passed"
+      },
+      "service_shutdown": {
+        "status": "passed"
+      },
+      "image_labels": {
+        "status": "passed"
+      }
+    },
+    "distributions": [
+      {
+        "id": "ubuntu-noble",
+        "label": "Ubuntu 24.04 (noble)",
+        "container_core": {
+          "status": "passed",
+          "detail": "volume start: smoke: success; volume stop: smoke: success; volume delete: smoke: success"
+        },
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        }
+      }
+    ],
+    "metadata_version": "0.1.0",
+    "image_labels": {
+      "status": "passed",
+      "fields": [
+        "org.opencontainers.image.version",
+        "org.opencontainers.image.revision",
+        "org.eliware.gluster.base-image.digest",
+        "org.eliware.gluster.base-image.reference",
+        "org.eliware.gluster.source-ref",
+        "org.eliware.gluster.source-commit",
+        "org.eliware.gluster.distribution",
+        "org.eliware.gluster.package-candidate",
+        "org.eliware.gluster.package-provenance",
+        "org.eliware.gluster.deb-repository"
+      ]
+    }
+  },
+  "repository_integrity": {
+    "status": "passed",
+    "detail": "candidate package metadata, checksums, and signatures verified"
+  },
+  "provenance_verification": {
+    "status": "passed",
+    "detail": "provenance generated, signed, and independently verified"
+  },
+  "provenance": {
+    "url": "/metadata/runs/20261203180935850-5077b8ca/ubuntu-rolling/ubuntu/provenance.json"
+  },
+  "deb_repos": {
+    "ubuntu": "/ubuntu/noble/amd64/previews/ubuntu-rolling-2026.12.03-12a9fe66612c/"
+  },
+  "image": {
+    "repository": "ghcr.io/eliware/ubuntu24-gluster",
+    "distribution": "ubuntu",
+    "package_candidate": "ubuntu-rolling-2026.12.03-12a9fe66612c",
+    "base_image": "ubuntu:24.04",
+    "exact_tag": "2026.12.03-12a9fe66612c",
+    "reference": "ghcr.io/eliware/ubuntu24-gluster:2026.12.03-12a9fe66612c",
+    "digest": "sha256:a66fd4045556fe666b3b13fb2f38d21b7afeb0f07f1a2ea1e60c1bbe21af258f",
+    "aliases": [],
+    "base": {
+      "digest": "sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391",
+      "short": "168a88cc"
+    },
+    "provenance": {
+      "url": "/metadata/runs/20261203180935850-5077b8ca/ubuntu-rolling/ubuntu/provenance.json"
+    },
+    "package_provenance": {
+      "url": "https://glusterfs.eliware.org/ubuntu/noble/amd64/previews/ubuntu-rolling-2026.12.03-12a9fe66612c/provenance.json"
+    }
+  },
+  "metadata_version": "0.1.0"
+}
