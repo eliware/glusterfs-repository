@@ -1,0 +1,426 @@
+Package: glusterfs-cli
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 504
+Depends: libc6 (>= 2.34), libgfrpc0 (>= 2026.12.08~rolling.gef9c84ebffe4), libgfxdr0 (>= 2026.12.08~rolling.gef9c84ebffe4), libglusterfs0 (>= 2026.12.08~rolling.gef9c84ebffe4), libreadline8 (>= 6.0), libtirpc3 (>= 1.1.4), libxml2 (>= 2.7.4)
+Breaks: glusterfs-server (<< 9.3-2)
+Replaces: glusterfs-server (<< 9.3-2)
+Filename: pool/main/g/glusterfs/glusterfs-cli_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 173840
+MD5sum: 1daeddd2cae4439b07ab6d6f812dc0db
+SHA1: c112d3c30af4db8113f7b68ba316aa3b3e43da46
+SHA256: b2523d39c2489a50f09d073eee28fba6a9a8acdb5136229e873a65ece004f713
+Section: admin
+Multi-Arch: foreign
+Homepage: https://www.gluster.org/
+Description: clustered file-system (cli package)
+ GlusterFS is a clustered file-system capable of scaling to several
+ peta-bytes. It aggregates various storage bricks over Infiniband RDMA
+ or TCP/IP interconnect into one large parallel network file
+ system. GlusterFS is one of the most sophisticated file system in
+ terms of features and extensibility. It borrows a powerful concept
+ called Translators from GNU Hurd kernel. Much of the code in GlusterFS
+ is in userspace and easily manageable.
+ .
+ This package provides the gluster command line tool.
+
+Package: glusterfs-cli-dbgsym
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 485
+Depends: glusterfs-cli (= 2026.12.08~rolling.gef9c84ebffe4-1)
+Filename: pool/main/g/glusterfs/glusterfs-cli-dbgsym_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 449844
+MD5sum: 9918567591ec0e77d222edef1555b107
+SHA1: 93379e1070e34331cbd318b30275d492f0b09845
+SHA256: 99b696acdb979bf9079f90bf7627a5cc0ef8904860f5e251cf20b466284cd0ca
+Section: debug
+Priority: optional
+Description: debug symbols for glusterfs-cli
+Build-Ids: c36f6ba38c9d8d7f09d3932c614aab16a57f515e
+
+Package: glusterfs-client
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 94
+Depends: libc6 (>= 2.34), python3:any, glusterfs-common (>= 2026.12.08~rolling.gef9c84ebffe4-1), procps
+Filename: pool/main/g/glusterfs/glusterfs-client_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 29592
+MD5sum: d2ac798d14077e30082706747a402cd3
+SHA1: 31589b669a6ea4f2b102cf70cc4b56df1b17668c
+SHA256: 5002bb8ab85ea97532349a5cb6863ac0d9860ac8a8ac443ff21e14f0570baf83
+Section: admin
+Multi-Arch: foreign
+Homepage: https://www.gluster.org/
+Description: clustered file-system (client package)
+ GlusterFS is a clustered file-system capable of scaling to several
+ peta-bytes. It aggregates various storage bricks over Infiniband RDMA
+ or TCP/IP interconnect into one large parallel network file
+ system. GlusterFS is one of the most sophisticated file system in
+ terms of features and extensibility. It borrows a powerful concept
+ called Translators from GNU Hurd kernel. Much of the code in GlusterFS
+ is in userspace and easily manageable.
+ .
+ This package provides the GlusterFS client tool.
+
+Package: glusterfs-client-dbgsym
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 53
+Depends: glusterfs-client (= 2026.12.08~rolling.gef9c84ebffe4-1)
+Filename: pool/main/g/glusterfs/glusterfs-client-dbgsym_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 37136
+MD5sum: eba5d7c3fe7d978b02e1890250dce1df
+SHA1: 5c0063b72ca8c06891b7c772e0fd287df6bb1ae0
+SHA256: 4d808f09e3e03d45e58ed851071aa3c21267e05890486890faea6aabb6f69b87
+Section: debug
+Priority: optional
+Description: debug symbols for glusterfs-client
+Build-Ids: 71fee32f8d6e51375a14e2de201ba61e0a628196
+
+Package: glusterfs-common
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 12895
+Depends: libacl1 (>= 2.2.23), libaio1 (>= 0.3.93), libc6 (>= 2.34), libgfapi0 (>= 2026.12.08~rolling.gef9c84ebffe4), libgfchangelog0 (>= 2026.12.08~rolling.gef9c84ebffe4), libgfrpc0 (>= 2026.12.08~rolling.gef9c84ebffe4), libgfxdr0 (>= 2026.12.08~rolling.gef9c84ebffe4), libglusterfs0 (>= 2026.12.08~rolling.gef9c84ebffe4), libssl3 (>= 3.0.0), libtirpc3 (>= 1.1.4), liburcu8 (>= 0.13.0), libuuid1 (>= 2.16), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4), python3:any, python3-prettytable, python3-requests, python3-jwt, attr, adduser, xfsprogs, e2fsprogs, psmisc
+Breaks: glusterfs-server (<< 3.4.0~qa5)
+Replaces: glusterfs-server (<< 3.4.0~qa5)
+Filename: pool/main/g/glusterfs/glusterfs-common_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 2498892
+MD5sum: e62782c9251b561e7852ffe7e7f01104
+SHA1: 22a3893c92d2eb88f4f5acb8aefc4910f68cdbc2
+SHA256: b685f003b5d35c4abf87114fbc3fe5c8b525575f24efc1ac7278a0ae2dd3628c
+Section: admin
+Multi-Arch: foreign
+Homepage: https://www.gluster.org/
+Description: GlusterFS common libraries and translator modules
+ GlusterFS is a clustered file-system capable of scaling to several
+ petabytes. It aggregates various storage bricks over Infiniband RDMA
+ or TCP/IP interconnect into one large parallel network file
+ system. GlusterFS is one of the most sophisticated file system in
+ terms of features and extensibility. It borrows a powerful concept
+ called Translators from GNU Hurd kernel. Much of the code in GlusterFS
+ is in userspace and easily manageable.
+ .
+ This package includes libglusterfs and glusterfs translator modules
+ common to both GlusterFS server and client framework.
+
+Package: glusterfs-common-dbgsym
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 11027
+Depends: glusterfs-common (= 2026.12.08~rolling.gef9c84ebffe4-1)
+Filename: pool/main/g/glusterfs/glusterfs-common-dbgsym_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 10182976
+MD5sum: f9fd323456cb9859247bc0e3b87c0060
+SHA1: f0a63a387a4ed7ee14e6f4f52f245e9ab36dbca6
+SHA256: 5cb130309fff457e33ec648d7b5c57389d377735ab641ae4d1e650ebf4a2253d
+Section: debug
+Priority: optional
+Description: debug symbols for glusterfs-common
+Build-Ids: 000d8df5e87fccd7990b555d62e279c60628ef93 0315228519453e070d0d149a18cb3c28eb4d450a 04823b2dfc9ed9d8f77b384f06a7d938f6343ffe 0bee6ea7655c4753e9e379d5fc7eaa720e07746b 12b757cb4709803e7ddf122026ee26c740631d2e 158ad3c7ed42e824513c944be8e2bf3f66f9b73e 15e8a0906907417bd05035c2858f7a88367e6f64 16d81b686bbcb9b4be8043fdd95bd2fd43d0752b 172f25b2a2aeb0c0e97b07b16a974330370b074a 1752e1573c6fa013027868ca35cc2f24a69951ff 1ab9a317cca7ed552920462f50522b84d01b9855 1cd810dd6d2c6e54caf9cfb5b84161facaca3bca 1e6c7038a7bf2c820434ab61707af46639bf35f8 1e837eea3c882315651a4b3948bc5f4244be98bd 2809e8d3316f2401681a7443bf492094ebc9ae54 2c428be4fb604b797eb0c4a94967003a1b71360b 2fc1f822c9519baf86690d4028243a60fc565cdb 340defe279819bf30e3d8f503bfaed020e729d37 3788a6abd7fa4194a6e5e51eea548f4969f0b697 3fed5fb193947b130ac96c6586392e000c8b07a3 405aa203ade8ec192a6b9af3185e6997b0b1f748 41dbd951a194cfb5ea4ba1276dded7de6d557848 44977b8c2a72efabde26a91de091bc579cd5d926 44c28438c63e6fbddaaecf8f8bc7bea96062f306 47bbbd307e123896e8f2a3984218fe123800600b 4a5bd6ec2323d76eaa0f017d922e6391bc4b205e 4cf7596c04a7c8bc38377312dd3dde095ef7fe7d 511ecb7526adfeb654391d6e6d83e8937f55d027 51ce7b8bd2c7c734eb1522d7737ba00efb7c38ca 55401d07e66e377a613fdb8063110a8e28758a5f 5935fba5dde39a5099f895ebd69a6da0f09b58cd 6f8f997171e95eb1badfb6fd13e8dbc094b67eda 72d901d3edc568f0589c8f68641d899a9883c31c 775c92debd610402a3b7fc4e352fdab38a69faa8 7c827b494fc8120621abf859874a8ddb3d7d2cc0 80bcb9003207c9d18816b8259a5238260291805a 82142d40d9169ea89b24a9f151351dbb8aae806d 82c1fafaa025e0ad89566c30f31efa90ec13ff80 8316d1f66bf750273290fc82b113d29339ba7428 8a0901cdc10599b82cd8f5ec656bf93e0b86dbe8 90f1f54a8aecaf8f3fb5a5754b4d129eab7c175a 9b0871769b9d3c8cbe19b0c38875504baff609a2 a072bf8dba556c57cabc0652e26dfa75934e0d7e a2e7857395e492388247e95071125d63a6bf9e07 a96ee7213a872132399ad7f07a84806144bf5f0f ab85fdb101e240ae1677fad9e40ae8f8a57f210f b2ad5ff8818dafce2e2d57da34754212de41660b b3a07c938837c74fc4c9c62be6204a2e84ee9bf1 b43aa16266a59a54daf744fc739adfc0ec7a7a61 b8274c4ae4c9492cdcc5a6a5d2f4ee66b2283e05 b91b547eca727c212c7a64d785478e44e27858aa b998603f39b7daa75a36bf552c976a42843e4cb9 b9b86a11357ab150fb25dc43e3f313ea6ae672a5 ba34f0278a78599bbe45272d9a6d889b59a906f1 c720938083d8614f9445d5a27253daef6c12bcd7 c75d6c35129befb331ca30b220861dfa859496be ccf0a60ae54527f0b0c573b415320d6ba53f3c44 d7a759269060ec95df70ff451c9710044126096c dada6bf6e3a3877a2269391a376efab622f250bb e1cee9c9e5cc34ab2080b46f97579f2b296b5485 e810b79b1916642b19a6823043d31cc000427578 fbc2553e46febc06406ea23d9b4ea783353f9e76
+
+Package: glusterfs-server
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 164
+Depends: glusterfs-cli (>= 2026.12.08~rolling.gef9c84ebffe4-1), glusterfs-common (>= 2026.12.08~rolling.gef9c84ebffe4-1), glusterfs-client (>= 2026.12.08~rolling.gef9c84ebffe4-1), procps
+Recommends: nfs-common
+Filename: pool/main/g/glusterfs/glusterfs-server_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 26528
+MD5sum: 3082e1e1c07c0225ed7fd37ed2713b38
+SHA1: 0bf164f0dbc37775a7637dc2eb9a27e44c52d852
+SHA256: 6fc2a1aba4ea7f40b52af36d450966addd6a7e9759299a094b6c8af17b1f8c2d
+Section: admin
+Multi-Arch: foreign
+Homepage: https://www.gluster.org/
+Description: clustered file-system (server package)
+ GlusterFS is a clustered file-system capable of scaling to several
+ peta-bytes. It aggregates various storage bricks over Infiniband RDMA
+ or TCP/IP interconnect into one large parallel network file
+ system. GlusterFS is one of the most sophisticated file system in
+ terms of features and extensibility. It borrows a powerful concept
+ called Translators from GNU Hurd kernel. Much of the code in GlusterFS
+ is in userspace and easily manageable.
+ .
+ This package installs the gluster server binaries, scripts and configuration
+ files to turn GlusterFS into a fully fledged file server.
+
+Package: libgfapi0
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 236
+Depends: libacl1 (>= 2.2.23), libc6 (>= 2.14), libgfrpc0 (>= 2026.12.08~rolling.gef9c84ebffe4), libgfxdr0 (>= 2026.12.08~rolling.gef9c84ebffe4), libglusterfs0 (>= 2026.12.08~rolling.gef9c84ebffe4), libtirpc3 (>= 1.1.4)
+Breaks: glusterfs-common (<< 5.2-2)
+Replaces: glusterfs-common (<< 5.2-2)
+Filename: pool/main/g/glusterfs/libgfapi0_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 80116
+MD5sum: fad971352f5c20e3aeda3a7a6f8dc583
+SHA1: 7e515fa1b28ddc0ba828ea46cfb648dcf2eaeb2a
+SHA256: 06f01374b970811ab1bd894db4a8aecb415d6df8c51cdc6f9bb3e1e17b0408ac
+Section: libs
+Multi-Arch: same
+Homepage: https://www.gluster.org/
+Description: GlusterFS gfapi shared library
+ GlusterFS is a clustered file-system capable of scaling to several
+ petabytes. It aggregates various storage bricks over Infiniband RDMA
+ or TCP/IP interconnect into one large parallel network file
+ system. GlusterFS is one of the most sophisticated file system in
+ terms of features and extensibility. It borrows a powerful concept
+ called Translators from GNU Hurd kernel. Much of the code in GlusterFS
+ is in userspace and easily manageable.
+ .
+ This package contains libgfapi.
+
+Package: libgfapi0-dbgsym
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 314
+Depends: libgfapi0 (= 2026.12.08~rolling.gef9c84ebffe4-1)
+Filename: pool/main/g/glusterfs/libgfapi0-dbgsym_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 278180
+MD5sum: 3d4fabaa92762671e1eb024090ea4d03
+SHA1: 39552a5842a830436e4b5255c67ca3a75765f018
+SHA256: b8f601b35517f8999d808d18d35da0595214b65a9d5468d79ffe92c0fcbd7831
+Section: debug
+Priority: optional
+Multi-Arch: same
+Description: debug symbols for libgfapi0
+Build-Ids: ca9211390fcc201458580bf90adb7aa3fcffaac7
+
+Package: libgfchangelog0
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 221
+Depends: libc6 (>= 2.34), libgfrpc0 (>= 2026.12.08~rolling.gef9c84ebffe4), libgfxdr0 (>= 2026.12.08~rolling.gef9c84ebffe4), libglusterfs0 (>= 2026.12.08~rolling.gef9c84ebffe4), libtirpc3 (>= 1.1.4)
+Breaks: glusterfs-common (<< 5.2-2)
+Replaces: glusterfs-common (<< 5.2-2)
+Filename: pool/main/g/glusterfs/libgfchangelog0_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 29556
+MD5sum: 3d9d55c4909438666ea07de66d7a4218
+SHA1: 4915748563bd0e5e8f3474e7623645329bf2f927
+SHA256: f4d5e16e0d3e3cf2b225527f4140741b4b0c4126000be69e22eb04601dc1d2f1
+Section: libs
+Multi-Arch: same
+Homepage: https://www.gluster.org/
+Description: GlusterFS gfchangelog shared library
+ GlusterFS is a clustered file-system capable of scaling to several
+ petabytes. It aggregates various storage bricks over Infiniband RDMA
+ or TCP/IP interconnect into one large parallel network file
+ system. GlusterFS is one of the most sophisticated file system in
+ terms of features and extensibility. It borrows a powerful concept
+ called Translators from GNU Hurd kernel. Much of the code in GlusterFS
+ is in userspace and easily manageable.
+ .
+ This package contains libgfchangelog.
+
+Package: libgfchangelog0-dbgsym
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 129
+Depends: libgfchangelog0 (= 2026.12.08~rolling.gef9c84ebffe4-1)
+Filename: pool/main/g/glusterfs/libgfchangelog0-dbgsym_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 109944
+MD5sum: f73e3c7eee628154b4d45884ec699571
+SHA1: 491d5f94336d4dfc275eec279ef380c9e8a4d6a5
+SHA256: 66d92a5395ef8939b55737a36ca3e6150a06e7c4beb80b6bf605ca164a84da65
+Section: debug
+Priority: optional
+Multi-Arch: same
+Description: debug symbols for libgfchangelog0
+Build-Ids: b8424bf180995429b3b6e19d472890ea55a379a3
+
+Package: libgfrpc0
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 248
+Depends: libc6 (>= 2.34), libgfxdr0 (>= 2026.12.08~rolling.gef9c84ebffe4), libglusterfs0 (>= 2026.12.08~rolling.gef9c84ebffe4), libtirpc3 (>= 1.1.4)
+Breaks: glusterfs-common (<< 5.2-2)
+Replaces: glusterfs-common (<< 5.2-2)
+Filename: pool/main/g/glusterfs/libgfrpc0_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 43684
+MD5sum: a76d471bdc54b3348a6528d742885fd2
+SHA1: 5c6ee05d0f5ac8983f2fe859a76b3838abf29488
+SHA256: 227897deacebcb72fd87ef7a95435ad212ccf8e3edcb99ffd2f2ed7ed464e7aa
+Section: libs
+Multi-Arch: same
+Homepage: https://www.gluster.org/
+Description: GlusterFS libgfrpc shared library
+ GlusterFS is a clustered file-system capable of scaling to several
+ petabytes. It aggregates various storage bricks over Infiniband RDMA
+ or TCP/IP interconnect into one large parallel network file
+ system. GlusterFS is one of the most sophisticated file system in
+ terms of features and extensibility. It borrows a powerful concept
+ called Translators from GNU Hurd kernel. Much of the code in GlusterFS
+ is in userspace and easily manageable.
+ .
+ This package contains libgfrpc.
+
+Package: libgfrpc0-dbgsym
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 178
+Depends: libgfrpc0 (= 2026.12.08~rolling.gef9c84ebffe4-1)
+Filename: pool/main/g/glusterfs/libgfrpc0-dbgsym_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 155692
+MD5sum: aaaf8f2f1ff33378a1e9325f43be05e4
+SHA1: f175846f9176e3287f08f618cf0b51fdd5569413
+SHA256: 3db10be0a67e50c23e698663b7a5044aeaabe8fd6b0b77f7a1704f818c8f3c20
+Section: debug
+Priority: optional
+Multi-Arch: same
+Description: debug symbols for libgfrpc0
+Build-Ids: e81d788c076b7f6f5f7515cfecbc525fdebfdc97
+
+Package: libgfxdr0
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 79
+Depends: libc6 (>= 2.4), libtirpc3 (>= 1.1.4)
+Breaks: glusterfs-common (<< 5.2-2)
+Replaces: glusterfs-common (<< 5.2-2)
+Filename: pool/main/g/glusterfs/libgfxdr0_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 18836
+MD5sum: c55d53ac39f997f0b8453da842128727
+SHA1: 5b04be261bee11fde016c9b617e20cf97bcbcf45
+SHA256: 5fadd189006b8f6bf1253cc6ad686932da8c2df0ecca6fdcbbe90bc2d029d8fc
+Section: libs
+Multi-Arch: same
+Homepage: https://www.gluster.org/
+Description: GlusterFS libgfxdr shared library
+ GlusterFS is a clustered file-system capable of scaling to several
+ petabytes. It aggregates various storage bricks over Infiniband RDMA
+ or TCP/IP interconnect into one large parallel network file
+ system. GlusterFS is one of the most sophisticated file system in
+ terms of features and extensibility. It borrows a powerful concept
+ called Translators from GNU Hurd kernel. Much of the code in GlusterFS
+ is in userspace and easily manageable.
+ .
+ This package contains libgfxdr.
+
+Package: libgfxdr0-dbgsym
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 75
+Depends: libgfxdr0 (= 2026.12.08~rolling.gef9c84ebffe4-1)
+Filename: pool/main/g/glusterfs/libgfxdr0-dbgsym_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 56728
+MD5sum: 51fdd0c60805e6014902d603de5e56bf
+SHA1: 143aaacb17016e90380779999aa0fbca3f48cb3b
+SHA256: 112f276c961233e22179fd4a6bd2c030e07d64d0f2ef1e634996ff7789d43618
+Section: debug
+Priority: optional
+Multi-Arch: same
+Description: debug symbols for libgfxdr0
+Build-Ids: 805ac1732d68a4325678bfa1375ec6f54911ac17
+
+Package: libglusterfs-dev
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 890
+Depends: libgfapi0 (= 2026.12.08~rolling.gef9c84ebffe4-1), libgfchangelog0 (= 2026.12.08~rolling.gef9c84ebffe4-1), libgfrpc0 (= 2026.12.08~rolling.gef9c84ebffe4-1), libgfxdr0 (= 2026.12.08~rolling.gef9c84ebffe4-1), libglusterfs0 (= 2026.12.08~rolling.gef9c84ebffe4-1), libacl1-dev
+Replaces: gluster-common (<< 5.2-2)
+Filename: pool/main/g/glusterfs/libglusterfs-dev_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 143216
+MD5sum: 00ee6f57c074418195e2db4d272f5abe
+SHA1: b112ea0ebf9ed4f78d6ec856680f5be7dd3d48d4
+SHA256: 68c179853f12debd06babb8d359cf623a27340f508d267c00d0be83b825ca1eb
+Section: libdevel
+Homepage: https://www.gluster.org/
+Description: Development files for GlusterFS libraries
+ GlusterFS is a clustered file-system capable of scaling to several
+ petabytes. It aggregates various storage bricks over Infiniband RDMA
+ or TCP/IP interconnect into one large parallel network file
+ system. GlusterFS is one of the most sophisticated file system in
+ terms of features and extensibility. It borrows a powerful concept
+ called Translators from GNU Hurd kernel. Much of the code in GlusterFS
+ is in userspace and easily manageable.
+ .
+ This package contains the development files.
+
+Package: libglusterfs0
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 927
+Depends: libc6 (>= 2.34), libssl3 (>= 3.0.0), libuuid1 (>= 2.16), zlib1g (>= 1:1.1.4)
+Breaks: glusterfs-common (<< 5.2-2)
+Replaces: glusterfs-common (<< 5.2-2)
+Filename: pool/main/g/glusterfs/libglusterfs0_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 257416
+MD5sum: 4c7f91b76eed561ee6cc6c2d5ecc595f
+SHA1: 3674505b80857ba163aa1b7d2c925586556d0f46
+SHA256: bdf7466a624c540f37c3f51626ee1f06c561256beab1080db07f7499848f4212
+Section: libs
+Multi-Arch: same
+Homepage: https://www.gluster.org/
+Description: GlusterFS shared library
+ GlusterFS is a clustered file-system capable of scaling to several
+ petabytes. It aggregates various storage bricks over Infiniband RDMA
+ or TCP/IP interconnect into one large parallel network file
+ system. GlusterFS is one of the most sophisticated file system in
+ terms of features and extensibility. It borrows a powerful concept
+ called Translators from GNU Hurd kernel. Much of the code in GlusterFS
+ is in userspace and easily manageable.
+ .
+ This package contains libglusterfs.
+
+Package: libglusterfs0-dbgsym
+Source: glusterfs
+Version: 2026.12.08~rolling.gef9c84ebffe4-1
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 1077
+Depends: libglusterfs0 (= 2026.12.08~rolling.gef9c84ebffe4-1)
+Filename: pool/main/g/glusterfs/libglusterfs0-dbgsym_2026.12.08~rolling.gef9c84ebffe4-1_amd64.deb
+Size: 982196
+MD5sum: f8d319e59708f4f5e000097cce22492a
+SHA1: 47e3b9be9c7d39c2d964d530dc47bca744018722
+SHA256: 1a05359b1d2225908994d4a50ac331e18a4534f1c06817eba258d6dc7397943a
+Section: debug
+Priority: optional
+Multi-Arch: same
+Description: debug symbols for libglusterfs0
+Build-Ids: 55b3e92e07209e124474c2c6c95e014dca0fb858
+
