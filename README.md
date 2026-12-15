@@ -8,7 +8,7 @@ indexes, checksums, release metadata, provenance records, validation evidence,
 and build logs.
 
 The repository is consumed by the read-only HTTP service in
-[`eliware/gluster-http`](https://github.com/eliware/gluster-http). The package
+[`eliware/glusterfs-http`](https://github.com/eliware/glusterfs-http). The package
 build and release pipeline is maintained in
 [`eliware/glusterfs-packaging`](https://github.com/eliware/glusterfs-packaging).
 This repository is publication data, not the package build source.
@@ -111,7 +111,7 @@ license notices accompany the applicable source and binary packages.
 ## Related projects
 
 - [Package builds and release pipeline](https://github.com/eliware/glusterfs-packaging)
-- [Repository HTTP service](https://github.com/eliware/gluster-http)
+- [Repository HTTP service](https://github.com/eliware/glusterfs-http)
 - [GlusterFS storage console](https://github.com/eliware/gluster)
 - [GlusterFS test cluster](https://github.com/eliware/glusterfs-test-cluster)
 - [Official GlusterFS project](https://www.gluster.org/)
