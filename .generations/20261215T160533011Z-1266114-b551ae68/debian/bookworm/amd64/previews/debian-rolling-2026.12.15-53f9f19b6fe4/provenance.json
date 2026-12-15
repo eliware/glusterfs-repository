@@ -1,0 +1,311 @@
+{
+  "schema": 1,
+  "generated": "2026-12-15T16:05:32Z",
+  "record": {
+    "kind": "package",
+    "run_id": "20261215155335860-3cbd6719",
+    "lane": "debian-rolling",
+    "channel": "preview",
+    "version": "2026.12.15-53f9f19b6fe4",
+    "package_version": "2026.12.15~rolling.g53f9f19b6fe4-1",
+    "candidate": "/var/lib/gluster-packaging/workspaces/20261215155335860-3cbd6719/debian-rolling",
+    "candidate_id": "debian-rolling-2026.12.15-53f9f19b6fe4",
+    "repository": "/debian/bookworm/amd64/previews/debian-rolling-2026.12.15-53f9f19b6fe4/",
+    "provenance": "/debian/bookworm/amd64/previews/debian-rolling-2026.12.15-53f9f19b6fe4/provenance.json",
+    "source": {
+      "ref": "devel",
+      "commit": "53f9f19b6fe4ac364445a6dbe71ad30039f316f3"
+    },
+    "packaging_commit": "e2942f53be74d084e3c1c959ba65c57f9b826071",
+    "workflow_run_id": null,
+    "workflow_url": null,
+    "validation": {
+      "run_id": "20261215155335860-3cbd6719",
+      "generated": "2026-12-15T16:05:32Z",
+      "package_format": "deb",
+      "repository_integrity": {
+        "status": "passed",
+        "detail": "candidate package metadata, checksums, and signatures verified"
+      },
+      "provenance_verification": {
+        "status": "passed",
+        "detail": "provenance generated, signed, and independently verified"
+      },
+      "checks": {
+        "install": {
+          "status": "passed"
+        },
+        "service_start": {
+          "status": "passed"
+        },
+        "volume_create_mount": {
+          "status": "passed"
+        },
+        "file_lifecycle": {
+          "status": "passed"
+        },
+        "volume_unmount_delete": {
+          "status": "passed"
+        },
+        "service_shutdown": {
+          "status": "passed"
+        }
+      },
+      "distributions": [
+        {
+          "id": "debian-bookworm",
+          "label": "Debian 12 (bookworm)",
+          "image": "debian:12-slim",
+          "package_format": "deb",
+          "package_core": {
+            "status": "passed"
+          },
+          "repository_integrity": {
+            "status": "passed",
+            "detail": "candidate package metadata, checksums, and signatures verified"
+          },
+          "provenance_verification": {
+            "status": "passed",
+            "detail": "provenance generated, signed, and independently verified"
+          }
+        }
+      ],
+      "metadata_version": "0.1.0",
+      "smoke_stages": {
+        "smoke1": {
+          "status": "passed"
+        },
+        "smoke2": {
+          "status": "passed",
+          "targets": [
+            "debian-bookworm"
+          ]
+        }
+      }
+    },
+    "smoke2": [
+      {
+        "target_os": "debian-bookworm",
+        "validation": {
+          "run_id": "20261215155335860-3cbd6719",
+          "generated": "2026-12-15T16:05:32.520Z",
+          "package_format": "deb",
+          "repository_integrity": {
+            "status": "not-tested",
+            "detail": "verified by the conductor after publication"
+          },
+          "provenance_verification": {
+            "status": "not-tested",
+            "detail": "generated and verified by the conductor after publication"
+          },
+          "checks": {
+            "install": {
+              "status": "passed"
+            },
+            "service_start": {
+              "status": "passed"
+            },
+            "volume_create_mount": {
+              "status": "passed"
+            },
+            "file_lifecycle": {
+              "status": "passed"
+            },
+            "volume_unmount_delete": {
+              "status": "passed"
+            },
+            "service_shutdown": {
+              "status": "passed"
+            }
+          },
+          "distributions": [
+            {
+              "id": "debian-bookworm",
+              "label": "Debian 12 (bookworm)",
+              "image": "debian:12-slim",
+              "package_format": "deb",
+              "package_core": {
+                "status": "passed"
+              }
+            }
+          ],
+          "metadata_version": "0.1.0"
+        },
+        "workflow": "local-docker",
+        "run_id": "20261215155335860-3cbd6719"
+      }
+    ]
+  },
+  "files": [
+    {
+      "label": "build-log",
+      "path": "assets/debian-rolling-2026.12.15-53f9f19b6fe4.log",
+      "sha256": "a71750e77fa7d67c045a746dbaaeb868376a80d780fe9fa2601eeaa79984f1cb",
+      "size": 3421569
+    },
+    {
+      "label": "package-smoke-2",
+      "path": "assets/smoke-2.json",
+      "sha256": "77da522c05ea6d29a10002b58b3d26c5822724049c1413f03d1742058fdf53d6",
+      "size": 1314
+    },
+    {
+      "label": "package-validation",
+      "path": "assets/validation.json",
+      "sha256": "772d841cda5f1c0a53f9f14b4e4c24e7ed4121d51464d3d6ef2a97b3b7c9fd53",
+      "size": 1477
+    },
+    {
+      "label": "dists/stable/InRelease",
+      "path": "dists/stable/InRelease",
+      "sha256": "d56e166c40c96581c3db4089c16cec72484a471a29b6ec6bd0db9d929e609cb6",
+      "size": 1782
+    },
+    {
+      "label": "dists/stable/main/binary-amd64/Packages",
+      "path": "dists/stable/main/binary-amd64/Packages",
+      "sha256": "1d560be8b79f75a6f87e0a381854c0506f34756503a8f7cae7989c5d529441df",
+      "size": 21363
+    },
+    {
+      "label": "dists/stable/main/binary-amd64/Packages.gz",
+      "path": "dists/stable/main/binary-amd64/Packages.gz",
+      "sha256": "d6ae90427f0c08c5de522b6b599a5aef41a551e4ee52e62bdf077c58e103367e",
+      "size": 5269
+    },
+    {
+      "label": "dists/stable/main/binary-amd64/Packages.xz",
+      "path": "dists/stable/main/binary-amd64/Packages.xz",
+      "sha256": "d025629e9e6a80aa544e4a27ecde1c31036cab3ef13c8bd86b8571e531313d82",
+      "size": 4800
+    },
+    {
+      "label": "dists/stable/Release",
+      "path": "dists/stable/Release",
+      "sha256": "8e4c4d88773688e8496c55d614ea45a84a208aaf29944dcdad6cf04931fc3848",
+      "size": 1505
+    },
+    {
+      "label": "dists/stable/Release.gpg",
+      "path": "dists/stable/Release.gpg",
+      "sha256": "1f3f3cbf76e3758c4cd8fea484a7dffddf33736b84eea427fe9916721d5e1588",
+      "size": 228
+    },
+    {
+      "label": "pool/main/g/glusterfs/glusterfs-cli_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/glusterfs-cli_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "d09ea45e826573385966d580ac874eab10e18ba74fe7c5755057d7489c605b83",
+      "size": 173224
+    },
+    {
+      "label": "pool/main/g/glusterfs/glusterfs-cli-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/glusterfs-cli-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "4c77f4b65f273980f1d79b352b65c34d8fff89bafe016c6721666ece437cf977",
+      "size": 449656
+    },
+    {
+      "label": "pool/main/g/glusterfs/glusterfs-client_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/glusterfs-client_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "2e4af76504396a83f1d03250845ce01264bc68eee31a2db4e2fbbe7159141820",
+      "size": 29580
+    },
+    {
+      "label": "pool/main/g/glusterfs/glusterfs-client-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/glusterfs-client-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "9b86387a1a9dc4a27e158298e9088811f1c870a94b6bbb7162f418558bde9a08",
+      "size": 37052
+    },
+    {
+      "label": "pool/main/g/glusterfs/glusterfs-common_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/glusterfs-common_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "90a619dd57a0b70dd88b92e37d20c99cf319d2c2970a26c3259f79dd2f5deb9d",
+      "size": 2499464
+    },
+    {
+      "label": "pool/main/g/glusterfs/glusterfs-common-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/glusterfs-common-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "e115d4df82dba388a0ad166a4533eaba1dac0e8950863b6c9f7a532c8897491f",
+      "size": 10179028
+    },
+    {
+      "label": "pool/main/g/glusterfs/glusterfs-server_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/glusterfs-server_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "006391fc639392b22e4780565b42f0a6d9e118b73aded69dedbd30c48d8e45f1",
+      "size": 26532
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfapi0_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfapi0_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "9530b545a0bb01124ebe168197b4b69d62afab8fb87c62dbcaa04dab63988233",
+      "size": 80136
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfapi0-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfapi0-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "5c0922a55387053c441e87c60b97c67c0d55a2750743d6071c6af90e6a263ce1",
+      "size": 278196
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfchangelog0_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfchangelog0_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "b13a3989b804d5238609bb7a5cedaf4d8a0ccd5d12eac3ab51baea9d21b2f4e5",
+      "size": 29588
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfchangelog0-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfchangelog0-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "f7229c52a69a32ffac0719e18e5b33c6e1da0c1ec304a35161cc19df67114fe6",
+      "size": 109836
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfrpc0_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfrpc0_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "29a1af10620c2fe64569bd3f1390e090cd5f5ac59c18712f1b586861fc2d90c8",
+      "size": 43644
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfrpc0-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfrpc0-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "889067b5cb7b859972b6c8f581f09f46755dacec1e4b4761cc4a068f8e641a38",
+      "size": 155684
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfxdr0_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfxdr0_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "950f7a6125c392227919c06721930e8ac8c335ac7c8ab2f331f315a54b0a32b9",
+      "size": 18852
+    },
+    {
+      "label": "pool/main/g/glusterfs/libgfxdr0-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libgfxdr0-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "76b21680322fe411892664409cb18a66432d62b6f9e72466e1dc36af453583b8",
+      "size": 56656
+    },
+    {
+      "label": "pool/main/g/glusterfs/libglusterfs-dev_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libglusterfs-dev_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "18b0669507389f078f113b5bd61e7be11691615bf3968f759187b9e6d0a8a797",
+      "size": 143216
+    },
+    {
+      "label": "pool/main/g/glusterfs/libglusterfs0_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libglusterfs0_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "43c6813695b0220061b1bebfd66c962757a1bd11343e17e922dd4bb9b184158e",
+      "size": 257288
+    },
+    {
+      "label": "pool/main/g/glusterfs/libglusterfs0-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "path": "pool/main/g/glusterfs/libglusterfs0-dbgsym_2026.12.15~rolling.g53f9f19b6fe4-1_amd64.deb",
+      "sha256": "ab47e820060be6731ff387e1e9f730997ac02cf7f59117f667cdfa472cc9a099",
+      "size": 981860
+    },
+    {
+      "label": "RPM-GPG-KEY-ELIWARE-GLUSTER.asc",
+      "path": "RPM-GPG-KEY-ELIWARE-GLUSTER.asc",
+      "sha256": "38203743340be95fe85a9db189538b98db649ce50c97f75daf287840390931da",
+      "size": 847
+    }
+  ],
+  "checksums_sha256": "d4483b9b84aed2a6feeb97eecb8b41c00a9352d27a97e4891335461fbc857b0d",
+  "metadata_version": "0.1.0"
+}

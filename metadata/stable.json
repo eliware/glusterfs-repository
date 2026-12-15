@@ -1,8 +1,8 @@
 {
   "channel": "stable",
-  "distribution": "centos-stream",
+  "distribution": "oracle",
   "version": "11.2",
-  "built": "2026-12-08T14:03:12.352Z",
+  "built": "2026-12-15T16:01:57.838Z",
   "candidate": "epel10-stable-11.2",
   "source": {
     "ref": "v11.2",
@@ -10,7 +10,7 @@
   },
   "validation": {
     "metadata_version": "0.1.0",
-    "generated": "2026-12-10T14:18:09.182Z",
+    "generated": "2026-12-15T16:19:07.976Z",
     "package_format": "multi-platform",
     "repository_integrity": {
       "status": "passed",
@@ -138,8 +138,8 @@
     ]
   },
   "container_validation": {
-    "run_id": "20261208140016133-11aead38",
-    "generated": "2026-12-08T14:03:04Z",
+    "run_id": "20261215155335860-3cbd6719",
+    "generated": "2026-12-15T16:00:26Z",
     "repository_integrity": {
       "status": "passed",
       "detail": "published package metadata and image inputs verified"
@@ -173,8 +173,8 @@
     },
     "distributions": [
       {
-        "id": "centos-stream-10",
-        "label": "CentOS Stream 10",
+        "id": "oracle-linux-10",
+        "label": "Oracle Linux 10",
         "container_core": {
           "status": "passed",
           "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
@@ -216,24 +216,24 @@
     "detail": "stable RPM and DEB provenance validations reconciled"
   },
   "provenance": {
-    "url": "/metadata/runs/20261208140016133-11aead38/epel10-stable/centos-stream/provenance.json"
+    "url": "/metadata/runs/20261215155335860-3cbd6719/epel10-stable/oracle/provenance.json"
   },
   "rpm_repo": "/el10/x86_64/stable/",
   "image": {
-    "repository": "ghcr.io/eliware/centos10-gluster",
-    "distribution": "centos-stream",
+    "repository": "ghcr.io/eliware/oracle10-gluster",
+    "distribution": "oracle",
     "package_candidate": "epel10-stable-11.2",
-    "base_image": "quay.io/centos/centos:stream10",
+    "base_image": "oraclelinux:10",
     "exact_tag": "11.2",
-    "reference": "ghcr.io/eliware/centos10-gluster:11.2",
-    "digest": "sha256:466611cfd7e1152c9ac131c80f77b2efa38a7ad290c010ed3e7e2276194d43d3",
+    "reference": "ghcr.io/eliware/oracle10-gluster:11.2",
+    "digest": "sha256:2b37af864c6e86a6e21092bab2cf3a5510c21a858be1b36208e5b4883931c9da",
     "aliases": [],
     "base": {
-      "digest": "sha256:fa5985a9820c44fa81a329a8c0d5fbe2dcc38b82ae9baeb38e7eeaaee68b14fe",
-      "short": "fa5985a9"
+      "digest": "sha256:ef4d37bdc3b0e8ec5f3a567784ddae68a1183febbbe136070a2b96ef183dde95",
+      "short": "ef4d37bd"
     },
     "provenance": {
-      "url": "/metadata/runs/20261208140016133-11aead38/epel10-stable/centos-stream/provenance.json"
+      "url": "/metadata/runs/20261215155335860-3cbd6719/epel10-stable/oracle/provenance.json"
     },
     "package_provenance": {
       "url": "https://glusterfs.eliware.org/el10/x86_64/stable/provenance.json"
