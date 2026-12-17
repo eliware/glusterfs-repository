@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "generation": "20261215T161550449Z-1338912-75e616d1",
-  "generated": "2026-12-16T02:13:21Z",
-  "catalog_sha256": "b66058126dbd6080f400bb34d15bdcd4aa4035a13a9554395dac2099cb1d5b3c",
-  "repository_index_sha256": "1dd8efa4ed2e29607e52dddfc7945fa01d826162200e825dad93eeb27b1adfc6",
+  "generated": "2026-12-17T13:07:54Z",
+  "catalog_sha256": "2ba2bc5e8b7ab6a10155f7e67871db270a77f82ce6e8c28aa1e97e9a97af2e67",
+  "repository_index_sha256": "4b50c777acd4898287050ad040ade773ffcd1e0c173601d5ea30bdd0480e8540",
   "artifacts": [
     {
       "path": "/glusterfs-el10.repo",
@@ -4180,6 +4180,12 @@
       "size": 4992,
       "modified": "2026-12-16T02:09:59.204Z",
       "sha256": "8e5b818c60dbd7e73a4e37545b4b449e319a035f0b013c19e373dec24498c4c5"
+    },
+    {
+      "path": "/debian/bookworm/amd64/previews/debian-rolling-2026.12.17-53f9f19b6fe4/metadata.json",
+      "size": 4992,
+      "modified": "2026-12-17T12:58:10.341Z",
+      "sha256": "6ccdb629d8a43b2156e65a857503a8863295cda383fc07d85f6eb8eba5337ce0"
     },
     {
       "path": "/debian/bookworm/amd64/stable/checksums.sha256",
@@ -12426,6 +12432,12 @@
       "sha256": "1f0f146078c62b8ebd47b42e7b84ddf7324811ff8988207e35c80f1337eb1dae"
     },
     {
+      "path": "/el10/x86_64/previews/epel10-rolling-2026.12.17-53f9f19b6fe4/metadata.json",
+      "size": 6038,
+      "modified": "2026-12-17T13:07:52.646Z",
+      "sha256": "3c02bb3ec983506832377af12d9ea9e63bc4b6970c1383794e6104a6abcafad3"
+    },
+    {
       "path": "/el10/x86_64/stable/checksums.sha256",
       "size": 6004,
       "modified": "2026-12-11T20:08:02.087Z",
@@ -12963,39 +12975,39 @@
     },
     {
       "path": "/metadata/catalog.json",
-      "size": 1145859,
-      "modified": "2026-12-16T02:13:19.147Z",
-      "sha256": "b66058126dbd6080f400bb34d15bdcd4aa4035a13a9554395dac2099cb1d5b3c"
+      "size": 1203694,
+      "modified": "2026-12-17T13:07:52.699Z",
+      "sha256": "2ba2bc5e8b7ab6a10155f7e67871db270a77f82ce6e8c28aa1e97e9a97af2e67"
     },
     {
       "path": "/metadata/conductor-state.json",
-      "size": 5827877,
-      "modified": "2026-12-16T02:10:01.717Z",
-      "sha256": "d8ec9de686caca8930bdd35220690893b885b61422f7574decd296094da2852d"
+      "size": 6021967,
+      "modified": "2026-12-17T13:00:40.400Z",
+      "sha256": "5d935fedf3ae82caf8bfbdeed6203cb626cd073c7e567c5235abdcb06adf8bfd"
     },
     {
       "path": "/metadata/latest-release-card.png",
-      "size": 312531,
-      "modified": "2026-12-16T02:06:48.483Z",
-      "sha256": "6c60459859540906cee1515148aadbf73aa47e08fcdcbe5f7f3ed947df0d585b"
+      "size": 312554,
+      "modified": "2026-12-16T02:13:23.309Z",
+      "sha256": "0d9b4304675f074e117f8f11e70048f68e966bdf03337714eb34197690bd1ad5"
     },
     {
       "path": "/metadata/latest-release-report.json",
       "size": 258,
-      "modified": "2026-12-16T02:06:48.484Z",
-      "sha256": "ca9ab4c467b016a75030c49afacd246b8d0bff6e003b8fb23d05731973b542bf"
+      "modified": "2026-12-16T02:13:23.309Z",
+      "sha256": "03a4555e6dec767ae7abb8934dd8c4d825208bffcd1f6c86ee7d920ce8a29922"
     },
     {
       "path": "/metadata/packages.json",
       "size": 178131,
-      "modified": "2026-12-16T02:13:19.143Z",
-      "sha256": "b55d0ac426203b54e6634bcdf91314e8e5448e67e47d4d6b6edbd08392f6306d"
+      "modified": "2026-12-17T13:07:52.694Z",
+      "sha256": "f8da67617b94151736335f403ecc1f880722c98eaa1d37b3bf7a72b26c61b9ab"
     },
     {
       "path": "/metadata/stable.json",
-      "size": 7490,
-      "modified": "2026-12-16T02:06:48.486Z",
-      "sha256": "a12f1bd3332c5159a7731e3fcdbde2e0878fd46b4d5ec19fd9105690a668048b"
+      "size": 5902,
+      "modified": "2026-12-17T13:00:37.227Z",
+      "sha256": "8af21f14008fae53849c2ac483e13a5831244c265ec8733e86936c7fc008c4bf"
     },
     {
       "path": "/metadata/records/preview/alma/epel10-rolling-2026.08.18-ae1d69672fe0-image.json",
@@ -13092,6 +13104,12 @@
       "size": 6018,
       "modified": "2026-12-16T02:10:56.526Z",
       "sha256": "0200ca10539e69030fdccf4b479e1e0431986597817fd128f0482fc2fed05a0d"
+    },
+    {
+      "path": "/metadata/records/preview/alma/epel10-rolling-2026.12.17-53f9f19b6fe4-image.json",
+      "size": 6018,
+      "modified": "2026-12-17T13:02:25.676Z",
+      "sha256": "2a06943d43d124ff2e5f221e64b8c1189230daf02c0a373036630af7f5c2a5cd"
     },
     {
       "path": "/metadata/records/preview/centos-stream/epel10-rolling-2026.08.18-ae1d69672fe0-image.json",
@@ -13286,6 +13304,12 @@
       "sha256": "80365bd5750b25193fe1c32f1b5c2a1bf051f00732e2909dcd2a5b8f380b3c46"
     },
     {
+      "path": "/metadata/records/preview/centos-stream/epel10-rolling-2026.12.17-53f9f19b6fe4-image.json",
+      "size": 6084,
+      "modified": "2026-12-17T13:06:12.287Z",
+      "sha256": "9403d34b4611804d57929dceab4aa0c5cd1c6f05f39a6f95f07157713eca325e"
+    },
+    {
       "path": "/metadata/records/preview/debian/debian-rolling-2026.08.18-ae1d69672fe0-image.json",
       "size": 5226,
       "modified": "2026-12-11T20:08:03.357Z",
@@ -13472,6 +13496,12 @@
       "sha256": "8e5b818c60dbd7e73a4e37545b4b449e319a035f0b013c19e373dec24498c4c5"
     },
     {
+      "path": "/metadata/records/preview/debian/debian-rolling-2026.12.17-53f9f19b6fe4-image.json",
+      "size": 4992,
+      "modified": "2026-12-17T12:58:10.340Z",
+      "sha256": "6ccdb629d8a43b2156e65a857503a8863295cda383fc07d85f6eb8eba5337ce0"
+    },
+    {
       "path": "/metadata/records/preview/oracle/epel10-rolling-2026.08.18-ae1d69672fe0-image.json",
       "size": 7223,
       "modified": "2026-12-11T20:08:03.359Z",
@@ -13568,6 +13598,12 @@
       "sha256": "1f0f146078c62b8ebd47b42e7b84ddf7324811ff8988207e35c80f1337eb1dae"
     },
     {
+      "path": "/metadata/records/preview/oracle/epel10-rolling-2026.12.17-53f9f19b6fe4-image.json",
+      "size": 6038,
+      "modified": "2026-12-17T13:07:52.645Z",
+      "sha256": "3c02bb3ec983506832377af12d9ea9e63bc4b6970c1383794e6104a6abcafad3"
+    },
+    {
       "path": "/metadata/records/preview/rocky/epel10-rolling-2026.08.18-ae1d69672fe0-image.json",
       "size": 7209,
       "modified": "2026-12-11T20:08:03.361Z",
@@ -13662,6 +13698,12 @@
       "size": 6034,
       "modified": "2026-12-16T02:11:38.875Z",
       "sha256": "253980f1d9c87739e15e380bb235d9069f29418f256359e73d25f2e2c99bacce"
+    },
+    {
+      "path": "/metadata/records/preview/rocky/epel10-rolling-2026.12.17-53f9f19b6fe4-image.json",
+      "size": 6034,
+      "modified": "2026-12-17T13:04:21.465Z",
+      "sha256": "04485374dda631f32f38146814a406691f101de630bde0fd25d2e01ae5fd0fcb"
     },
     {
       "path": "/metadata/records/preview/ubuntu/ubuntu-rolling-2026.08.18-ae1d69672fe0-image.json",
@@ -13874,6 +13916,12 @@
       "sha256": "abaa0405f87298dc8da7fa7e23348f9824b25e857c12c30e703e67ee987030ec"
     },
     {
+      "path": "/metadata/records/preview/ubuntu/ubuntu-rolling-2026.12.17-53f9f19b6fe4-image.json",
+      "size": 4973,
+      "modified": "2026-12-17T12:57:20.224Z",
+      "sha256": "7c423014fe5f3bd8b07643426566bf9e7203d4df359a5a0b95ab6393483bb472"
+    },
+    {
       "path": "/metadata/records/stable/alma/epel10-stable-11.2-image.json",
       "size": 5836,
       "modified": "2026-12-15T16:20:41.628Z",
@@ -13882,8 +13930,8 @@
     {
       "path": "/metadata/records/stable/centos-stream/epel10-stable-11.2-image.json",
       "size": 5902,
-      "modified": "2026-12-15T16:20:41.628Z",
-      "sha256": "a5b0c3c9f22e7b9da94920a33d6418dadf93c53e3f99eeca6ea5aac0a17ef660"
+      "modified": "2026-12-17T13:00:37.227Z",
+      "sha256": "8af21f14008fae53849c2ac483e13a5831244c265ec8733e86936c7fc008c4bf"
     },
     {
       "path": "/metadata/records/stable/centos-stream/epel10-stable-11.2-package.json",
@@ -13918,8 +13966,8 @@
     {
       "path": "/metadata/records/stable/ubuntu/ubuntu-stable-11.2-image.json",
       "size": 4791,
-      "modified": "2026-12-15T16:20:41.628Z",
-      "sha256": "6f0d43e3f5059ee42ac4fcb5c1ebe2883c3f8abbc956e2681c83c2bfcc259b4c"
+      "modified": "2026-12-17T12:54:01.398Z",
+      "sha256": "9e7fdbe194e0f2c66f64189493f51148126f58892b4e3dd0d80b1a5d015531f9"
     },
     {
       "path": "/metadata/records/stable/ubuntu/ubuntu-stable-11.2-package.json",
@@ -14588,6 +14636,24 @@
       "sha256": "887863dbf19357d830bbb7223b2f760cdd09dbb43ebc945c7c7fc5f9a767d18f"
     },
     {
+      "path": "/metadata/runs/20261216020839041-7590bcd6/release-card.html",
+      "size": 6491,
+      "modified": "2026-12-16T02:13:22.728Z",
+      "sha256": "8063946cff99a12a2e6f622156aad916d354590e484a36ab0498d7abeb873069"
+    },
+    {
+      "path": "/metadata/runs/20261216020839041-7590bcd6/release-card.png",
+      "size": 312554,
+      "modified": "2026-12-16T02:13:23.258Z",
+      "sha256": "0d9b4304675f074e117f8f11e70048f68e966bdf03337714eb34197690bd1ad5"
+    },
+    {
+      "path": "/metadata/runs/20261216020839041-7590bcd6/release-report.json",
+      "size": 11359,
+      "modified": "2026-12-16T02:13:23.307Z",
+      "sha256": "6d3c121fb4d2716ba6fb7129d1c54911eba171f683f3692f95da447cc00a542b"
+    },
+    {
       "path": "/metadata/runs/20261216020839041-7590bcd6/debian-rolling/debian/checksums.sha256",
       "size": 189,
       "modified": "2026-12-16T02:09:59.055Z",
@@ -14766,6 +14832,246 @@
       "size": 8529,
       "modified": "2026-12-16T02:09:23.053Z",
       "sha256": "8c3e7194db83dea32197d6c5e5cb9eeb6c6aa3429105f2f2355f0bfb6cf7dcf6"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/debian-rolling/debian/checksums.sha256",
+      "size": 189,
+      "modified": "2026-12-17T12:58:10.131Z",
+      "sha256": "c890ec85c72ec50a63ed1a18a341163076480760ab794836fc2afef7cb21045b"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/debian-rolling/debian/provenance.json",
+      "size": 1770,
+      "modified": "2026-12-17T12:58:10.132Z",
+      "sha256": "6a7d26b89a2bd0f7a8b7cb16c7283c2b41fa669a5b242e6ea4f8215d9efbcfd2"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/debian-rolling/debian/provenance.json.asc",
+      "size": 228,
+      "modified": "2026-12-17T12:58:10.198Z",
+      "sha256": "c4d96f555704e5126f1f5d747a81ab3c182794816c05dc6000558bd90efab7c0"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/debian-rolling/debian/assets/container-validation.json",
+      "size": 1874,
+      "modified": "2026-12-17T12:58:10.111Z",
+      "sha256": "4fb59d42b743b705cb8fb0b5a65eda8084929b2ebe4fd29140360c2251f463b3"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/debian-rolling/debian/assets/image-debian.log",
+      "size": 47982,
+      "modified": "2026-12-17T12:58:10.117Z",
+      "sha256": "c2547f8db648f2e6ffaa56a111b932f526fec4ac3f29fade3613230ef2c93cb4"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/alma/checksums.sha256",
+      "size": 187,
+      "modified": "2026-12-17T13:02:25.525Z",
+      "sha256": "46132a327113950476f1105684fedf386d7c35d1338b03ed191b331a5a76fc51"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/alma/provenance.json",
+      "size": 1804,
+      "modified": "2026-12-17T13:02:25.525Z",
+      "sha256": "597904fb4fa14134f44e73e1159be8da526a7df2bb98c021831ed42cc27da701"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/alma/provenance.json.asc",
+      "size": 228,
+      "modified": "2026-12-17T13:02:25.573Z",
+      "sha256": "6c27298e999ce9bcdd624832f85708aced44d398601f332deb992c7d61d0fb8d"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/alma/assets/container-validation.json",
+      "size": 1891,
+      "modified": "2026-12-17T13:02:25.510Z",
+      "sha256": "7a939e2341e9e88ad3cffefb22bbd9fa520c0fdb799d99c79606d58feb115a9d"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/alma/assets/image-alma.log",
+      "size": 47711,
+      "modified": "2026-12-17T13:02:25.514Z",
+      "sha256": "56e692f5b92d9c004114b9dbd176c217360ef8a01602602314aaa66e48af031a"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/centos-stream/checksums.sha256",
+      "size": 196,
+      "modified": "2026-12-17T13:06:12.145Z",
+      "sha256": "3a1ec93de8ddc90d2eb1be60c4d137eddcb1cf7d49a9c8a29d256bca6a27cbef"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/centos-stream/provenance.json",
+      "size": 1842,
+      "modified": "2026-12-17T13:06:12.145Z",
+      "sha256": "f88d328c3caaedc43cf7b54b36982f102c32f2f50db8bdf638c20628580cb31a"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/centos-stream/provenance.json.asc",
+      "size": 228,
+      "modified": "2026-12-17T13:06:12.190Z",
+      "sha256": "d6e20fa27b2db75b01adaf63eae804d5eb2ec5420634b0bd2ab4f939d3c7caad"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/centos-stream/assets/container-validation.json",
+      "size": 1899,
+      "modified": "2026-12-17T13:06:12.135Z",
+      "sha256": "b9853b8307853b7c835ba67125f05ce3d4174a2033fe8a2036f7e7962f95a38d"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/centos-stream/assets/image-centos-stream.log",
+      "size": 51373,
+      "modified": "2026-12-17T13:06:12.138Z",
+      "sha256": "028fcb4c261c68be92923ef27a9b0026503893bcdcb3c67643634455a244b76a"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/oracle/checksums.sha256",
+      "size": 189,
+      "modified": "2026-12-17T13:07:52.516Z",
+      "sha256": "0fb71962fc337bac2d56c313466ea03856fcf96d5ee0bb0c936ed5377fc1f9e7"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/oracle/provenance.json",
+      "size": 1812,
+      "modified": "2026-12-17T13:07:52.516Z",
+      "sha256": "690a531709b9f6f2abda5531bebb778905c83b7ae0950e27f0c00fab78b94de6"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/oracle/provenance.json.asc",
+      "size": 228,
+      "modified": "2026-12-17T13:07:52.558Z",
+      "sha256": "555399c37e54b9c3493681bed169f65870c11289914aa83d8a761e9141132718"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/oracle/assets/container-validation.json",
+      "size": 1897,
+      "modified": "2026-12-17T13:07:52.506Z",
+      "sha256": "adb554ee8b9bf9485c96507439d8e7c0ffa26c54d9705840d3147ce5f0a2ce39"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/oracle/assets/image-oracle.log",
+      "size": 39583,
+      "modified": "2026-12-17T13:07:52.509Z",
+      "sha256": "42985ad35ebb4b33d5521f4973647e335470000fb87a688510fb2a1994c94ff2"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/rocky/checksums.sha256",
+      "size": 188,
+      "modified": "2026-12-17T13:04:21.292Z",
+      "sha256": "7588f96f2e54dba95c695bacffde26cb38430063d356177e771c1623e764edd3"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/rocky/provenance.json",
+      "size": 1819,
+      "modified": "2026-12-17T13:04:21.292Z",
+      "sha256": "8d1f3fdda47a050e3482c61e4d89d0859cf65972c4562684be18b3caca914fcf"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/rocky/provenance.json.asc",
+      "size": 228,
+      "modified": "2026-12-17T13:04:21.345Z",
+      "sha256": "d86859bf1083a075eb654603e584b406822bf0c6311531d4aeb71cf16b70ea9b"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/rocky/assets/container-validation.json",
+      "size": 1889,
+      "modified": "2026-12-17T13:04:21.283Z",
+      "sha256": "edbf59c3bacb11ae1ad2ff2e1f48a0812161ceb5a4d9f16321d9e5fd70d8779b"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/rocky/assets/image-rocky.log",
+      "size": 50147,
+      "modified": "2026-12-17T13:04:21.285Z",
+      "sha256": "b943456d1490a7f8b5918a7436447958722bfe23c6e3eb5905ee48f8557a6e80"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-stable/centos-stream/checksums.sha256",
+      "size": 196,
+      "modified": "2026-12-17T13:00:36.937Z",
+      "sha256": "0a1b3fe4aea0cc9061b086b56c1864e4372014e04446fc972407ddf7fb0ac93b"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-stable/centos-stream/provenance.json",
+      "size": 1720,
+      "modified": "2026-12-17T13:00:36.938Z",
+      "sha256": "9c8ed94357fda2c949105dcc20e6afc6b2f81a9ebc88e9cbfc27bff7086e899c"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-stable/centos-stream/provenance.json.asc",
+      "size": 228,
+      "modified": "2026-12-17T13:00:37.033Z",
+      "sha256": "46eadf192d2a4af48d634651c3a76a7bac919013e2648b02244e0f40baf0dfbc"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-stable/centos-stream/assets/container-validation.json",
+      "size": 1899,
+      "modified": "2026-12-17T13:00:36.906Z",
+      "sha256": "a7ac98d0b52720a16bef08c1aa37058dd7b43ea1b6926df24f24b3f22b4b6176"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/epel10-stable/centos-stream/assets/image-centos-stream.log",
+      "size": 52403,
+      "modified": "2026-12-17T13:00:36.914Z",
+      "sha256": "4bc0c2e85d5b37936ddfc190a7cf21cb02466a557256224c6dff1573ce3a5ef2"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/ubuntu-rolling/ubuntu/checksums.sha256",
+      "size": 189,
+      "modified": "2026-12-17T12:57:20.072Z",
+      "sha256": "61e2671aed3e180380e3395b848a8989bddee7e43ef8cf830cc82f6ced7ada11"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/ubuntu-rolling/ubuntu/provenance.json",
+      "size": 1762,
+      "modified": "2026-12-17T12:57:20.073Z",
+      "sha256": "e5ea17a9be2d8172ce12060ae24ade08625a34ef6a2357368cf0e65d74a6031e"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/ubuntu-rolling/ubuntu/provenance.json.asc",
+      "size": 228,
+      "modified": "2026-12-17T12:57:20.122Z",
+      "sha256": "6a6c02fcea732efb8cf147325c6ef575288e8301ea70e7dd9478e3dd8f766513"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/ubuntu-rolling/ubuntu/assets/container-validation.json",
+      "size": 1871,
+      "modified": "2026-12-17T12:57:20.060Z",
+      "sha256": "a06c1e8dadeff90fb1c941fb539755b68320beafd03e88ea27dd8ff3541bc899"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/ubuntu-rolling/ubuntu/assets/image-ubuntu.log",
+      "size": 52622,
+      "modified": "2026-12-17T12:57:20.064Z",
+      "sha256": "db437bab116a7d3c62f1ddfc821470996566267b7d97fdf70899b9ec40e916ed"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/ubuntu-stable/ubuntu/checksums.sha256",
+      "size": 189,
+      "modified": "2026-12-17T12:54:01.254Z",
+      "sha256": "f994ab70e693a720cc24f214776a962c42ac5697c8322b850c095e7d3e373baf"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/ubuntu-stable/ubuntu/provenance.json",
+      "size": 1640,
+      "modified": "2026-12-17T12:54:01.255Z",
+      "sha256": "4082b799c4597c2dc17bcbfbcc8ff0c6ecccd637a975eb17bccd74bdbdb7d10e"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/ubuntu-stable/ubuntu/provenance.json.asc",
+      "size": 228,
+      "modified": "2026-12-17T12:54:01.306Z",
+      "sha256": "a8b4ef5ae8e593864cf75fa5fde20d5422b58e3352796023a4f826fbae1d7e77"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/ubuntu-stable/ubuntu/assets/container-validation.json",
+      "size": 1871,
+      "modified": "2026-12-17T12:54:01.243Z",
+      "sha256": "709b9b2619d2d2877143171c3ff6f3689d2a12fed64eaa85779401dab3c16cfc"
+    },
+    {
+      "path": "/metadata/runs/20261217125141183-407836e7/ubuntu-stable/ubuntu/assets/image-ubuntu.log",
+      "size": 53893,
+      "modified": "2026-12-17T12:54:01.247Z",
+      "sha256": "9ef08818763714791b0f31fd19f2f5ccfb0ee442b6068b42df1bdec0580ac721"
     },
     {
       "path": "/ubuntu/noble/amd64/11.2/checksums.sha256",
@@ -17540,6 +17846,12 @@
       "sha256": "abaa0405f87298dc8da7fa7e23348f9824b25e857c12c30e703e67ee987030ec"
     },
     {
+      "path": "/ubuntu/noble/amd64/previews/ubuntu-rolling-2026.12.17-53f9f19b6fe4/metadata.json",
+      "size": 4973,
+      "modified": "2026-12-17T12:57:20.224Z",
+      "sha256": "7c423014fe5f3bd8b07643426566bf9e7203d4df359a5a0b95ab6393483bb472"
+    },
+    {
       "path": "/ubuntu/noble/amd64/stable/checksums.sha256",
       "size": 2148,
       "modified": "2026-12-11T20:08:01.970Z",
@@ -17719,6 +18031,1579 @@
     }
   ],
   "images": [
+    {
+      "channel": "preview",
+      "distribution": "oracle",
+      "version": "2026.12.17-53f9f19b6fe4",
+      "built": "2026-12-17T13:07:52.608Z",
+      "candidate": "epel10-rolling-2026.12.17-53f9f19b6fe4",
+      "source": {
+        "ref": "devel",
+        "commit": "53f9f19b6fe4ac364445a6dbe71ad30039f316f3"
+      },
+      "validation": {
+        "run_id": "20261215155335860-3cbd6719",
+        "generated": "2026-12-17T12:51:53Z",
+        "package_format": "rpm",
+        "repository_integrity": {
+          "status": "not-tested",
+          "detail": "verified by the conductor after publication"
+        },
+        "provenance_verification": {
+          "status": "not-tested",
+          "detail": "generated and verified by the conductor after publication"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "service_start": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "label": "CentOS Stream 10",
+            "image": "quay.io/centos/centos:stream10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "rocky-10",
+            "label": "Rocky Linux 10",
+            "image": "rockylinux/rockylinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "almalinux-10",
+            "label": "AlmaLinux 10",
+            "image": "almalinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "oracle-linux-10",
+            "label": "Oracle Linux 10",
+            "image": "oraclelinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "smoke_stages": {
+          "smoke1": {
+            "status": "passed"
+          },
+          "smoke2": {
+            "status": "passed",
+            "targets": [
+              "centos-stream-10",
+              "rocky-10",
+              "almalinux-10",
+              "oracle-linux-10"
+            ]
+          }
+        }
+      },
+      "container_validation": {
+        "run_id": "20261217125141183-407836e7",
+        "generated": "2026-12-17T13:07:10Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "oracle-linux-10",
+            "label": "Oracle Linux 10",
+            "container_core": {
+              "status": "passed",
+              "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.rpm-repository",
+            "org.eliware.gluster.rpm-metadata-sha256"
+          ]
+        }
+      },
+      "repository_integrity": {
+        "status": "not-tested",
+        "detail": "verified by the conductor after publication"
+      },
+      "provenance_verification": {
+        "status": "not-tested",
+        "detail": "generated and verified by the conductor after publication"
+      },
+      "provenance": {
+        "url": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/oracle/provenance.json"
+      },
+      "rpm_repo": "/el10/x86_64/previews/epel10-rolling-2026.12.17-53f9f19b6fe4/",
+      "image": {
+        "repository": "ghcr.io/eliware/oracle10-gluster",
+        "distribution": "oracle",
+        "package_candidate": "epel10-rolling-2026.12.17-53f9f19b6fe4",
+        "base_image": "oraclelinux:10",
+        "exact_tag": "2026.12.17-53f9f19b6fe4",
+        "reference": "ghcr.io/eliware/oracle10-gluster:2026.12.17-53f9f19b6fe4",
+        "digest": "sha256:021d2087b0cf9893857d3d3c04da53aaf9d16cac28eccee5f5ee50a4b89c01a1",
+        "aliases": [],
+        "base": {
+          "digest": "sha256:ef4d37bdc3b0e8ec5f3a567784ddae68a1183febbbe136070a2b96ef183dde95",
+          "short": "ef4d37bd"
+        },
+        "provenance": {
+          "url": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/oracle/provenance.json"
+        },
+        "package_provenance": {
+          "url": "https://glusterfs.eliware.org/el10/x86_64/previews/epel10-rolling-2026.12.15-53f9f19b6fe4/provenance.json"
+        }
+      },
+      "metadata_version": "0.1.0"
+    },
+    {
+      "channel": "preview",
+      "distribution": "centos-stream",
+      "version": "2026.12.17-53f9f19b6fe4",
+      "built": "2026-12-17T13:06:12.238Z",
+      "candidate": "epel10-rolling-2026.12.17-53f9f19b6fe4",
+      "source": {
+        "ref": "devel",
+        "commit": "53f9f19b6fe4ac364445a6dbe71ad30039f316f3"
+      },
+      "validation": {
+        "run_id": "20261215155335860-3cbd6719",
+        "generated": "2026-12-17T12:51:53Z",
+        "package_format": "rpm",
+        "repository_integrity": {
+          "status": "not-tested",
+          "detail": "verified by the conductor after publication"
+        },
+        "provenance_verification": {
+          "status": "not-tested",
+          "detail": "generated and verified by the conductor after publication"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "service_start": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "label": "CentOS Stream 10",
+            "image": "quay.io/centos/centos:stream10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "rocky-10",
+            "label": "Rocky Linux 10",
+            "image": "rockylinux/rockylinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "almalinux-10",
+            "label": "AlmaLinux 10",
+            "image": "almalinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "oracle-linux-10",
+            "label": "Oracle Linux 10",
+            "image": "oraclelinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "smoke_stages": {
+          "smoke1": {
+            "status": "passed"
+          },
+          "smoke2": {
+            "status": "passed",
+            "targets": [
+              "centos-stream-10",
+              "rocky-10",
+              "almalinux-10",
+              "oracle-linux-10"
+            ]
+          }
+        }
+      },
+      "container_validation": {
+        "run_id": "20261217125141183-407836e7",
+        "generated": "2026-12-17T13:05:27Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "label": "CentOS Stream 10",
+            "container_core": {
+              "status": "passed",
+              "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.rpm-repository",
+            "org.eliware.gluster.rpm-metadata-sha256"
+          ]
+        }
+      },
+      "repository_integrity": {
+        "status": "not-tested",
+        "detail": "verified by the conductor after publication"
+      },
+      "provenance_verification": {
+        "status": "not-tested",
+        "detail": "generated and verified by the conductor after publication"
+      },
+      "provenance": {
+        "url": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/centos-stream/provenance.json"
+      },
+      "rpm_repo": "/el10/x86_64/previews/epel10-rolling-2026.12.17-53f9f19b6fe4/",
+      "image": {
+        "repository": "ghcr.io/eliware/centos10-gluster",
+        "distribution": "centos-stream",
+        "package_candidate": "epel10-rolling-2026.12.17-53f9f19b6fe4",
+        "base_image": "quay.io/centos/centos:stream10",
+        "exact_tag": "2026.12.17-53f9f19b6fe4",
+        "reference": "ghcr.io/eliware/centos10-gluster:2026.12.17-53f9f19b6fe4",
+        "digest": "sha256:b6cf5521c9b9f1cc7eda3bb77252586a02de920dac107ce9b43bcf0d1454dac4",
+        "aliases": [],
+        "base": {
+          "digest": "sha256:cd6f26541b81c79888f35ef10f0df31add383717774d84f3b73cec3d742f1a01",
+          "short": "cd6f2654"
+        },
+        "provenance": {
+          "url": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/centos-stream/provenance.json"
+        },
+        "package_provenance": {
+          "url": "https://glusterfs.eliware.org/el10/x86_64/previews/epel10-rolling-2026.12.15-53f9f19b6fe4/provenance.json"
+        }
+      },
+      "metadata_version": "0.1.0"
+    },
+    {
+      "channel": "preview",
+      "distribution": "rocky",
+      "version": "2026.12.17-53f9f19b6fe4",
+      "built": "2026-12-17T13:04:21.412Z",
+      "candidate": "epel10-rolling-2026.12.17-53f9f19b6fe4",
+      "source": {
+        "ref": "devel",
+        "commit": "53f9f19b6fe4ac364445a6dbe71ad30039f316f3"
+      },
+      "validation": {
+        "run_id": "20261215155335860-3cbd6719",
+        "generated": "2026-12-17T12:51:53Z",
+        "package_format": "rpm",
+        "repository_integrity": {
+          "status": "not-tested",
+          "detail": "verified by the conductor after publication"
+        },
+        "provenance_verification": {
+          "status": "not-tested",
+          "detail": "generated and verified by the conductor after publication"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "service_start": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "label": "CentOS Stream 10",
+            "image": "quay.io/centos/centos:stream10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "rocky-10",
+            "label": "Rocky Linux 10",
+            "image": "rockylinux/rockylinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "almalinux-10",
+            "label": "AlmaLinux 10",
+            "image": "almalinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "oracle-linux-10",
+            "label": "Oracle Linux 10",
+            "image": "oraclelinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "smoke_stages": {
+          "smoke1": {
+            "status": "passed"
+          },
+          "smoke2": {
+            "status": "passed",
+            "targets": [
+              "centos-stream-10",
+              "rocky-10",
+              "almalinux-10",
+              "oracle-linux-10"
+            ]
+          }
+        }
+      },
+      "container_validation": {
+        "run_id": "20261217125141183-407836e7",
+        "generated": "2026-12-17T13:03:42Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "rocky-10",
+            "label": "Rocky Linux 10",
+            "container_core": {
+              "status": "passed",
+              "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.rpm-repository",
+            "org.eliware.gluster.rpm-metadata-sha256"
+          ]
+        }
+      },
+      "repository_integrity": {
+        "status": "not-tested",
+        "detail": "verified by the conductor after publication"
+      },
+      "provenance_verification": {
+        "status": "not-tested",
+        "detail": "generated and verified by the conductor after publication"
+      },
+      "provenance": {
+        "url": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/rocky/provenance.json"
+      },
+      "rpm_repo": "/el10/x86_64/previews/epel10-rolling-2026.12.17-53f9f19b6fe4/",
+      "image": {
+        "repository": "ghcr.io/eliware/rocky10-gluster",
+        "distribution": "rocky",
+        "package_candidate": "epel10-rolling-2026.12.17-53f9f19b6fe4",
+        "base_image": "rockylinux/rockylinux:10",
+        "exact_tag": "2026.12.17-53f9f19b6fe4",
+        "reference": "ghcr.io/eliware/rocky10-gluster:2026.12.17-53f9f19b6fe4",
+        "digest": "sha256:4fdaba956fa4af0ea723b5bb4c3677bb93ebb46ca96c68c9d6214cea61c001fa",
+        "aliases": [],
+        "base": {
+          "digest": "sha256:d24beedc58f79b9e0e9289fedaa4fcbcbe692b1438883a86f177fd7c51053ca8",
+          "short": "d24beedc"
+        },
+        "provenance": {
+          "url": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/rocky/provenance.json"
+        },
+        "package_provenance": {
+          "url": "https://glusterfs.eliware.org/el10/x86_64/previews/epel10-rolling-2026.12.15-53f9f19b6fe4/provenance.json"
+        }
+      },
+      "metadata_version": "0.1.0"
+    },
+    {
+      "channel": "preview",
+      "distribution": "alma",
+      "version": "2026.12.17-53f9f19b6fe4",
+      "built": "2026-12-17T13:02:25.635Z",
+      "candidate": "epel10-rolling-2026.12.17-53f9f19b6fe4",
+      "source": {
+        "ref": "devel",
+        "commit": "53f9f19b6fe4ac364445a6dbe71ad30039f316f3"
+      },
+      "validation": {
+        "run_id": "20261215155335860-3cbd6719",
+        "generated": "2026-12-17T12:51:53Z",
+        "package_format": "rpm",
+        "repository_integrity": {
+          "status": "not-tested",
+          "detail": "verified by the conductor after publication"
+        },
+        "provenance_verification": {
+          "status": "not-tested",
+          "detail": "generated and verified by the conductor after publication"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "service_start": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "label": "CentOS Stream 10",
+            "image": "quay.io/centos/centos:stream10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "rocky-10",
+            "label": "Rocky Linux 10",
+            "image": "rockylinux/rockylinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "almalinux-10",
+            "label": "AlmaLinux 10",
+            "image": "almalinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "oracle-linux-10",
+            "label": "Oracle Linux 10",
+            "image": "oraclelinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "smoke_stages": {
+          "smoke1": {
+            "status": "passed"
+          },
+          "smoke2": {
+            "status": "passed",
+            "targets": [
+              "centos-stream-10",
+              "rocky-10",
+              "almalinux-10",
+              "oracle-linux-10"
+            ]
+          }
+        }
+      },
+      "container_validation": {
+        "run_id": "20261217125141183-407836e7",
+        "generated": "2026-12-17T13:01:37Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "almalinux-10",
+            "label": "AlmaLinux 10",
+            "container_core": {
+              "status": "passed",
+              "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.rpm-repository",
+            "org.eliware.gluster.rpm-metadata-sha256"
+          ]
+        }
+      },
+      "repository_integrity": {
+        "status": "not-tested",
+        "detail": "verified by the conductor after publication"
+      },
+      "provenance_verification": {
+        "status": "not-tested",
+        "detail": "generated and verified by the conductor after publication"
+      },
+      "provenance": {
+        "url": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/alma/provenance.json"
+      },
+      "rpm_repo": "/el10/x86_64/previews/epel10-rolling-2026.12.17-53f9f19b6fe4/",
+      "image": {
+        "repository": "ghcr.io/eliware/alma10-gluster",
+        "distribution": "alma",
+        "package_candidate": "epel10-rolling-2026.12.17-53f9f19b6fe4",
+        "base_image": "almalinux:10",
+        "exact_tag": "2026.12.17-53f9f19b6fe4",
+        "reference": "ghcr.io/eliware/alma10-gluster:2026.12.17-53f9f19b6fe4",
+        "digest": "sha256:a7cf6fb909440bad7909c36a6da3847dbb2d040e1dcbc14636cb208a7fded631",
+        "aliases": [],
+        "base": {
+          "digest": "sha256:ccf217024b3d5e268cc208d1edb384a1edee6359370cf6ea1ecbc42254e57375",
+          "short": "ccf21702"
+        },
+        "provenance": {
+          "url": "/metadata/runs/20261217125141183-407836e7/epel10-rolling/alma/provenance.json"
+        },
+        "package_provenance": {
+          "url": "https://glusterfs.eliware.org/el10/x86_64/previews/epel10-rolling-2026.12.15-53f9f19b6fe4/provenance.json"
+        }
+      },
+      "metadata_version": "0.1.0"
+    },
+    {
+      "channel": "stable",
+      "distribution": "centos-stream",
+      "version": "11.2",
+      "built": "2026-12-17T13:00:37.133Z",
+      "candidate": "epel10-stable-11.2",
+      "source": {
+        "ref": "v11.2",
+        "commit": "15d3c0f8435814fdb7242a8a82fa5db140013d0a"
+      },
+      "validation": {
+        "run_id": "20260818054246765-0d8a45d9",
+        "generated": "2026-12-17T12:51:53Z",
+        "package_format": "rpm",
+        "repository_integrity": {
+          "status": "not-tested",
+          "detail": "verified by the conductor after publication"
+        },
+        "provenance_verification": {
+          "status": "not-tested",
+          "detail": "generated and verified by the conductor after publication"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "service_start": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "label": "CentOS Stream 10",
+            "image": "quay.io/centos/centos:stream10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "rocky-10",
+            "label": "Rocky Linux 10",
+            "image": "rockylinux/rockylinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "almalinux-10",
+            "label": "AlmaLinux 10",
+            "image": "almalinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          },
+          {
+            "id": "oracle-linux-10",
+            "label": "Oracle Linux 10",
+            "image": "oraclelinux:10",
+            "package_core": {
+              "status": "passed"
+            },
+            "selinux": {
+              "status": "passed",
+              "detail": "module loaded; mode Disabled"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "smoke_stages": {
+          "smoke1": {
+            "status": "passed"
+          },
+          "smoke2": {
+            "status": "passed",
+            "targets": [
+              "centos-stream-10",
+              "rocky-10",
+              "almalinux-10",
+              "oracle-linux-10"
+            ]
+          }
+        }
+      },
+      "container_validation": {
+        "run_id": "20261217125141183-407836e7",
+        "generated": "2026-12-17T12:59:36Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "label": "CentOS Stream 10",
+            "container_core": {
+              "status": "passed",
+              "detail": "updated; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.rpm-repository",
+            "org.eliware.gluster.rpm-metadata-sha256"
+          ]
+        }
+      },
+      "repository_integrity": {
+        "status": "not-tested",
+        "detail": "verified by the conductor after publication"
+      },
+      "provenance_verification": {
+        "status": "not-tested",
+        "detail": "generated and verified by the conductor after publication"
+      },
+      "provenance": {
+        "url": "/metadata/runs/20261217125141183-407836e7/epel10-stable/centos-stream/provenance.json"
+      },
+      "rpm_repo": "/el10/x86_64/stable/",
+      "image": {
+        "repository": "ghcr.io/eliware/centos10-gluster",
+        "distribution": "centos-stream",
+        "package_candidate": "epel10-stable-11.2",
+        "base_image": "quay.io/centos/centos:stream10",
+        "exact_tag": "11.2",
+        "reference": "ghcr.io/eliware/centos10-gluster:11.2",
+        "digest": "sha256:c8836b7189104d81b29abda210fd3f82848ba4b9b990b565138b8ac6b918301e",
+        "aliases": [],
+        "base": {
+          "digest": "sha256:cd6f26541b81c79888f35ef10f0df31add383717774d84f3b73cec3d742f1a01",
+          "short": "cd6f2654"
+        },
+        "provenance": {
+          "url": "/metadata/runs/20261217125141183-407836e7/epel10-stable/centos-stream/provenance.json"
+        },
+        "package_provenance": {
+          "url": "https://glusterfs.eliware.org/el10/x86_64/stable/provenance.json"
+        }
+      },
+      "metadata_version": "0.1.0"
+    },
+    {
+      "channel": "preview",
+      "distribution": "debian",
+      "version": "2026.12.17-53f9f19b6fe4",
+      "built": "2026-12-17T12:58:10.279Z",
+      "candidate": "debian-rolling-2026.12.17-53f9f19b6fe4",
+      "source": {
+        "ref": "devel",
+        "commit": "53f9f19b6fe4ac364445a6dbe71ad30039f316f3"
+      },
+      "validation": {
+        "run_id": "20261215155335860-3cbd6719",
+        "generated": "2026-12-17T12:51:53Z",
+        "package_format": "deb",
+        "repository_integrity": {
+          "status": "not-tested",
+          "detail": "verified by the conductor after publication"
+        },
+        "provenance_verification": {
+          "status": "not-tested",
+          "detail": "generated and verified by the conductor after publication"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "service_start": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "debian-bookworm",
+            "label": "Debian 12 (bookworm)",
+            "image": "debian:12-slim",
+            "package_format": "deb",
+            "package_core": {
+              "status": "passed"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "smoke_stages": {
+          "smoke1": {
+            "status": "passed"
+          },
+          "smoke2": {
+            "status": "passed",
+            "targets": [
+              "debian-bookworm"
+            ]
+          }
+        }
+      },
+      "container_validation": {
+        "run_id": "20261217125141183-407836e7",
+        "generated": "2026-12-17T12:57:46Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "debian-bookworm",
+            "label": "Debian 12 (bookworm)",
+            "container_core": {
+              "status": "passed",
+              "detail": "volume start: smoke: success; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.deb-repository"
+          ]
+        }
+      },
+      "repository_integrity": {
+        "status": "not-tested",
+        "detail": "verified by the conductor after publication"
+      },
+      "provenance_verification": {
+        "status": "not-tested",
+        "detail": "generated and verified by the conductor after publication"
+      },
+      "provenance": {
+        "url": "/metadata/runs/20261217125141183-407836e7/debian-rolling/debian/provenance.json"
+      },
+      "deb_repos": {
+        "debian": "/debian/bookworm/amd64/previews/debian-rolling-2026.12.17-53f9f19b6fe4/"
+      },
+      "image": {
+        "repository": "ghcr.io/eliware/debian12-gluster",
+        "distribution": "debian",
+        "package_candidate": "debian-rolling-2026.12.17-53f9f19b6fe4",
+        "base_image": "debian:12-slim",
+        "exact_tag": "2026.12.17-53f9f19b6fe4",
+        "reference": "ghcr.io/eliware/debian12-gluster:2026.12.17-53f9f19b6fe4",
+        "digest": "sha256:6fdb782e3068b6476ca0d95dd10191e61ca5954c11af3a766d86d63ccdc1cde4",
+        "aliases": [],
+        "base": {
+          "digest": "sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e",
+          "short": "e67eeead"
+        },
+        "provenance": {
+          "url": "/metadata/runs/20261217125141183-407836e7/debian-rolling/debian/provenance.json"
+        },
+        "package_provenance": {
+          "url": "https://glusterfs.eliware.org/debian/bookworm/amd64/previews/debian-rolling-2026.12.15-53f9f19b6fe4/provenance.json"
+        }
+      },
+      "metadata_version": "0.1.0"
+    },
+    {
+      "channel": "preview",
+      "distribution": "ubuntu",
+      "version": "2026.12.17-53f9f19b6fe4",
+      "built": "2026-12-17T12:57:20.178Z",
+      "candidate": "ubuntu-rolling-2026.12.17-53f9f19b6fe4",
+      "source": {
+        "ref": "devel",
+        "commit": "53f9f19b6fe4ac364445a6dbe71ad30039f316f3"
+      },
+      "validation": {
+        "run_id": "20261215155335860-3cbd6719",
+        "generated": "2026-12-17T12:51:53Z",
+        "package_format": "deb",
+        "repository_integrity": {
+          "status": "not-tested",
+          "detail": "verified by the conductor after publication"
+        },
+        "provenance_verification": {
+          "status": "not-tested",
+          "detail": "generated and verified by the conductor after publication"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "service_start": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "ubuntu-noble",
+            "label": "Ubuntu 24.04 (noble)",
+            "image": "ubuntu:24.04",
+            "package_format": "deb",
+            "package_core": {
+              "status": "passed"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "smoke_stages": {
+          "smoke1": {
+            "status": "passed"
+          },
+          "smoke2": {
+            "status": "passed",
+            "targets": [
+              "ubuntu-noble"
+            ]
+          }
+        }
+      },
+      "container_validation": {
+        "run_id": "20261217125141183-407836e7",
+        "generated": "2026-12-17T12:56:58Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "ubuntu-noble",
+            "label": "Ubuntu 24.04 (noble)",
+            "container_core": {
+              "status": "passed",
+              "detail": "volume start: smoke: success; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.deb-repository"
+          ]
+        }
+      },
+      "repository_integrity": {
+        "status": "not-tested",
+        "detail": "verified by the conductor after publication"
+      },
+      "provenance_verification": {
+        "status": "not-tested",
+        "detail": "generated and verified by the conductor after publication"
+      },
+      "provenance": {
+        "url": "/metadata/runs/20261217125141183-407836e7/ubuntu-rolling/ubuntu/provenance.json"
+      },
+      "deb_repos": {
+        "ubuntu": "/ubuntu/noble/amd64/previews/ubuntu-rolling-2026.12.17-53f9f19b6fe4/"
+      },
+      "image": {
+        "repository": "ghcr.io/eliware/ubuntu24-gluster",
+        "distribution": "ubuntu",
+        "package_candidate": "ubuntu-rolling-2026.12.17-53f9f19b6fe4",
+        "base_image": "ubuntu:24.04",
+        "exact_tag": "2026.12.17-53f9f19b6fe4",
+        "reference": "ghcr.io/eliware/ubuntu24-gluster:2026.12.17-53f9f19b6fe4",
+        "digest": "sha256:8faa498df324abd0a4d50d9730cd3ae6123d0f7921bb70d9e08fa6926ea9b08e",
+        "aliases": [],
+        "base": {
+          "digest": "sha256:b70dd3c4c01054b2d52f59986b17a9b070612a0a8eee1bc8a8dde885bd120e18",
+          "short": "b70dd3c4"
+        },
+        "provenance": {
+          "url": "/metadata/runs/20261217125141183-407836e7/ubuntu-rolling/ubuntu/provenance.json"
+        },
+        "package_provenance": {
+          "url": "https://glusterfs.eliware.org/ubuntu/noble/amd64/previews/ubuntu-rolling-2026.12.15-53f9f19b6fe4/provenance.json"
+        }
+      },
+      "metadata_version": "0.1.0"
+    },
+    {
+      "channel": "stable",
+      "distribution": "ubuntu",
+      "version": "11.2",
+      "built": "2026-12-17T12:54:01.354Z",
+      "candidate": "ubuntu-stable-11.2",
+      "source": {
+        "ref": "v11.2",
+        "commit": "15d3c0f8435814fdb7242a8a82fa5db140013d0a"
+      },
+      "validation": {
+        "run_id": "20260818054246765-0d8a45d9",
+        "generated": "2026-12-17T12:51:53Z",
+        "package_format": "deb",
+        "repository_integrity": {
+          "status": "not-tested",
+          "detail": "verified by the conductor after publication"
+        },
+        "provenance_verification": {
+          "status": "not-tested",
+          "detail": "generated and verified by the conductor after publication"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "service_start": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "ubuntu-noble",
+            "label": "Ubuntu 24.04 (noble)",
+            "image": "ubuntu:24.04",
+            "package_format": "deb",
+            "package_core": {
+              "status": "passed"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "smoke_stages": {
+          "smoke1": {
+            "status": "passed"
+          },
+          "smoke2": {
+            "status": "passed",
+            "targets": [
+              "ubuntu-noble"
+            ]
+          }
+        }
+      },
+      "container_validation": {
+        "run_id": "20261217125141183-407836e7",
+        "generated": "2026-12-17T12:53:22Z",
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "published package metadata and image inputs verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        },
+        "checks": {
+          "install": {
+            "status": "passed"
+          },
+          "cli_available": {
+            "status": "passed"
+          },
+          "volume_create_mount": {
+            "status": "passed"
+          },
+          "file_lifecycle": {
+            "status": "passed"
+          },
+          "volume_unmount_delete": {
+            "status": "passed"
+          },
+          "service_shutdown": {
+            "status": "passed"
+          },
+          "image_labels": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "ubuntu-noble",
+            "label": "Ubuntu 24.04 (noble)",
+            "container_core": {
+              "status": "passed",
+              "detail": "volume start: smoke: success; volume stop: smoke: success; volume delete: smoke: success"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "published package metadata and image inputs verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "metadata_version": "0.1.0",
+        "image_labels": {
+          "status": "passed",
+          "fields": [
+            "org.opencontainers.image.version",
+            "org.opencontainers.image.revision",
+            "org.eliware.gluster.base-image.digest",
+            "org.eliware.gluster.base-image.reference",
+            "org.eliware.gluster.source-ref",
+            "org.eliware.gluster.source-commit",
+            "org.eliware.gluster.distribution",
+            "org.eliware.gluster.package-candidate",
+            "org.eliware.gluster.package-provenance",
+            "org.eliware.gluster.deb-repository"
+          ]
+        }
+      },
+      "repository_integrity": {
+        "status": "not-tested",
+        "detail": "verified by the conductor after publication"
+      },
+      "provenance_verification": {
+        "status": "not-tested",
+        "detail": "generated and verified by the conductor after publication"
+      },
+      "provenance": {
+        "url": "/metadata/runs/20261217125141183-407836e7/ubuntu-stable/ubuntu/provenance.json"
+      },
+      "deb_repos": {
+        "ubuntu": "/ubuntu/noble/amd64/stable/"
+      },
+      "image": {
+        "repository": "ghcr.io/eliware/ubuntu24-gluster",
+        "distribution": "ubuntu",
+        "package_candidate": "ubuntu-stable-11.2",
+        "base_image": "ubuntu:24.04",
+        "exact_tag": "11.2",
+        "reference": "ghcr.io/eliware/ubuntu24-gluster:11.2",
+        "digest": "sha256:7797a71a4c148c39b79b760fdbe130701c92c45723acedc3e0b8b497a56254ec",
+        "aliases": [],
+        "base": {
+          "digest": "sha256:b70dd3c4c01054b2d52f59986b17a9b070612a0a8eee1bc8a8dde885bd120e18",
+          "short": "b70dd3c4"
+        },
+        "provenance": {
+          "url": "/metadata/runs/20261217125141183-407836e7/ubuntu-stable/ubuntu/provenance.json"
+        },
+        "package_provenance": {
+          "url": "https://glusterfs.eliware.org/ubuntu/noble/amd64/stable/provenance.json"
+        }
+      },
+      "metadata_version": "0.1.0"
+    },
     {
       "channel": "preview",
       "distribution": "oracle",

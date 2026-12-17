@@ -2,7 +2,7 @@
   "channel": "stable",
   "distribution": "ubuntu",
   "version": "11.2",
-  "built": "2026-12-15T15:54:08.500Z",
+  "built": "2026-12-17T12:54:01.354Z",
   "candidate": "ubuntu-stable-11.2",
   "source": {
     "ref": "v11.2",
@@ -10,7 +10,7 @@
   },
   "validation": {
     "run_id": "20260818054246765-0d8a45d9",
-    "generated": "2026-12-15T15:53:48Z",
+    "generated": "2026-12-17T12:51:53Z",
     "package_format": "deb",
     "repository_integrity": {
       "status": "not-tested",
@@ -65,8 +65,8 @@
     }
   },
   "container_validation": {
-    "run_id": "20261215155335860-3cbd6719",
-    "generated": "2026-12-15T15:53:59Z",
+    "run_id": "20261217125141183-407836e7",
+    "generated": "2026-12-17T12:53:22Z",
     "repository_integrity": {
       "status": "passed",
       "detail": "published package metadata and image inputs verified"
@@ -142,7 +142,7 @@
     "detail": "generated and verified by the conductor after publication"
   },
   "provenance": {
-    "url": "/metadata/runs/20261215155335860-3cbd6719/ubuntu-stable/ubuntu/provenance.json"
+    "url": "/metadata/runs/20261217125141183-407836e7/ubuntu-stable/ubuntu/provenance.json"
   },
   "deb_repos": {
     "ubuntu": "/ubuntu/noble/amd64/stable/"
@@ -154,14 +154,14 @@
     "base_image": "ubuntu:24.04",
     "exact_tag": "11.2",
     "reference": "ghcr.io/eliware/ubuntu24-gluster:11.2",
-    "digest": "sha256:109a43914d80aab3a2e7056a8ba9937b4cee496774307979acc096fc1d2d8e41",
+    "digest": "sha256:7797a71a4c148c39b79b760fdbe130701c92c45723acedc3e0b8b497a56254ec",
     "aliases": [],
     "base": {
-      "digest": "sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391",
-      "short": "168a88cc"
+      "digest": "sha256:b70dd3c4c01054b2d52f59986b17a9b070612a0a8eee1bc8a8dde885bd120e18",
+      "short": "b70dd3c4"
     },
     "provenance": {
-      "url": "/metadata/runs/20261215155335860-3cbd6719/ubuntu-stable/ubuntu/provenance.json"
+      "url": "/metadata/runs/20261217125141183-407836e7/ubuntu-stable/ubuntu/provenance.json"
     },
     "package_provenance": {
       "url": "https://glusterfs.eliware.org/ubuntu/noble/amd64/stable/provenance.json"
