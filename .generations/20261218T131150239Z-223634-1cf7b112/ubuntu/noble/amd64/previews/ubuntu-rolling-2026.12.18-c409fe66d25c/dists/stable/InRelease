@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 18 Dec 2026 13:11:28 +0000
+Suite: stable
+MD5Sum:
+ 521f095096373d6473e065acd0cdef02            13353 main/binary-amd64/Packages
+ dfd0ee4c7ea96c6753de0d3e3f102fa6             2437 main/binary-amd64/Packages.gz
+ 864c62ce8f0f2e88c48cfd9c9df7790e             2348 main/binary-amd64/Packages.xz
+SHA1:
+ b7d8b000fc6a7985c1e1e28cc7c477316f066439            13353 main/binary-amd64/Packages
+ 481a128ff05e6a0992257534a1d0c170243e4a14             2437 main/binary-amd64/Packages.gz
+ ed5fa23243b0bda325895e520ed612a1e5cae378             2348 main/binary-amd64/Packages.xz
+SHA256:
+ a8cae7e9898ae24095cc258f8e963771206901f6b4f99175e54d980fd6d4032b            13353 main/binary-amd64/Packages
+ 4a989accf6132904a8cd5b31232fc2e9695741448e4ce07d570afa036314268a             2437 main/binary-amd64/Packages.gz
+ f7a197b95d0bc5d98d914d085e37ad9b3f1788e1afeaa3e8b34e9eee31672e07             2348 main/binary-amd64/Packages.xz
+SHA512:
+ ab2dfc35ffbaa1b86d88f41580eed2e5755e4f5ff0ea8452ce9e4e1b58a734126cea6647e787e4337039f19a92d7b5382829e31ee8cfccff0cb5c11f29009361            13353 main/binary-amd64/Packages
+ 2a774dd83beb8e41f8656d464aa86c696a1dcff0221a3649fbd71ef035d7f1d67d6b284b8844b6de8e5e2e3b9257d1023f98d0d75ddf669baaf2dd9b26faaca9             2437 main/binary-amd64/Packages.gz
+ dfbe12dbc748bdaeec19e8775e9d87e61840fdaaa15f4c20c5a9546887a7686d27afd45a91bd1177259c704ade47e33e7a91c9cdfab934985d336bf6be80bf2e             2348 main/binary-amd64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSVZSA5xkCKloHdTnD1bDcYKtfnhwUCayUxAQAKCRD1bDcYKtfn
+h10hAP498sC6GSizlDLpPSjip3k34eJdjoQsHU5846y3kpnFbgD9HUYKJzxItwnO
+FWDiaDtCnjaKDQNvPh0H33oMMl0JWAo=
+=9sdK
+-----END PGP SIGNATURE-----
