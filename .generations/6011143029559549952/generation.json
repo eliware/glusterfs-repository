@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "generation": "6011143029559549952",
+  "mode": "stable",
+  "candidate": "epel10-stable-11.2",
+  "version": "11.2",
+  "created": "2027-01-01T19:09:22Z",
+  "metadata_version": "0.1.0"
+}

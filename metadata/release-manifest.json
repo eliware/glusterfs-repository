@@ -1,0 +1,1600 @@
+{
+  "schema": 1,
+  "generation": "6011144827401822208",
+  "generated": "2027-01-01T19:16:31Z",
+  "catalog_sha256": "50cc9f1e0d1040ab1bedc9b8f04e8737bc94c604e6ccb1d38a7935e7b25b9c17",
+  "repository_index_sha256": "542f0a08eb5766502f68281219567be4dd384cf8bf70b13dd6288383a4856ffd",
+  "artifacts": [
+    {
+      "path": "/glusterfs-el10.repo",
+      "size": 414,
+      "modified": "2027-01-01T19:16:29.980Z",
+      "sha256": "683dec792cd25717ebcd95d99790ffdfc07ecacc3404127ed430654fa2accbad"
+    },
+    {
+      "path": "/el10/x86_64/11.2/checksums.sha256",
+      "size": 5813,
+      "modified": "2027-01-01T19:09:21.244Z",
+      "sha256": "e54320a1750c44c8d542e2b9ad94886857f6e69cf783fb4d57c93ac1956dc1ab"
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-11.2-0.0.el10.src.rpm",
+      "size": 5354662,
+      "modified": "2027-01-01T19:09:20.939Z",
+      "sha256": "091b8c3b1cfea60497f747ff5dc70cbf8431f8d7c0015aa38134d2465c6a3d35",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-11.2-0.0.el10.src.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-11.2-0.0.el10.x86_64.rpm",
+      "size": 606294,
+      "modified": "2027-01-01T19:09:20.883Z",
+      "sha256": "d952f488fe3900b7b3cce11554096ee1c697952622a9b5a9dbfe45d657dc66c2",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-cli-11.2-0.0.el10.x86_64.rpm",
+      "size": 188929,
+      "modified": "2027-01-01T19:09:20.864Z",
+      "sha256": "79c41befc6c11cfb1cc1eca6986b5c42ac40fb3f35c81f60c99d8630dbbc4c26",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cli-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-cli-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 413966,
+      "modified": "2027-01-01T19:09:20.836Z",
+      "sha256": "7a9f61cd194599d527318da1a8f190c37183b33bddc872e53f2ed08619052c33",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cli-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-client-xlators-11.2-0.0.el10.x86_64.rpm",
+      "size": 802335,
+      "modified": "2027-01-01T19:09:20.811Z",
+      "sha256": "3b4ba971052d693c406f4b5a6f6a7251d048b1543c099250294d71b520e270e2",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-client-xlators-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-client-xlators-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 2792688,
+      "modified": "2027-01-01T19:09:20.789Z",
+      "sha256": "dad99d36d6969f1a55a8d465492f0c0c8135e8299c1d1546112770d88f6e6533",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-client-xlators-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-cloudsync-plugins-11.2-0.0.el10.x86_64.rpm",
+      "size": 24738,
+      "modified": "2027-01-01T19:09:20.758Z",
+      "sha256": "b16a5e5050822f6470f7598570e015247aa3267ef9dbf334b4ebe53b7029fbe8",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cloudsync-plugins-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-cloudsync-plugins-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 84546,
+      "modified": "2027-01-01T19:09:20.745Z",
+      "sha256": "17fc63a43becce4eb92e580ba355681149db6e7f54b58943f6ad443bec30ea90",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cloudsync-plugins-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 2045411,
+      "modified": "2027-01-01T19:09:20.724Z",
+      "sha256": "9850928dcefd3b62ac576cecb36f4cceb0dd1c7c8e086a992221467415b2750b",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-debugsource-11.2-0.0.el10.x86_64.rpm",
+      "size": 2069132,
+      "modified": "2027-01-01T19:09:20.694Z",
+      "sha256": "79a22e01a24d77e08646df2f5426519aaf9f60b86bc7bd29865b99c8d743bc1a",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-debugsource-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-events-11.2-0.0.el10.x86_64.rpm",
+      "size": 37680,
+      "modified": "2027-01-01T19:09:20.668Z",
+      "sha256": "75628b212526c75c8c739b51ce7384e082447c9f467807f1878e99c9653fb090",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-events-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-extra-xlators-11.2-0.0.el10.x86_64.rpm",
+      "size": 35946,
+      "modified": "2027-01-01T19:09:20.648Z",
+      "sha256": "e67624d40488efb43c16fc9ca30dda74a43445eecdfb24f922de5fd0927b3791",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-extra-xlators-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-extra-xlators-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 105258,
+      "modified": "2027-01-01T19:09:20.636Z",
+      "sha256": "c7bfdb32451906c71d548c8bf21339e42af61cd03dc6a6f98077e53613b10475",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-extra-xlators-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-fuse-11.2-0.0.el10.x86_64.rpm",
+      "size": 138711,
+      "modified": "2027-01-01T19:09:20.622Z",
+      "sha256": "50cb6b5f6e7b5a73cb30385c548e50af5a955133bd966616925a193153e51722",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-fuse-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-fuse-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 334635,
+      "modified": "2027-01-01T19:09:20.604Z",
+      "sha256": "779898b1c484b7fc32303be1eaeb1f5318728213ba27172043f49411af81846a",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-fuse-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-ganesha-11.2-0.0.el10.x86_64.rpm",
+      "size": 27851,
+      "modified": "2027-01-01T19:09:20.590Z",
+      "sha256": "290cf26ca2e555bf9c5f9627fb09455220e0507c761d231eed9dc0ba18e57992",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-ganesha-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-geo-replication-11.2-0.0.el10.x86_64.rpm",
+      "size": 226652,
+      "modified": "2027-01-01T19:09:20.573Z",
+      "sha256": "7a15375d647f7dcbb9abfad300a0a44bd5276a7ed77d5211906d17577b50d5fd",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-geo-replication-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-geo-replication-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 54398,
+      "modified": "2027-01-01T19:09:20.557Z",
+      "sha256": "2954f0b8e343f9ac88665b70ff1ef08fd25303169ee964bdb95fc5749d68e52b",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-geo-replication-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-gnfs-11.2-0.0.el10.x86_64.rpm",
+      "size": 148084,
+      "modified": "2027-01-01T19:09:20.542Z",
+      "sha256": "6baea178b2036512a557647506842778d7ba2e180a9bd26b26d129ceba20de00",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-gnfs-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-gnfs-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 476846,
+      "modified": "2027-01-01T19:09:20.521Z",
+      "sha256": "55742e6357680385b30415c578e571c3b9288e867d6073bb6e43233965c7493f",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-gnfs-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-regression-tests-11.2-0.0.el10.x86_64.rpm",
+      "size": 471034,
+      "modified": "2027-01-01T19:09:20.503Z",
+      "sha256": "b9a0b96001878680bafd1e48ee720a4b3e42e4a8c84e821e90cde83e39c56f9b",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-regression-tests-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-resource-agents-11.2-0.0.el10.noarch.rpm",
+      "size": 11089,
+      "modified": "2027-01-01T19:09:20.481Z",
+      "sha256": "bf946f6a29be1c3d5a8db7eaa43b6e1cbf555f53ee2727eb1c921a860b12b72c",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-resource-agents-11.2-0.0.el10.noarch.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-selinux-2.0.1-1.el10.noarch.rpm",
+      "size": 25970,
+      "modified": "2027-01-01T19:09:20.470Z",
+      "sha256": "ee05b3d97147a0e62a5f3883a97ab123af8a618c53b5a460a1250d53cb08f1fc",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-selinux-2.0.1-1.el10.noarch.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-selinux-2.0.1-1.el10.src.rpm",
+      "size": 16801,
+      "modified": "2027-01-01T19:09:20.454Z",
+      "sha256": "975a44d34cf6e9535791b640c90b10de1e81a65235920a12953a30e74b2c8987",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-selinux-2.0.1-1.el10.src.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-server-11.2-0.0.el10.x86_64.rpm",
+      "size": 1305831,
+      "modified": "2027-01-01T19:09:20.432Z",
+      "sha256": "dd9a4c9e88dace8ccc047b385c8a0a87c1e7cafff9483c65eb4c3ad225d06bb4",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-server-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-server-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 3496016,
+      "modified": "2027-01-01T19:09:20.404Z",
+      "sha256": "b7edf243325faa27c3de2eebf7e48c71229e155e030b710c300f2474f12c15c6",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-server-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-thin-arbiter-11.2-0.0.el10.x86_64.rpm",
+      "size": 21176,
+      "modified": "2027-01-01T19:09:20.359Z",
+      "sha256": "112dfd9f02b160ed084ca98cf458b7c012525e27291e745e38835306bb7203dc",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-thin-arbiter-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/glusterfs-thin-arbiter-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 50144,
+      "modified": "2027-01-01T19:09:20.323Z",
+      "sha256": "92bb6ef674dcc8a60dd136c5c69094b114e2cb113c7175cd244b06c40ad87234",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-thin-arbiter-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfapi-devel-11.2-0.0.el10.x86_64.rpm",
+      "size": 23345,
+      "modified": "2027-01-01T19:09:20.307Z",
+      "sha256": "0077e2c874ba39c95429e5458b623134ef946b323eca4f353ef8a1126a4a4b22",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfapi-devel-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfapi0-11.2-0.0.el10.x86_64.rpm",
+      "size": 97400,
+      "modified": "2027-01-01T19:09:20.286Z",
+      "sha256": "d4877ca1eac50d24351624016faa14e609dd88361ca2f36f1b3eb8e12bbd878a",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfapi0-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfapi0-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 273409,
+      "modified": "2027-01-01T19:09:20.272Z",
+      "sha256": "6ce5f5b25cbf83076340cba8f807d32f99c15a3790fe306bbf9e3af4b8a9195a",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfapi0-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfchangelog-devel-11.2-0.0.el10.x86_64.rpm",
+      "size": 9887,
+      "modified": "2027-01-01T19:09:20.252Z",
+      "sha256": "44432f93b5a860c2761e49fc8a3947b552da5dfe569ec8cd5439f92f2ca40c8f",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfchangelog-devel-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfchangelog0-11.2-0.0.el10.x86_64.rpm",
+      "size": 34753,
+      "modified": "2027-01-01T19:09:20.235Z",
+      "sha256": "9ad4ccd16b153d210b9964a2309c5f77cc0488a56a107b37e8c6c994356c0d99",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfchangelog0-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfchangelog0-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 102210,
+      "modified": "2027-01-01T19:09:20.215Z",
+      "sha256": "2c5ecf6700e5e3d99ad001badb02f6f6f2e224f57b14cbdf88faf0fc4693bb37",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfchangelog0-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfrpc-devel-11.2-0.0.el10.x86_64.rpm",
+      "size": 46163,
+      "modified": "2027-01-01T19:09:20.198Z",
+      "sha256": "176102224d9955321da55dfe60a5b7a3c3a8fb79be0411ca159d69803d9e1f36",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfrpc-devel-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfrpc0-11.2-0.0.el10.x86_64.rpm",
+      "size": 54077,
+      "modified": "2027-01-01T19:09:20.184Z",
+      "sha256": "19a1a3f8cb4e37b8c40847febfab75e7233efcb2005735b6694c5a66e591ff21",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfrpc0-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfrpc0-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 154268,
+      "modified": "2027-01-01T19:09:20.168Z",
+      "sha256": "45bf75ce2568252385184b58bee60c72364b04b8f023eead7d98deaa8cf2e9be",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfrpc0-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfxdr-devel-11.2-0.0.el10.x86_64.rpm",
+      "size": 8021,
+      "modified": "2027-01-01T19:09:20.155Z",
+      "sha256": "f0f255e5d0682324312ecc30744b5b809f4fb9afced79d7a3ed26628ceca830c",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfxdr-devel-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfxdr0-11.2-0.0.el10.x86_64.rpm",
+      "size": 31205,
+      "modified": "2027-01-01T19:09:20.139Z",
+      "sha256": "c588f8605feb9d7b9cae8ca2e2b62a8a3df9a13602a7521b42ab18110a2ca0b0",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfxdr0-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libgfxdr0-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 107738,
+      "modified": "2027-01-01T19:09:20.121Z",
+      "sha256": "bc1db62313f3a6d28d31885863366f7f3eed10728a60f149122fb022c03964bc",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfxdr0-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libglusterfs-devel-11.2-0.0.el10.x86_64.rpm",
+      "size": 117197,
+      "modified": "2027-01-01T19:09:20.107Z",
+      "sha256": "338db0ce0014f9564b5db2cd69f0dd8eda1398689c701115dc93b371cea5a169",
+      "package": {
+        "format": "rpm",
+        "filename": "libglusterfs-devel-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libglusterfs0-11.2-0.0.el10.x86_64.rpm",
+      "size": 295852,
+      "modified": "2027-01-01T19:09:20.087Z",
+      "sha256": "003835232d1d2d8e22f26e2c5fd6de14a32893ef7ec719b9824be9ed69681fee",
+      "package": {
+        "format": "rpm",
+        "filename": "libglusterfs0-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/libglusterfs0-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 897708,
+      "modified": "2027-01-01T19:09:20.070Z",
+      "sha256": "b7d07e2e563901d4d81248ccdb0a3e7b782401bb85662ae30866dd0ed7c7e826",
+      "package": {
+        "format": "rpm",
+        "filename": "libglusterfs0-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/provenance.json",
+      "size": 26995,
+      "modified": "2027-01-01T19:09:21.204Z",
+      "sha256": "4214ce6c91158c475c2ac628f34fbeddd653065107a98c30ae953eeb525104d9"
+    },
+    {
+      "path": "/el10/x86_64/11.2/provenance.json.asc",
+      "size": 228,
+      "modified": "2027-01-01T19:09:21.225Z",
+      "sha256": "0d2099c34350e87dc979d6fe88a250c22358d819068c0a07a272979db339642f"
+    },
+    {
+      "path": "/el10/x86_64/11.2/python3-gluster-11.2-0.0.el10.x86_64.rpm",
+      "size": 17490,
+      "modified": "2027-01-01T19:09:20.050Z",
+      "sha256": "5be60b5d5e87b75fcbc98db760a201edbb0632cf70ffdda305f0175223ea02bb",
+      "package": {
+        "format": "rpm",
+        "filename": "python3-gluster-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/11.2/RPM-GPG-KEY-ELIWARE-GLUSTER",
+      "size": 847,
+      "modified": "2027-01-01T19:09:21.160Z",
+      "sha256": "38203743340be95fe85a9db189538b98db649ce50c97f75daf287840390931da"
+    },
+    {
+      "path": "/el10/x86_64/11.2/SHA256SUMS",
+      "size": 4917,
+      "modified": "2027-01-01T19:09:19.954Z",
+      "sha256": "2c0d635018547492fe2858303e085b99278a448f57506a0c6893de2e63092394"
+    },
+    {
+      "path": "/el10/x86_64/11.2/SHA256SUMS.asc",
+      "size": 228,
+      "modified": "2027-01-01T19:09:19.937Z",
+      "sha256": "2603175108bb7ac644e0afe98e8b64ab056d240d4374c4348e59c9189c138de7"
+    },
+    {
+      "path": "/el10/x86_64/11.2/validation.json",
+      "size": 1266,
+      "modified": "2027-01-01T19:09:21.181Z",
+      "sha256": "2f36a815e932298031b6559ccb095e23f3959b121352f82e53ad2d26c14b2026"
+    },
+    {
+      "path": "/el10/x86_64/11.2/repodata/48e35182f203930a6bd77cc2a101337682dda3f4dffd681300ed30725a6ac712-primary.xml.zst",
+      "size": 10202,
+      "modified": "2027-01-01T19:09:20.002Z",
+      "sha256": "48e35182f203930a6bd77cc2a101337682dda3f4dffd681300ed30725a6ac712"
+    },
+    {
+      "path": "/el10/x86_64/11.2/repodata/8e6bec37af33f81e9c37daff0462b6b4e61adc11f2804732e0715b30991b3259-filelists.xml.zst",
+      "size": 22583,
+      "modified": "2027-01-01T19:09:19.986Z",
+      "sha256": "8e6bec37af33f81e9c37daff0462b6b4e61adc11f2804732e0715b30991b3259"
+    },
+    {
+      "path": "/el10/x86_64/11.2/repodata/da752707ac949b0c9ec0b03312073756f8dc8b6225af0462cb131e1fd5e4e10b-other.xml.zst",
+      "size": 2838,
+      "modified": "2027-01-01T19:09:19.969Z",
+      "sha256": "da752707ac949b0c9ec0b03312073756f8dc8b6225af0462cb131e1fd5e4e10b"
+    },
+    {
+      "path": "/el10/x86_64/11.2/repodata/repomd.xml",
+      "size": 1561,
+      "modified": "2027-01-01T19:09:20.035Z",
+      "sha256": "2889fd95adc012d4239300730f5ac8f5917f2ff96eecc64e832c1a3c6b5b566d"
+    },
+    {
+      "path": "/el10/x86_64/11.2/repodata/repomd.xml.asc",
+      "size": 228,
+      "modified": "2027-01-01T19:09:20.020Z",
+      "sha256": "2a144c66e373d6fe7950fdea9ff5a587e18b8bdc4c504d2f5e84053de7947c3d"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/checksums.sha256",
+      "size": 6737,
+      "modified": "2027-01-01T19:16:29.944Z",
+      "sha256": "bff3a21bf6349395d766b761dee82246925cae96820cc7b3ed32ca844dcaafa7"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-2027.01.01-0.0.gitfecbc7f967e0.el10.src.rpm",
+      "size": 5415038,
+      "modified": "2027-01-01T19:16:29.633Z",
+      "sha256": "d006e394475905f2ce4f0e43f5f147fa5d56ec2cce1dd89899ae0a03b37071ff",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-2027.01.01-0.0.gitfecbc7f967e0.el10.src.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 607671,
+      "modified": "2027-01-01T19:16:29.573Z",
+      "sha256": "18aee580d4e532893f9504a56e01853b89156ed1fc636cdbc746738461e59e23",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-cli-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 189219,
+      "modified": "2027-01-01T19:16:29.554Z",
+      "sha256": "ed162914746e75b949c94b5589e882d5c641727ff1596b5ede31321886aa069d",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cli-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-cli-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 414975,
+      "modified": "2027-01-01T19:16:29.532Z",
+      "sha256": "0b0a6dfa530e7827974d827f2773fb6b97dd53a1032e72e73ca2c8d609cd03f9",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cli-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-client-xlators-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 803553,
+      "modified": "2027-01-01T19:16:29.511Z",
+      "sha256": "489f8940581660bc801eca5e97248f45567f21beed02c6f24107a840717047f4",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-client-xlators-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-client-xlators-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 2798804,
+      "modified": "2027-01-01T19:16:29.483Z",
+      "sha256": "c39c4e748f24caab7dd02304a1eb45aacb1decbf914d2d7b621107f14945672a",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-client-xlators-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-cloudsync-plugins-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 25269,
+      "modified": "2027-01-01T19:16:29.450Z",
+      "sha256": "72f0277f76cafb29563fb98e9329eebf1e9b2d312122762ce2e93449a753f1be",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cloudsync-plugins-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-cloudsync-plugins-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 93066,
+      "modified": "2027-01-01T19:16:29.434Z",
+      "sha256": "aec11c97c014b9b5bd9863350c1af92892f6fba20089cc0eb13c632c67a5420c",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cloudsync-plugins-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 2056729,
+      "modified": "2027-01-01T19:16:29.409Z",
+      "sha256": "03eadb5d8af000f0b7fe5542e946abe8adeab13bdd5b41a4c711fbcc04b90fdd",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-debugsource-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 2075063,
+      "modified": "2027-01-01T19:16:29.374Z",
+      "sha256": "ffccd8e72e85640f685201fb3d99dd6e81fc039f993fdcba4f4773bb8c8dae53",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-debugsource-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-events-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 38813,
+      "modified": "2027-01-01T19:16:29.324Z",
+      "sha256": "3149d7ced1565360886d5ad812859b0e8d35a65e9a67c0f950dddbd578053948",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-events-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-extra-xlators-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 36241,
+      "modified": "2027-01-01T19:16:29.306Z",
+      "sha256": "bb075baca20c64abcbb6d54466e091cb3927e55e23903a7cbd5ce782506027ea",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-extra-xlators-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-extra-xlators-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 106833,
+      "modified": "2027-01-01T19:16:29.284Z",
+      "sha256": "60a041f25bcbe596ceaac87d4c70ef52d4c0036961e1ff7ee2cf07d36520832f",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-extra-xlators-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-fuse-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 140873,
+      "modified": "2027-01-01T19:16:29.268Z",
+      "sha256": "ec0d75a582436e51e6492a1046771bde9b87d1f07f8cbe7a66f9dd6413107d35",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-fuse-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-fuse-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 338002,
+      "modified": "2027-01-01T19:16:29.239Z",
+      "sha256": "40313579dbb6c993cc5618b077cef0902e8f50cbd624f5948febf0aeb695173f",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-fuse-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-ganesha-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 28027,
+      "modified": "2027-01-01T19:16:29.221Z",
+      "sha256": "8f51100f17e400e08060bb727c6d54fcfefeb7e4348e5904f6466afdf01a623d",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-ganesha-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-geo-replication-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 226939,
+      "modified": "2027-01-01T19:16:29.202Z",
+      "sha256": "1b302c640e28a8555cc3be406042ab9fad74890ac5c5336982cbd9946d1aae32",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-geo-replication-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-geo-replication-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 54591,
+      "modified": "2027-01-01T19:16:29.184Z",
+      "sha256": "48b8d289a8a38365cd662b9546471de569b163016b197b6382c04fe4b4c20462",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-geo-replication-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-gnfs-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 148010,
+      "modified": "2027-01-01T19:16:29.167Z",
+      "sha256": "23b1606d825b3715a346254680c84844004d2ae1373436823106d07f06f41b22",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-gnfs-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-gnfs-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 476905,
+      "modified": "2027-01-01T19:16:29.150Z",
+      "sha256": "0901655eb02072c4b1fce6aa546ff00558096142277679a6ec1b63f8b052ca2a",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-gnfs-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-regression-tests-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 494927,
+      "modified": "2027-01-01T19:16:29.128Z",
+      "sha256": "f3a5ba5c6d862e3001e98a0131b6fcbd7ac4a5407751348cefc0479b4d185f38",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-regression-tests-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-resource-agents-2027.01.01-0.0.gitfecbc7f967e0.el10.noarch.rpm",
+      "size": 11193,
+      "modified": "2027-01-01T19:16:29.115Z",
+      "sha256": "8672c3498c8e3ffcc5fabfc14339e672948edbe937fef54a1164fe948a7607b4",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-resource-agents-2027.01.01-0.0.gitfecbc7f967e0.el10.noarch.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-selinux-2.0.1-1.el10.noarch.rpm",
+      "size": 25970,
+      "modified": "2027-01-01T19:16:29.096Z",
+      "sha256": "fa29b5a9ba1076c7153ba5170561b30193eac4cd5a42a0711c7eaa1d79066a47",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-selinux-2.0.1-1.el10.noarch.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-selinux-2.0.1-1.el10.src.rpm",
+      "size": 16794,
+      "modified": "2027-01-01T19:16:29.079Z",
+      "sha256": "9b70661b21dde3afa4238e0614783ae7d0d4a130b3cba34559af3144197b24ba",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-selinux-2.0.1-1.el10.src.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-server-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 1304991,
+      "modified": "2027-01-01T19:16:29.058Z",
+      "sha256": "c7adcff1a35ee9b635da7a5f9ba4ad8085786073fdbc7db6bbe19c3f8da523db",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-server-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-server-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 3495703,
+      "modified": "2027-01-01T19:16:29.031Z",
+      "sha256": "51d9f022f1cabda3f7ae6ad9c9522d1f4649c9ab27cd9593cab4a37ca7f9f90c",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-server-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-thin-arbiter-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 21479,
+      "modified": "2027-01-01T19:16:28.994Z",
+      "sha256": "7aff7e767a3acd2a526dbb12acb69ee7db7e49b75a900e78855be85fa4f4ec5d",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-thin-arbiter-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/glusterfs-thin-arbiter-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 50801,
+      "modified": "2027-01-01T19:16:28.979Z",
+      "sha256": "e7598c1aaa872398baf7f0f70128c3cc43337b8ed21cd70ed837bf408bac7600",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-thin-arbiter-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfapi-devel-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 23531,
+      "modified": "2027-01-01T19:16:28.962Z",
+      "sha256": "32e5adf8f8ab464895d0019f0e5c174cb124db7f942f4486c0f789373ba2d54f",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfapi-devel-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfapi0-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 97655,
+      "modified": "2027-01-01T19:16:28.949Z",
+      "sha256": "fae3fa1e7ab88c4f0f46b382a05cf5cd4f53658878863dfebadd1b3275bbe288",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfapi0-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfapi0-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 276865,
+      "modified": "2027-01-01T19:16:28.926Z",
+      "sha256": "25a892937bfd8b2fb767fd5c7bc6de53426378458361f1cc77a6fc3dc4b8289b",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfapi0-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfchangelog-devel-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 10035,
+      "modified": "2027-01-01T19:16:28.910Z",
+      "sha256": "2de80aa3ddf56705662b4334902a3c9878619e42c6a4d19767c24d4fbcf8492d",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfchangelog-devel-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfchangelog0-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 35114,
+      "modified": "2027-01-01T19:16:28.891Z",
+      "sha256": "d4cfe6266b8f54e148997fe8ef69756d68d76a89be578be9e7f3161a25f097f1",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfchangelog0-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfchangelog0-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 102580,
+      "modified": "2027-01-01T19:16:28.876Z",
+      "sha256": "dac7a32b0335f36b92772e54f1d688d5d6459641415a9bf367fed9a8763227cd",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfchangelog0-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfrpc-devel-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 46313,
+      "modified": "2027-01-01T19:16:28.860Z",
+      "sha256": "5afebf4648002a3b7b1f04569a9484e1af359445dfcacd498fd281cbab8d1760",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfrpc-devel-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfrpc0-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 54369,
+      "modified": "2027-01-01T19:16:28.841Z",
+      "sha256": "53d6a01a6149be8e6aa552b505806f85d2b379a0cb4f1aadb75e7439ce90d2b2",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfrpc0-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfrpc0-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 154831,
+      "modified": "2027-01-01T19:16:28.826Z",
+      "sha256": "067e350bb1fb137e725cd33e668e8178bfa8c3618de2f1cfbf4eacf738d4fc00",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfrpc0-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfxdr-devel-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 8169,
+      "modified": "2027-01-01T19:16:28.807Z",
+      "sha256": "127cbde75a1c33c37274f491f10e32fcebf679086dedb8038f41bb9c97e207af",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfxdr-devel-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfxdr0-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 31500,
+      "modified": "2027-01-01T19:16:28.793Z",
+      "sha256": "0c3114ce0d5b053ff5b0a4425b56ad4ea6d82769df79a616dbd52fa186c143ea",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfxdr0-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libgfxdr0-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 108316,
+      "modified": "2027-01-01T19:16:28.778Z",
+      "sha256": "e8443dc0e4de5f578f97a01538eebbbac585459498c87231695d5695d6f738e1",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfxdr0-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libglusterfs-devel-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 117306,
+      "modified": "2027-01-01T19:16:28.761Z",
+      "sha256": "6f32a6a698d5897d776a04ed994e9076cfd08b787609554975886bb4ac830154",
+      "package": {
+        "format": "rpm",
+        "filename": "libglusterfs-devel-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libglusterfs0-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 296901,
+      "modified": "2027-01-01T19:16:28.746Z",
+      "sha256": "824a637b0d1de8310f6fb761fcc945c2d0bf0d95d2f6aa9ead31258f67016f97",
+      "package": {
+        "format": "rpm",
+        "filename": "libglusterfs0-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/libglusterfs0-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 896984,
+      "modified": "2027-01-01T19:16:28.724Z",
+      "sha256": "a19ccb0b29c7c4013e2f70bc650d2d57ff36de9c57ea14ea8a6fc4a8edbb5c4f",
+      "package": {
+        "format": "rpm",
+        "filename": "libglusterfs0-debuginfo-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/metadata.json",
+      "size": 2512,
+      "modified": "2027-01-01T19:16:30.051Z",
+      "sha256": "35e389ef8ea53baf296414d2bf4bab64e8d9a6d8f9be99e41e06aba21ca4ed29"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/provenance.json",
+      "size": 30050,
+      "modified": "2027-01-01T19:16:29.900Z",
+      "sha256": "ab5e98253028c39964d25ad097d01bffdfe60487cbcc18fbdbec2b59771b0818"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/provenance.json.asc",
+      "size": 228,
+      "modified": "2027-01-01T19:16:29.922Z",
+      "sha256": "aff1eb1d46d5075d445e21aaabfb08a318cc15311777e0d31a44336213ea8c2a"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/python3-gluster-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm",
+      "size": 17662,
+      "modified": "2027-01-01T19:16:28.706Z",
+      "sha256": "689c8daa1ae30d2e99b45fe450b2b5ed2727f590030c318e5f27605e5ecee773",
+      "package": {
+        "format": "rpm",
+        "filename": "python3-gluster-2027.01.01-0.0.gitfecbc7f967e0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/RPM-GPG-KEY-ELIWARE-GLUSTER",
+      "size": 847,
+      "modified": "2027-01-01T19:16:29.860Z",
+      "sha256": "38203743340be95fe85a9db189538b98db649ce50c97f75daf287840390931da"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/SHA256SUMS",
+      "size": 5841,
+      "modified": "2027-01-01T19:16:28.602Z",
+      "sha256": "b154063fc9400a8215abbc3e932d5278737b9a75e8b2a5d0f7e4dc59b637c58c"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/SHA256SUMS.asc",
+      "size": 228,
+      "modified": "2027-01-01T19:16:28.589Z",
+      "sha256": "92938a56f112319fbcbc96ebd4d8bda68b1a0fd6395f33bbd62e0aed46d93179"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/validation.json",
+      "size": 1267,
+      "modified": "2027-01-01T19:16:29.881Z",
+      "sha256": "35d8c82af54cc46c22fec897fac1e29330f3a0242be543c2ddc205892ecebdf2"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/repodata/28fe5a151211bdc32a21d30a77f52fb19ed51c7e32a9537b9fe3dc370a8680d3-filelists.xml.zst",
+      "size": 23059,
+      "modified": "2027-01-01T19:16:28.640Z",
+      "sha256": "28fe5a151211bdc32a21d30a77f52fb19ed51c7e32a9537b9fe3dc370a8680d3"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/repodata/ac07d11154ff3fa68af6917bdac55ed383e41500f94e6027eede1c3c21c5f580-primary.xml.zst",
+      "size": 10234,
+      "modified": "2027-01-01T19:16:28.658Z",
+      "sha256": "ac07d11154ff3fa68af6917bdac55ed383e41500f94e6027eede1c3c21c5f580"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/repodata/f1b8b480acfef57f7c4ea4d82885c69b92bca5921cb9045533d1f9a547bfea16-other.xml.zst",
+      "size": 2857,
+      "modified": "2027-01-01T19:16:28.626Z",
+      "sha256": "f1b8b480acfef57f7c4ea4d82885c69b92bca5921cb9045533d1f9a547bfea16"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/repodata/repomd.xml",
+      "size": 1561,
+      "modified": "2027-01-01T19:16:28.685Z",
+      "sha256": "187540000fa6b83484d792f80abe1db3060b9c5892a9553e82e96acf96f08803"
+    },
+    {
+      "path": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/repodata/repomd.xml.asc",
+      "size": 228,
+      "modified": "2027-01-01T19:16:28.672Z",
+      "sha256": "cca795080174018142bb7c7313fea9e0a42e1f54f1d5c67f60a16c1ca16faea4"
+    },
+    {
+      "path": "/el10/x86_64/stable/checksums.sha256",
+      "size": 5813,
+      "modified": "2027-01-01T19:09:21.244Z",
+      "sha256": "e54320a1750c44c8d542e2b9ad94886857f6e69cf783fb4d57c93ac1956dc1ab"
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-11.2-0.0.el10.src.rpm",
+      "size": 5354662,
+      "modified": "2027-01-01T19:09:20.939Z",
+      "sha256": "091b8c3b1cfea60497f747ff5dc70cbf8431f8d7c0015aa38134d2465c6a3d35",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-11.2-0.0.el10.src.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-11.2-0.0.el10.x86_64.rpm",
+      "size": 606294,
+      "modified": "2027-01-01T19:09:20.883Z",
+      "sha256": "d952f488fe3900b7b3cce11554096ee1c697952622a9b5a9dbfe45d657dc66c2",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-cli-11.2-0.0.el10.x86_64.rpm",
+      "size": 188929,
+      "modified": "2027-01-01T19:09:20.864Z",
+      "sha256": "79c41befc6c11cfb1cc1eca6986b5c42ac40fb3f35c81f60c99d8630dbbc4c26",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cli-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-cli-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 413966,
+      "modified": "2027-01-01T19:09:20.836Z",
+      "sha256": "7a9f61cd194599d527318da1a8f190c37183b33bddc872e53f2ed08619052c33",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cli-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-client-xlators-11.2-0.0.el10.x86_64.rpm",
+      "size": 802335,
+      "modified": "2027-01-01T19:09:20.811Z",
+      "sha256": "3b4ba971052d693c406f4b5a6f6a7251d048b1543c099250294d71b520e270e2",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-client-xlators-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-client-xlators-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 2792688,
+      "modified": "2027-01-01T19:09:20.789Z",
+      "sha256": "dad99d36d6969f1a55a8d465492f0c0c8135e8299c1d1546112770d88f6e6533",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-client-xlators-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-cloudsync-plugins-11.2-0.0.el10.x86_64.rpm",
+      "size": 24738,
+      "modified": "2027-01-01T19:09:20.758Z",
+      "sha256": "b16a5e5050822f6470f7598570e015247aa3267ef9dbf334b4ebe53b7029fbe8",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cloudsync-plugins-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-cloudsync-plugins-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 84546,
+      "modified": "2027-01-01T19:09:20.745Z",
+      "sha256": "17fc63a43becce4eb92e580ba355681149db6e7f54b58943f6ad443bec30ea90",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-cloudsync-plugins-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 2045411,
+      "modified": "2027-01-01T19:09:20.724Z",
+      "sha256": "9850928dcefd3b62ac576cecb36f4cceb0dd1c7c8e086a992221467415b2750b",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-debugsource-11.2-0.0.el10.x86_64.rpm",
+      "size": 2069132,
+      "modified": "2027-01-01T19:09:20.694Z",
+      "sha256": "79a22e01a24d77e08646df2f5426519aaf9f60b86bc7bd29865b99c8d743bc1a",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-debugsource-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-events-11.2-0.0.el10.x86_64.rpm",
+      "size": 37680,
+      "modified": "2027-01-01T19:09:20.668Z",
+      "sha256": "75628b212526c75c8c739b51ce7384e082447c9f467807f1878e99c9653fb090",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-events-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-extra-xlators-11.2-0.0.el10.x86_64.rpm",
+      "size": 35946,
+      "modified": "2027-01-01T19:09:20.648Z",
+      "sha256": "e67624d40488efb43c16fc9ca30dda74a43445eecdfb24f922de5fd0927b3791",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-extra-xlators-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-extra-xlators-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 105258,
+      "modified": "2027-01-01T19:09:20.636Z",
+      "sha256": "c7bfdb32451906c71d548c8bf21339e42af61cd03dc6a6f98077e53613b10475",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-extra-xlators-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-fuse-11.2-0.0.el10.x86_64.rpm",
+      "size": 138711,
+      "modified": "2027-01-01T19:09:20.622Z",
+      "sha256": "50cb6b5f6e7b5a73cb30385c548e50af5a955133bd966616925a193153e51722",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-fuse-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-fuse-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 334635,
+      "modified": "2027-01-01T19:09:20.604Z",
+      "sha256": "779898b1c484b7fc32303be1eaeb1f5318728213ba27172043f49411af81846a",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-fuse-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-ganesha-11.2-0.0.el10.x86_64.rpm",
+      "size": 27851,
+      "modified": "2027-01-01T19:09:20.590Z",
+      "sha256": "290cf26ca2e555bf9c5f9627fb09455220e0507c761d231eed9dc0ba18e57992",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-ganesha-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-geo-replication-11.2-0.0.el10.x86_64.rpm",
+      "size": 226652,
+      "modified": "2027-01-01T19:09:20.573Z",
+      "sha256": "7a15375d647f7dcbb9abfad300a0a44bd5276a7ed77d5211906d17577b50d5fd",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-geo-replication-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-geo-replication-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 54398,
+      "modified": "2027-01-01T19:09:20.557Z",
+      "sha256": "2954f0b8e343f9ac88665b70ff1ef08fd25303169ee964bdb95fc5749d68e52b",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-geo-replication-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-gnfs-11.2-0.0.el10.x86_64.rpm",
+      "size": 148084,
+      "modified": "2027-01-01T19:09:20.542Z",
+      "sha256": "6baea178b2036512a557647506842778d7ba2e180a9bd26b26d129ceba20de00",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-gnfs-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-gnfs-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 476846,
+      "modified": "2027-01-01T19:09:20.521Z",
+      "sha256": "55742e6357680385b30415c578e571c3b9288e867d6073bb6e43233965c7493f",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-gnfs-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-regression-tests-11.2-0.0.el10.x86_64.rpm",
+      "size": 471034,
+      "modified": "2027-01-01T19:09:20.503Z",
+      "sha256": "b9a0b96001878680bafd1e48ee720a4b3e42e4a8c84e821e90cde83e39c56f9b",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-regression-tests-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-resource-agents-11.2-0.0.el10.noarch.rpm",
+      "size": 11089,
+      "modified": "2027-01-01T19:09:20.481Z",
+      "sha256": "bf946f6a29be1c3d5a8db7eaa43b6e1cbf555f53ee2727eb1c921a860b12b72c",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-resource-agents-11.2-0.0.el10.noarch.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-selinux-2.0.1-1.el10.noarch.rpm",
+      "size": 25970,
+      "modified": "2027-01-01T19:09:20.470Z",
+      "sha256": "ee05b3d97147a0e62a5f3883a97ab123af8a618c53b5a460a1250d53cb08f1fc",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-selinux-2.0.1-1.el10.noarch.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-selinux-2.0.1-1.el10.src.rpm",
+      "size": 16801,
+      "modified": "2027-01-01T19:09:20.454Z",
+      "sha256": "975a44d34cf6e9535791b640c90b10de1e81a65235920a12953a30e74b2c8987",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-selinux-2.0.1-1.el10.src.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-server-11.2-0.0.el10.x86_64.rpm",
+      "size": 1305831,
+      "modified": "2027-01-01T19:09:20.432Z",
+      "sha256": "dd9a4c9e88dace8ccc047b385c8a0a87c1e7cafff9483c65eb4c3ad225d06bb4",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-server-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-server-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 3496016,
+      "modified": "2027-01-01T19:09:20.404Z",
+      "sha256": "b7edf243325faa27c3de2eebf7e48c71229e155e030b710c300f2474f12c15c6",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-server-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-thin-arbiter-11.2-0.0.el10.x86_64.rpm",
+      "size": 21176,
+      "modified": "2027-01-01T19:09:20.359Z",
+      "sha256": "112dfd9f02b160ed084ca98cf458b7c012525e27291e745e38835306bb7203dc",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-thin-arbiter-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/glusterfs-thin-arbiter-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 50144,
+      "modified": "2027-01-01T19:09:20.323Z",
+      "sha256": "92bb6ef674dcc8a60dd136c5c69094b114e2cb113c7175cd244b06c40ad87234",
+      "package": {
+        "format": "rpm",
+        "filename": "glusterfs-thin-arbiter-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfapi-devel-11.2-0.0.el10.x86_64.rpm",
+      "size": 23345,
+      "modified": "2027-01-01T19:09:20.307Z",
+      "sha256": "0077e2c874ba39c95429e5458b623134ef946b323eca4f353ef8a1126a4a4b22",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfapi-devel-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfapi0-11.2-0.0.el10.x86_64.rpm",
+      "size": 97400,
+      "modified": "2027-01-01T19:09:20.286Z",
+      "sha256": "d4877ca1eac50d24351624016faa14e609dd88361ca2f36f1b3eb8e12bbd878a",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfapi0-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfapi0-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 273409,
+      "modified": "2027-01-01T19:09:20.272Z",
+      "sha256": "6ce5f5b25cbf83076340cba8f807d32f99c15a3790fe306bbf9e3af4b8a9195a",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfapi0-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfchangelog-devel-11.2-0.0.el10.x86_64.rpm",
+      "size": 9887,
+      "modified": "2027-01-01T19:09:20.252Z",
+      "sha256": "44432f93b5a860c2761e49fc8a3947b552da5dfe569ec8cd5439f92f2ca40c8f",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfchangelog-devel-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfchangelog0-11.2-0.0.el10.x86_64.rpm",
+      "size": 34753,
+      "modified": "2027-01-01T19:09:20.235Z",
+      "sha256": "9ad4ccd16b153d210b9964a2309c5f77cc0488a56a107b37e8c6c994356c0d99",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfchangelog0-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfchangelog0-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 102210,
+      "modified": "2027-01-01T19:09:20.215Z",
+      "sha256": "2c5ecf6700e5e3d99ad001badb02f6f6f2e224f57b14cbdf88faf0fc4693bb37",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfchangelog0-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfrpc-devel-11.2-0.0.el10.x86_64.rpm",
+      "size": 46163,
+      "modified": "2027-01-01T19:09:20.198Z",
+      "sha256": "176102224d9955321da55dfe60a5b7a3c3a8fb79be0411ca159d69803d9e1f36",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfrpc-devel-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfrpc0-11.2-0.0.el10.x86_64.rpm",
+      "size": 54077,
+      "modified": "2027-01-01T19:09:20.184Z",
+      "sha256": "19a1a3f8cb4e37b8c40847febfab75e7233efcb2005735b6694c5a66e591ff21",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfrpc0-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfrpc0-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 154268,
+      "modified": "2027-01-01T19:09:20.168Z",
+      "sha256": "45bf75ce2568252385184b58bee60c72364b04b8f023eead7d98deaa8cf2e9be",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfrpc0-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfxdr-devel-11.2-0.0.el10.x86_64.rpm",
+      "size": 8021,
+      "modified": "2027-01-01T19:09:20.155Z",
+      "sha256": "f0f255e5d0682324312ecc30744b5b809f4fb9afced79d7a3ed26628ceca830c",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfxdr-devel-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfxdr0-11.2-0.0.el10.x86_64.rpm",
+      "size": 31205,
+      "modified": "2027-01-01T19:09:20.139Z",
+      "sha256": "c588f8605feb9d7b9cae8ca2e2b62a8a3df9a13602a7521b42ab18110a2ca0b0",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfxdr0-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libgfxdr0-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 107738,
+      "modified": "2027-01-01T19:09:20.121Z",
+      "sha256": "bc1db62313f3a6d28d31885863366f7f3eed10728a60f149122fb022c03964bc",
+      "package": {
+        "format": "rpm",
+        "filename": "libgfxdr0-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libglusterfs-devel-11.2-0.0.el10.x86_64.rpm",
+      "size": 117197,
+      "modified": "2027-01-01T19:09:20.107Z",
+      "sha256": "338db0ce0014f9564b5db2cd69f0dd8eda1398689c701115dc93b371cea5a169",
+      "package": {
+        "format": "rpm",
+        "filename": "libglusterfs-devel-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libglusterfs0-11.2-0.0.el10.x86_64.rpm",
+      "size": 295852,
+      "modified": "2027-01-01T19:09:20.087Z",
+      "sha256": "003835232d1d2d8e22f26e2c5fd6de14a32893ef7ec719b9824be9ed69681fee",
+      "package": {
+        "format": "rpm",
+        "filename": "libglusterfs0-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/libglusterfs0-debuginfo-11.2-0.0.el10.x86_64.rpm",
+      "size": 897708,
+      "modified": "2027-01-01T19:09:20.070Z",
+      "sha256": "b7d07e2e563901d4d81248ccdb0a3e7b782401bb85662ae30866dd0ed7c7e826",
+      "package": {
+        "format": "rpm",
+        "filename": "libglusterfs0-debuginfo-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/provenance.json",
+      "size": 26995,
+      "modified": "2027-01-01T19:09:21.204Z",
+      "sha256": "4214ce6c91158c475c2ac628f34fbeddd653065107a98c30ae953eeb525104d9"
+    },
+    {
+      "path": "/el10/x86_64/stable/provenance.json.asc",
+      "size": 228,
+      "modified": "2027-01-01T19:09:21.225Z",
+      "sha256": "0d2099c34350e87dc979d6fe88a250c22358d819068c0a07a272979db339642f"
+    },
+    {
+      "path": "/el10/x86_64/stable/python3-gluster-11.2-0.0.el10.x86_64.rpm",
+      "size": 17490,
+      "modified": "2027-01-01T19:09:20.050Z",
+      "sha256": "5be60b5d5e87b75fcbc98db760a201edbb0632cf70ffdda305f0175223ea02bb",
+      "package": {
+        "format": "rpm",
+        "filename": "python3-gluster-11.2-0.0.el10.x86_64.rpm"
+      }
+    },
+    {
+      "path": "/el10/x86_64/stable/RPM-GPG-KEY-ELIWARE-GLUSTER",
+      "size": 847,
+      "modified": "2027-01-01T19:09:21.160Z",
+      "sha256": "38203743340be95fe85a9db189538b98db649ce50c97f75daf287840390931da"
+    },
+    {
+      "path": "/el10/x86_64/stable/SHA256SUMS",
+      "size": 4917,
+      "modified": "2027-01-01T19:09:19.954Z",
+      "sha256": "2c0d635018547492fe2858303e085b99278a448f57506a0c6893de2e63092394"
+    },
+    {
+      "path": "/el10/x86_64/stable/SHA256SUMS.asc",
+      "size": 228,
+      "modified": "2027-01-01T19:09:19.937Z",
+      "sha256": "2603175108bb7ac644e0afe98e8b64ab056d240d4374c4348e59c9189c138de7"
+    },
+    {
+      "path": "/el10/x86_64/stable/validation.json",
+      "size": 1266,
+      "modified": "2027-01-01T19:09:21.181Z",
+      "sha256": "2f36a815e932298031b6559ccb095e23f3959b121352f82e53ad2d26c14b2026"
+    },
+    {
+      "path": "/el10/x86_64/stable/repodata/48e35182f203930a6bd77cc2a101337682dda3f4dffd681300ed30725a6ac712-primary.xml.zst",
+      "size": 10202,
+      "modified": "2027-01-01T19:09:20.002Z",
+      "sha256": "48e35182f203930a6bd77cc2a101337682dda3f4dffd681300ed30725a6ac712"
+    },
+    {
+      "path": "/el10/x86_64/stable/repodata/8e6bec37af33f81e9c37daff0462b6b4e61adc11f2804732e0715b30991b3259-filelists.xml.zst",
+      "size": 22583,
+      "modified": "2027-01-01T19:09:19.986Z",
+      "sha256": "8e6bec37af33f81e9c37daff0462b6b4e61adc11f2804732e0715b30991b3259"
+    },
+    {
+      "path": "/el10/x86_64/stable/repodata/da752707ac949b0c9ec0b03312073756f8dc8b6225af0462cb131e1fd5e4e10b-other.xml.zst",
+      "size": 2838,
+      "modified": "2027-01-01T19:09:19.969Z",
+      "sha256": "da752707ac949b0c9ec0b03312073756f8dc8b6225af0462cb131e1fd5e4e10b"
+    },
+    {
+      "path": "/el10/x86_64/stable/repodata/repomd.xml",
+      "size": 1561,
+      "modified": "2027-01-01T19:09:20.035Z",
+      "sha256": "2889fd95adc012d4239300730f5ac8f5917f2ff96eecc64e832c1a3c6b5b566d"
+    },
+    {
+      "path": "/el10/x86_64/stable/repodata/repomd.xml.asc",
+      "size": 228,
+      "modified": "2027-01-01T19:09:20.020Z",
+      "sha256": "2a144c66e373d6fe7950fdea9ff5a587e18b8bdc4c504d2f5e84053de7947c3d"
+    },
+    {
+      "path": "/keys/RPM-GPG-KEY-ELIWARE-GLUSTER",
+      "size": 847,
+      "modified": "2027-01-01T19:16:30.965Z",
+      "sha256": "38203743340be95fe85a9db189538b98db649ce50c97f75daf287840390931da"
+    },
+    {
+      "path": "/metadata/active-generation.json",
+      "size": 125,
+      "modified": "2027-01-01T19:16:30.982Z",
+      "sha256": "1d1f99648f15ff6ec6c76a5177db1d5154517627e569877e3875006189cf4d58"
+    },
+    {
+      "path": "/metadata/catalog.json",
+      "size": 13985,
+      "modified": "2027-01-01T19:16:30.085Z",
+      "sha256": "50cc9f1e0d1040ab1bedc9b8f04e8737bc94c604e6ccb1d38a7935e7b25b9c17"
+    },
+    {
+      "path": "/metadata/packages.json",
+      "size": 5557,
+      "modified": "2027-01-01T19:16:30.078Z",
+      "sha256": "28e36a32410f95c217873c0b6cac6f114954e492a39c879b7256aad7a7196b25"
+    },
+    {
+      "path": "/metadata/stable.json",
+      "size": 2283,
+      "modified": "2027-01-01T19:09:21.363Z",
+      "sha256": "ee0a894f9bb8a6004e39ef79643b361c1b224f3961ea82d0f6446d52810f1da8"
+    },
+    {
+      "path": "/metadata/records/preview/epel10/epel10-rolling-2027.01.01-fecbc7f967e0-package.json",
+      "size": 2512,
+      "modified": "2027-01-01T19:16:30.042Z",
+      "sha256": "35e389ef8ea53baf296414d2bf4bab64e8d9a6d8f9be99e41e06aba21ca4ed29"
+    },
+    {
+      "path": "/metadata/records/stable/epel10/epel10-stable-11.2-package.json",
+      "size": 2283,
+      "modified": "2027-01-01T19:09:21.357Z",
+      "sha256": "ee0a894f9bb8a6004e39ef79643b361c1b224f3961ea82d0f6446d52810f1da8"
+    }
+  ],
+  "metadata_version": "0.1.0"
+}

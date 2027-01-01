@@ -1,0 +1,45 @@
+{
+  "run_id": "6011141258082676736",
+  "lane": "epel10-stable",
+  "request_id": "6011141261165469696",
+  "attempt": 2,
+  "distribution": "epel10",
+  "stage": "smoke-test",
+  "source_commit": "15d3c0f8435814fdb7242a8a82fa5db140013d0a",
+  "candidate_digest": "sha256:3442c1a1a1045526d4cc616b46cfed25e1a75ca339fcd94cdd7233b5251b2add",
+  "metadata_version": "0.1.0",
+  "generated": "2027-01-01T19:09:11.162Z",
+  "package_format": "rpm",
+  "checks": {
+    "package_identity": {
+      "status": "passed"
+    },
+    "package_headers": {
+      "status": "passed"
+    }
+  },
+  "distributions": [
+    {
+      "id": "centos-stream-10",
+      "package_core": {
+        "status": "passed"
+      },
+      "repository_integrity": {
+        "status": "passed",
+        "detail": "candidate package metadata, checksums, and signatures verified"
+      },
+      "provenance_verification": {
+        "status": "passed",
+        "detail": "provenance generated, signed, and independently verified"
+      }
+    }
+  ],
+  "repository_integrity": {
+    "status": "passed",
+    "detail": "candidate package metadata, checksums, and signatures verified"
+  },
+  "provenance_verification": {
+    "status": "passed",
+    "detail": "provenance generated, signed, and independently verified"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "generated": "2027-01-01T19:16:30.073Z",
+  "packages": [
+    {
+      "channel": "preview",
+      "distribution": "epel10",
+      "version": "2027.01.01-fecbc7f967e0",
+      "built": "2027-01-01T19:16:29.988Z",
+      "candidate": "epel10-rolling-2027.01.01-fecbc7f967e0",
+      "source": {
+        "ref": "devel",
+        "commit": "fecbc7f967e092f4bd0d2ac58ee987fe659c3120"
+      },
+      "validation": {
+        "run_id": "6011141258082676736",
+        "lane": "epel10-rolling",
+        "request_id": "6011143040322117632",
+        "attempt": 2,
+        "distribution": "epel10",
+        "stage": "smoke-test",
+        "source_commit": "fecbc7f967e092f4bd0d2ac58ee987fe659c3120",
+        "candidate_digest": "sha256:e8571f40f67dcd71fe306d5a0757ab2705985cd1389ec31d7b7591e53009b3e5",
+        "metadata_version": "0.1.0",
+        "generated": "2027-01-01T19:16:19.661Z",
+        "package_format": "rpm",
+        "checks": {
+          "package_identity": {
+            "status": "passed"
+          },
+          "package_headers": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "package_core": {
+              "status": "passed"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "candidate package metadata, checksums, and signatures verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "candidate package metadata, checksums, and signatures verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        }
+      },
+      "repository_integrity": {
+        "status": "passed",
+        "detail": "candidate package metadata, checksums, and signatures verified"
+      },
+      "provenance_verification": {
+        "status": "passed",
+        "detail": "provenance generated, signed, and independently verified"
+      },
+      "provenance": {
+        "url": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/provenance.json"
+      },
+      "rpm_repo": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/",
+      "package": {
+        "format": "rpm",
+        "distribution": "epel10",
+        "suite": null,
+        "version": "2027.01.01-0.gitfecbc7f967e0",
+        "repositories": {
+          "rpm": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/"
+        },
+        "provenance": {
+          "url": "/el10/x86_64/previews/epel10-rolling-2027.01.01-fecbc7f967e0/provenance.json"
+        }
+      },
+      "metadata_version": "0.1.0"
+    },
+    {
+      "channel": "stable",
+      "distribution": "epel10",
+      "version": "11.2",
+      "built": "2027-01-01T19:09:21.301Z",
+      "candidate": "epel10-stable-11.2",
+      "source": {
+        "ref": "v11.2",
+        "commit": "15d3c0f8435814fdb7242a8a82fa5db140013d0a"
+      },
+      "validation": {
+        "run_id": "6011141258082676736",
+        "lane": "epel10-stable",
+        "request_id": "6011141261165469696",
+        "attempt": 2,
+        "distribution": "epel10",
+        "stage": "smoke-test",
+        "source_commit": "15d3c0f8435814fdb7242a8a82fa5db140013d0a",
+        "candidate_digest": "sha256:3442c1a1a1045526d4cc616b46cfed25e1a75ca339fcd94cdd7233b5251b2add",
+        "metadata_version": "0.1.0",
+        "generated": "2027-01-01T19:09:11.162Z",
+        "package_format": "rpm",
+        "checks": {
+          "package_identity": {
+            "status": "passed"
+          },
+          "package_headers": {
+            "status": "passed"
+          }
+        },
+        "distributions": [
+          {
+            "id": "centos-stream-10",
+            "package_core": {
+              "status": "passed"
+            },
+            "repository_integrity": {
+              "status": "passed",
+              "detail": "candidate package metadata, checksums, and signatures verified"
+            },
+            "provenance_verification": {
+              "status": "passed",
+              "detail": "provenance generated, signed, and independently verified"
+            }
+          }
+        ],
+        "repository_integrity": {
+          "status": "passed",
+          "detail": "candidate package metadata, checksums, and signatures verified"
+        },
+        "provenance_verification": {
+          "status": "passed",
+          "detail": "provenance generated, signed, and independently verified"
+        }
+      },
+      "repository_integrity": {
+        "status": "passed",
+        "detail": "candidate package metadata, checksums, and signatures verified"
+      },
+      "provenance_verification": {
+        "status": "passed",
+        "detail": "provenance generated, signed, and independently verified"
+      },
+      "provenance": {
+        "url": "/el10/x86_64/stable/provenance.json"
+      },
+      "rpm_repo": "/el10/x86_64/stable/",
+      "package": {
+        "format": "rpm",
+        "distribution": "epel10",
+        "suite": null,
+        "version": "11.2",
+        "repositories": {
+          "rpm": "/el10/x86_64/stable/"
+        },
+        "provenance": {
+          "url": "/el10/x86_64/stable/provenance.json"
+        }
+      },
+      "metadata_version": "0.1.0"
+    }
+  ],
+  "metadata_version": "0.1.0"
+}
